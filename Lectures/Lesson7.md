@@ -18,3 +18,38 @@
 - Tree Bagging is one of a number of ensemble methods in which decision trees are the component weak learners. In Tree Bagging we randomly choose samples from the training data with replacement to create bootstrap samples. For each bootstrap sample we grow a decision tree using all of the available feature and the aggregate the predictions of each tree to assign a classification by majority vote.
 
 - The Random Forest algorithm is another ensemble method that uses decision trees as the component weak learners. As with Tree Bagging bootstrap samples are generated, but unlike in Tree Bagging, in the Random Forest algorithm the decision trees are grown using only a randomly selected subset of the available features. As in the Tree Bagging algorithm, in the Random Forest algorithm, the aggregate predictions of each tree are assigned a classification by majority vote.
+
+## Question
+
+- What does boosting do?
+
+  - Decrease bias and variance in supervised learning
+  - Iteratively converts weak learners to strong learners
+
+- Which of these are true regarding the Adaboost boosting method?
+
+  - It iteratively corrects the mistakes of the weak classifier
+  - It improves accuracy by combining weak learners
+  - It is highly affected by outliers because it tries to fit each point perfectly
+
+- Which of the following is true?
+- Random Forest reduces overfitting
+- Bias and variance are lowered in Random Forest
+- Trees are unpruned in Random Forest
+- A single decision tree needs pruning to avoid overfitting
+
+## Programming Assignment
+
+pply the Scikit Learn AdaBoost Classifier code to the Iris dataset using all three categories and all four feature at once and upload your .ipynb file. Use a Decision Tree Classifier at your base classifier. Try using decision trees of varying depths for the base classifier.
+
+Compare your results with those you obtained last week when you used the Scikit Decision Tree Classifier code to the Iris dataset using all three categories and all four features at once.
+
+1. Download the housing dataset referenced in the textbook on page 279,
+
+https://archive.ics.uci.edu/ml/datasets/Housing
+
+It’s also on Blackboard under Housing Dataset.
+
+2. Pick a number of features that you think may be correlated and plot pairs of them to confirm that they are correlated.
+
+3. Pick one feature that you think can be predicted by the other features in the dataset. The feature to be predicted needs to have numerical values.
