@@ -1,0 +1,1387 @@
+VERSION,MOD_NAME,ITM_NAME,ENTRY_NO,DSCR,ITM_TYPE,FLD_LEN,DECML,ITM_REQUIRED,ITM_UNIQUE,update_stamp
+v0.9.0,COVIDHX2,COVID2_HOSPITALIZED_OL,22,Were you ever hospitalized for at least one night related to COVID-19 symptoms?,NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,COVIDHX2,COVID2_PAXLOVID_OL,23,"Did you ever receive the medication, Nirmatrelvir-ritonavir (Paxlovid™), for treatment of a COVID-19 infection?",NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,MILSRVC,MLSRVC_DEPLOY_OL,19,Were you ever deployed at any time during your service?,NUMBER,2,0,FALSE,FALSE,13:47.0
+v0.9.0,MILSRVC,MLSRVC_2ND_AGESTP_OL,12,"At what age were you when you stopped serving in that branch? If you are not sure, please make your best guess.",NUMBER,2,0,FALSE,FALSE,13:47.0
+v0.9.0,MILSRVC,MLSRVC_BRANCHADTL3_OL,13,"Did you serve in additional branches of the Armed Forces, Reserves, National Guard or other uniformed services?",NUMBER,2,0,FALSE,FALSE,13:47.0
+v0.9.0,MILSRVC,MLSRVC_3RD_AGESTRT_OL,14,"At what age were you when you next served in the Armed Forces, Reserves, National Guard or other uniformed services? If you are not sure, please make your best guess.",NUMBER,2,0,FALSE,FALSE,13:47.0
+v0.9.0,MILSRVC,MLSRVC_3RD_BRANCH_OL,15,What was your service branch? Please select one,NUMBER,2,0,FALSE,FALSE,13:47.0
+v0.9.0,MILSRVC,MLSRVC_3RD_CURR_OL,16,"Do you currently serve in that branch of the Armed Forces, Reserves, National Guard or other uniformed services?",NUMBER,2,0,FALSE,FALSE,13:47.0
+v0.9.0,MILSRVC,MLSRVC_3RD_AGESTP_OL,17,"At what age were you when you stopped serving in that branch? If you are not sure, please make your best guess.",NUMBER,2,0,FALSE,FALSE,13:47.0
+v0.9.0,MILSRVC,MLSRVC_BRANCHADTL4_OL,18,"Did you serve in additional branches of the Armed Forces, Reserves, National Guard or other uniformed services?",NUMBER,2,0,FALSE,FALSE,13:47.0
+v0.9.0,MILSRVC,MLSRVC_1ST_AGESTRT_OL,4,"At what age were you when you first served in the Armed Forces, Reserves, National Guard or other uniformed services? If you are not sure, please make your best guess.",NUMBER,2,0,FALSE,FALSE,13:47.0
+v0.9.0,MILSRVC,MLSRVC_1ST_BRANCH_OL,5,What was your first service branch? Please select one,NUMBER,2,0,FALSE,FALSE,13:47.0
+v0.9.0,MILSRVC,MLSRVC_1ST_CURR_OL,6,Do you currently serve in that branch?,NUMBER,2,0,FALSE,FALSE,13:47.0
+v0.9.0,MILSRVC,MLSRVC_1ST_AGESTP_OL,7,"At what age were you when you stopped serving in that branch? If you are not sure, please make your best guess.",NUMBER,2,0,FALSE,FALSE,13:47.0
+v0.9.0,MILSRVC,MLSRVC_BRANCHADTL2_OL,8,"Did you serve in additional ranches of the Armed Forces, Reserves, National Guard or other uniformed services?",NUMBER,2,0,FALSE,FALSE,13:47.0
+v0.9.0,MILSRVC,MLSRVC_2ND_AGESTART_OL,9,"At what age were you when you next served in the Armed Forces, Reserves, National Guard or other uniformed services? If you are not sure, please make your best guess.",NUMBER,2,0,FALSE,FALSE,13:47.0
+v0.9.0,MILSRVC,MLSRVC_2ND_BRANCH_OL,10,What was your service branch? Please select one,NUMBER,2,0,FALSE,FALSE,13:47.0
+v0.9.0,MILSRVC,MLSRVC_2ND_CURR_OL,11,Do you currently serve in that branch?,NUMBER,2,0,FALSE,FALSE,13:47.0
+v0.9.0,MILSRVC,LNGSTJOB_OL,2,Which category best describes your longest held occupation? Please select one,NUMBER,2,0,FALSE,FALSE,13:47.0
+v0.9.0,MILSRVC,MLSRVC_SERVICE_OL,3,"Have you ever served in the Armed Forces, Reserves, National Guard or other uniformed services?",NUMBER,2,0,FALSE,FALSE,13:47.0
+v0.9.0,GENTEST,GENTEST_TST_DIRECT_OL,5,"How did you receive genetic testing? Please select all that apply.  I used direct-to-consumer testing that included information on my Parkinson's disease risk (Ex: Ancestry, EasyDNA, 23andMe, etc)",NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,GENTEST,GENTEST_TST_NONE_OL,6,How did you receive genetic testing? Please select all that apply.  None of the above,NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,GENTEST,GENTEST_TST_PNA_OL,7,How did you receive genetic testing? Please select all that apply.  Prefer not to answer,NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,RESCURR,RESCURR_ZIP_OL,1,What are the first 3 numbers/letters of your zip code or postal code?,CHAR,3,,FALSE,FALSE,13:47.0
+v0.9.0,RESCURR,RESCURR_AREA_OL,2,"Please describe the area/region you live in.  (If you are not sure, please make your best guess.)",NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,MILSRVC,OCCUPSTATUS_OL,1,What is your current employment status? Please select one,NUMBER,2,0,FALSE,FALSE,13:47.0
+v0.9.0,GENTEST,GENTEST_TST_DOC_OL,3,How did you receive genetic testing? Please select all that apply.  My doctor ordered genetic testing as part of my clinical care,NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,GENTEST,GENTEST_TST_RSRCH_OL,4,How did you receive genetic testing? Please select all that apply.  I participated in a research study and a copy of the results were returned to me,NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,GENTEST,GENTEST_RESULT_OL,2,Were you found to have a positive mutation or variant in a gene related to Parkinson's disease?,NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,VISITS,PATNO_EVENT_ID_ARCHIVE_FLAG_OL,,Participant ID + Visit ID + Archive Flag,CHAR,28,,TRUE,TRUE,13:47.0
+v0.9.0,COVIDHX2,COVID2_LONG_UNSURE_OL,20,Not sure,NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,COVIDHX2,COVID2_LONG_PNA_OL,21,Prefer not to answer,NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,COVIDHX2,COVID2_LONG_NONE_OL,19,None of the above,NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,COVIDHX2,COVID2_LONG_OTHER_OL,18,Other,NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,COVIDHX2,COVID2_LONG_NOEXERC_OL,17,Inability to exercise,NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,COVIDHX2,COVID2_LONG_MENSTRUAL_OL,14,Menstrual changes,NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,COVIDHX2,COVID2_LONG_HYPOSMIA_OL,16,Reduced sense of smell,NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,COVIDHX2,COVID2_LONG_DIZZY_OL,13,Dizziness on standing,NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,COVIDHX2,COVID2_LONG_CHESTPAIN_OL,12,Chest pain,NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,COVIDHX2,COVID2_LONG_TASTE_OL,15,Changes to taste,NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,COVIDHX2,COVID2_LONG_JOINTMUSCLE_OL,10,Joint or muscle pain,NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,COVIDHX2,COVID2_LONG_SOB_OL,9,Difficulty breathing or shortness of breath,NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,COVIDHX2,COVID2_LONG_PALPIT_OL,11,Fast-beating or pounding heart (also known as heart palpitations),NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,COVIDHX2,COVID2_LONG_THINK_OL,8,"Difficulty thinking, concentrating, forgetfulness, or memory problems (sometimes referred to as brain fog)",NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,COVIDHX2,COVID2_LONG_FATIGUE_OL,7,Tiredness or fatigue that interferes with daily life,NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,COVIDHX2,COVID2_LONG_OL,6,Did you have any symptoms lasting 3 months or longer that you did not have before having COVID-19? Long term symptoms may include: [...],NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,COVIDHX2,COVID2_HYPOSMIA_BEFORE_OL,5,"Before you had COVID-19, did you have reduced sense of smell or smell loss?",NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,COVIDHX2,COVID2_HYPOSMIA_IMPROVE_OL,4,Has your sense of smell improved since you recovered from COVID-19?,NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,RESCURR,RESPONDENT_ID,,SurveyMonkey unique response ID,NUMBER,18,0,TRUE,TRUE,13:47.0
+v0.9.0,RESCURR,MOD_INSTANCE_ID,,Instrument instance ID,NUMBER,18,0,TRUE,FALSE,13:47.0
+v0.9.0,RESCURR,PATNO,,Participant ID,NUMBER,18,0,FALSE,FALSE,13:47.0
+v0.9.0,RESCURR,RESPONSE_STATUS,,Completeness of the survey response (complete or partial),NUMBER,1,0,TRUE,FALSE,13:47.0
+v0.9.0,RESCURR,CREATED_AT,,Time the response was created,TIMESTAMP,,,TRUE,FALSE,13:47.0
+v0.9.0,RESCURR,MODIFIED_AT,,Time the response was modified,TIMESTAMP,,,TRUE,FALSE,13:47.0
+v0.9.0,RESCURR,EVENT_ID,,Visit ID,CHAR,4,,TRUE,FALSE,13:47.0
+v0.9.0,COVIDHX2,COVID2_VACCINE_OL,1,Have you ever received a COVID-19 vaccine and/or booster?,NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,COVIDHX2,COVID2_HYPOSMIA_OL,3,Did you experience reduced sense of smell or smell loss around the time(s) that you had COVID-19?,NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,MILSRVC, ,,Occupation and Military Service,,,,,,13:47.0
+v0.9.0,MILSRVC,LOADED_AT,,Time the record was ingested/updated in the data warehouse,TIMESTAMP,,,TRUE,FALSE,13:47.0
+v0.9.0,MILSRVC,RESPONDENT_ID,,SurveyMonkey unique response ID,NUMBER,18,0,TRUE,TRUE,13:47.0
+v0.9.0,MILSRVC,MOD_INSTANCE_ID,,Instrument instance ID,NUMBER,18,0,TRUE,FALSE,13:47.0
+v0.9.0,MILSRVC,PATNO,,Participant ID,NUMBER,18,0,FALSE,FALSE,13:47.0
+v0.9.0,MILSRVC,RESPONSE_STATUS,,Completeness of the survey response (complete or partial),NUMBER,1,0,TRUE,FALSE,13:47.0
+v0.9.0,MILSRVC,CREATED_AT,,Time the response was created,TIMESTAMP,,,TRUE,FALSE,13:47.0
+v0.9.0,MILSRVC,MODIFIED_AT,,Time the response was modified,TIMESTAMP,,,TRUE,FALSE,13:47.0
+v0.9.0,MILSRVC,EVENT_ID,,Visit ID,CHAR,4,,TRUE,FALSE,13:47.0
+v0.9.0,COVIDHX2,EVENT_ID,,Visit ID,CHAR,4,,TRUE,FALSE,13:47.0
+v0.9.0,COVIDHX2,COVID2_TEST_OL,2,Have you ever tested positive for COVID-19 or been told by a doctor or other health professional that you had COVID-19?,NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,RESCURR,LOADED_AT,,Time the record was ingested/updated in the data warehouse,TIMESTAMP,,,TRUE,FALSE,13:47.0
+v0.9.0,RESCURR, ,,Residential Location,,,,,,13:47.0
+v0.9.0,COVIDHX2,RESPONSE_STATUS,,Completeness of the survey response (complete or partial),NUMBER,1,0,TRUE,FALSE,13:47.0
+v0.9.0,COVIDHX2, ,,COVID-19 History Part 2,,,,,,13:47.0
+v0.9.0,COVIDHX2,LOADED_AT,,Time the record was ingested/updated in the data warehouse,TIMESTAMP,,,TRUE,FALSE,13:47.0
+v0.9.0,COVIDHX2,MOD_INSTANCE_ID,,Instrument instance ID,NUMBER,18,0,TRUE,FALSE,13:47.0
+v0.9.0,COVIDHX2,PATNO,,Participant ID,NUMBER,18,0,TRUE,FALSE,13:47.0
+v0.9.0,COVIDHX2,CREATED_AT,,Time the response was created,TIMESTAMP,,,TRUE,FALSE,13:47.0
+v0.9.0,COVIDHX2,MODIFIED_AT,,Time the response was modified,TIMESTAMP,,,TRUE,FALSE,13:47.0
+v0.9.0,GENTEST,EVENT_ID,,Visit ID,CHAR,4,,TRUE,FALSE,13:47.0
+v0.9.0,COVIDHX2,RESPONDENT_ID,,SurveyMonkey unique response ID,NUMBER,18,0,TRUE,TRUE,13:47.0
+v0.9.0,GENTEST,RESPONDENT_ID,,SurveyMonkey unique response ID,NUMBER,18,0,TRUE,TRUE,13:47.0
+v0.9.0,GENTEST,MOD_INSTANCE_ID,,Instrument instance ID,NUMBER,18,0,TRUE,FALSE,13:47.0
+v0.9.0,GENTEST,PATNO,,Participant ID,NUMBER,18,0,FALSE,FALSE,13:47.0
+v0.9.0,GENTEST,RESPONSE_STATUS,,Completeness of the survey response (complete or partial),NUMBER,1,0,TRUE,FALSE,13:47.0
+v0.9.0,GENTEST,CREATED_AT,,Time the response was created,TIMESTAMP,,,TRUE,FALSE,13:47.0
+v0.9.0,GENTEST,MODIFIED_AT,,Time the response was modified,TIMESTAMP,,,TRUE,FALSE,13:47.0
+v0.9.0,WRKPEST,WRKPEST_AGE4049_NOANSEXPOS_OL,129,"Aged 40-49: Prefer not to answer type of pesticide you mixed, applied, or got exposed to in some other way at work during these years",NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,WRKPEST,WRKPEST_AGE80OVR_NOANSEXPOS_OL,435,"Aged 80 and over: Prefer not to answer type of pesticide you mixed, applied, or got exposed to in some other way at work during these years",NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,WRKPEST,WRKPEST_AGE7579_NOANSEXPOS_OL,384,"Aged 75-79: Prefer not to answer type of pesticide you mixed, applied, or got exposed to in some other way at work during these years",NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,WRKPEST,WRKPEST_AGE7074_NOANSEXPOS_OL,333,"Aged 70-74: Prefer not to answer type of pesticide you mixed, applied, or got exposed to in some other way at work during these years",NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,WRKPEST,WRKPEST_AGE6569_NOANSEXPOS_OL,282,"Aged 65-69: Prefer not to answer type of pesticide you mixed, applied, or got exposed to in some other way at work during these years",NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,WRKPEST,WRKPEST_AGE6064_NOANSEXPOS_OL,231,"Aged 60-64: Prefer not to answer type of pesticide you mixed, applied, or got exposed to in some other way at work during these years",NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,WRKPEST,WRKPEST_AGE5059_NOANSEXPOS_OL,180,"Aged 50-59: Prefer not to answer type of pesticide you mixed, applied, or got exposed to in some other way at work during these years",NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,WRKPEST,WRKPEST_AGE1829_NOANSEXPOS_OL,27,"Aged 18-29: Prefer not to answer type of pesticide you mixed, applied, or got exposed to in some other way at work during these years",NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,WRKPEST,WRKPEST_AGE3039_NOANSEXPOS_OL,78,"Aged 30-39: Prefer not to answer type of pesticide you mixed, applied, or got exposed to in some other way at work during these years",NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,GENTEST, ,,Genetic Testing results,,,,,,13:47.0
+v0.9.0,NONCOMP,NONCOMP_CONTACT_OL,27,Are you willing to be contacted to share more thoughts on PPMI?,NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,NONCOMP,NONCOMP_PREVENT_TECH_PC_OL,16,Technical issue: I am using a PC,NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,NONCOMP,NONCOMP_PREVENT_TECH_CHROME_OL,17,Technical issue: I am using Chrome,NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,NONCOMP,NONCOMP_PREVENT_TECH_SAFARI_OL,18,Technical issue: I am using Safari,NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,NONCOMP,NONCOMP_PREVENT_TECH_OTHER_OL,19,Technical issue: Other,NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,NONCOMP,NONCOMP_EASIER_TIME_OL,20,Knowing how much time would need to be invested would make it easier,NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,NONCOMP,NONCOMP_EASIER_DATA_OL,21,Understanding how my data is used and shared would make it easier,NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,NONCOMP,NONCOMP_EASIER_INCENTIVE_OL,22,Offering an incentive would make it easier,NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,NONCOMP,NONCOMP_EASIER_SIGNUP_OL,23,An easier way to sign up,NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,NONCOMP,NONCOMP_EASIER_SURVEYS_OL,24,An easier way to complete surveys,NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,NONCOMP,NONCOMP_EASIER_OTHER_OL,25,Other,NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,NONCOMP,NONCOMP_CONNECT_OL,26,What is your connection to Parkinson's Disease?,NUMBER,2,0,FALSE,FALSE,13:47.0
+v0.9.0,NONCOMP,NONCOMP_PREVENT_TECH_OL,10,Prevention cause: Technical Issues,NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,NONCOMP,NONCOMP_PREVENT_OTHER_OL,11,Prevention cause: Other,NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,NONCOMP,NONCOMP_PREVENT_TECH_TABLET_OL,12,Technical issue: I am using a tablet,NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,NONCOMP,NONCOMP_PREVENT_TECH_MOBILE_OL,13,Technical issue: I am using a mobile phone,NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,NONCOMP,NONCOMP_PREVENT_TECH_DESKTOP_OL,14,Technical issue: I am using a desktop,NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,NONCOMP,NONCOMP_PREVENT_TECH_MAC_OL,15,Technical issue: I am using a Mac,NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,NONCOMP,NONCOMP_PREVENT_PREVEXP_OL,8,Prevention cause: Previous experience with research study,NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,NONCOMP,NONCOMP_PREVENT_INCENTIVE_OL,9,Prevention cause: Lack of incentive,NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,NONCOMP,NONCOMP_PREVENT_PRIVACY_OL,5,Prevention cause: Data privacy concerns,NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,NONCOMP,NONCOMP_PREVENT_HEALTH_OL,6,Prevention cause: Health concerns,NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,NONCOMP,NONCOMP_PREVENT_FORGOT_OL,7,Prevention cause: Lack of reminders/I fogot,NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,NONCOMP,NONCOMP_PPMI_MJFF_OL,3,"If from Michael J. Fox Foundation, please choose one of the following",NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,NONCOMP,NONCOMP_PREVENT_TIME_OL,4,Prevention cause: Lack of time/poor timing,NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,NONCOMP,NONCOMP_MOTIVATION_OL,1,What was your motivation for watning to participate im PPMI?,NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,NONCOMP,NONCOMP_PPMI_HEAR_FIRST_OL,2,Where did you first hear about PPMI?,NUMBER,2,0,FALSE,FALSE,13:47.0
+v0.9.0,NONCOMP,PATNO,,Participant ID,NUMBER,18,0,FALSE,FALSE,13:47.0
+v0.9.0,NONCOMP,RESPONSE_STATUS,,Completeness of the survey response (complete or partial),NUMBER,1,0,TRUE,FALSE,13:47.0
+v0.9.0,NONCOMP,CREATED_AT,,Time the response was created,TIMESTAMP,,,TRUE,FALSE,13:47.0
+v0.9.0,NONCOMP,MODIFIED_AT,,Time the response was modified,TIMESTAMP,,,TRUE,FALSE,13:47.0
+v0.9.0,GENTEST,LOADED_AT,,Time the record was ingested/updated in the data warehouse,TIMESTAMP,,,TRUE,FALSE,13:47.0
+v0.9.0,NONCOMP,MOD_INSTANCE_ID,,Instrument instance ID,NUMBER,18,0,TRUE,FALSE,13:47.0
+v0.9.0,NONCOMP, ,,Non-Completer Survey,,,,,,13:47.0
+v0.9.0,NONCOMP,LOADED_AT,,Time the record was ingested/updated in the data warehouse,TIMESTAMP,,,TRUE,FALSE,13:47.0
+v0.9.0,NONCOMP,RESPONDENT_ID,,SurveyMonkey unique response ID,NUMBER,18,0,TRUE,TRUE,13:47.0
+v0.9.0,WRKPEST,WRKPEST_SEEK_CARE_LAST_OL,474,"At what age did you LAST seek medical care due to an exposure to pesticides at work? If you are not sure, please make your best guess.",NUMBER,3,0,FALSE,FALSE,13:47.0
+v0.9.0,WRKPEST,WRKPEST_AGE80OVR_SKIN_OL,469,Aged 80 and over: Did you ever get concentrated pesticide on your skin?,NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,WRKPEST,WRKPEST_AGE80OVR_PESTCDCONCEN_WASH_OL,470,"Aged 80 and over: When you got concentraed pesticide on your skin, did you usually stop what you were doing and wash it off?",NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,WRKPEST,WRKPEST_SEEK_CARE_FIRST_OL,473,"At what age did you FIRST seek medical care due to an exposure to pesticides at work? If you are not sure, please make your best guess.",NUMBER,3,0,FALSE,FALSE,13:47.0
+v0.9.0,WRKPEST,WRKPEST_SEEK_CARE_TOTAL_OL,472,"How many times in total did you seek medical care due to an exposure to pesticides at work? If you are not sure, please make your best guess.",NUMBER,3,0,FALSE,FALSE,13:47.0
+v0.9.0,WRKPEST,WRKPEST_SEEK_CARE_OL,471,Did you ever seek medical care because of an exposure to pesticides at work?,NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,WRKPEST,WRKPEST_AGE80OVR_PEST_UNSURE_OL,466,Aged 80 and over: Unsure of pesticide,NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,WRKPEST,WRKPEST_AGE80OVR_NOANS_OL,467,"Aged 80 and over: Prefer not to answer mixed, applied, or exposed to",NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,WRKPEST,WRKPEST_AGE80OVR_PPE_OL,468,"Aged 80 and over: When mixing or applying pesticides at work, did you wear some type of protective equitment more than half the time such as gloves, mask/respirator, goggles?",NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,WRKPEST,WRKPEST_AGE80OVR_OTHER_OL,465,"Aged 80 and over: Mixed, applied, or exposed to Other",NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,WRKPEST,WRKPEST_AGE80OVR_ZIRAM_OL,464,"Aged 80 and over: Mixed, applied, or exposed to Ziram or Zineb",NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,WRKPEST,WRKPEST_AGE80OVR_MANEB_OL,455,"Aged 80 and over: Mixed, applied, or exposed to Maneb or Mancozeb",NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,WRKPEST,WRKPEST_AGE80OVR_METOLACHLOR_OL,456,"Aged 80 and over: Mixed, applied, or exposed to Metolachlor",NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,WRKPEST,WRKPEST_AGE80OVR_PARATHION_OL,457,"Aged 80 and over: Mixed, applied, or exposed to Parathion or parathion methyl",NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,WRKPEST,WRKPEST_AGE80OVR_PARAQUAT_OL,458,"Aged 80 and over: Mixed, applied, or exposed to Paraquat",NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,WRKPEST,WRKPEST_AGE80OVR_PHORATE_OL,459,"Aged 80 and over: Mixed, applied, or exposed to Phorate (Thimate)",NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,WRKPEST,WRKPEST_AGE80OVR_PERMETHRIN_OL,460,"Aged 80 and over: Mixed, applied, or exposed to Permethrin or similar pyrethroids (cypermethrin, deltamethrin)",NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,WRKPEST,WRKPEST_AGE80OVR_ROTENONE_OL,461,"Aged 80 and over: Mixed, applied, or exposed to Rotenone",NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,WRKPEST,WRKPEST_AGE80OVR_TERBUFOS_OL,462,"Aged 80 and over: Mixed, applied, or exposed to Terbufos ",NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,WRKPEST,WRKPEST_AGE80OVR_TRIFLURALIN_OL,463,"Aged 80 and over: Mixed, applied, or exposed to Trifluralin",NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,WRKPEST,WRKPEST_AGE80OVR_MALATHION_OL,454,"Aged 80 and over: Mixed, applied, or exposed to Malathion",NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,WRKPEST,WRKPEST_AGE80OVR_LINDANE_OL,453,"Aged 80 and over: Mixed, applied, or exposed to Lindane (hexachlorohexane)",NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,WRKPEST,WRKPEST_AGE80OVR_GLYPHOSATE_OL,450,"Aged 80 and over: Mixed, applied, or exposed to Glyphosate",NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,WRKPEST,WRKPEST_AGE80OVR_HCB_OL,452,"Aged 80 and over: Mixed, applied, or exposed to Hexachlorobenzene",NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,WRKPEST,WRKPEST_AGE80OVR_HEPTACHLOR_OL,451,"Aged 80 and over: Mixed, applied, or exposed to Heptachlor",NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,WRKPEST,WRKPEST_AGE80OVR_CYHALOTHRIN_OL,445,"Aged 80 and over: Mixed, applied, or exposed to Cyhalothrin",NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,WRKPEST,WRKPEST_AGE80OVR_DDT_OL,446,"Aged 80 and over: Mixed, applied, or exposed to DDT",NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,WRKPEST,WRKPEST_AGE80OVR_DIELDRIN_OL,447,"Aged 80 and over: Mixed, applied, or exposed to Dieldrin",NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,WRKPEST,WRKPEST_AGE80OVR_DIQUAT_OL,448,"Aged 80 and over: Mixed, applied, or exposed to Diquat",NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,WRKPEST,WRKPEST_AGE80OVR_FIPRONIL_OL,449,"Aged 80 and over: Mixed, applied, or exposed to Fipronil",NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,WRKPEST,WRKPEST_AGE80OVR_CHLORPHYRIFOS_OL,443,"Aged 80 and over: Mixed, applied, or exposed to chlorphyrifos",NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,WRKPEST,WRKPEST_AGE80OVR_COPPER_OL,444,"Aged 80 and over: Mixed, applied, or exposed to copper compounds",NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,WRKPEST,WRKPEST_AGE80OVR_CHLOROTHALONIL_OL,442,"Aged 80 and over: Mixed, applied, or exposed to Chlorothalonil",NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,WRKPEST,WRKPEST_AGE80OVR_CHLORDANE_OL,441,"Aged 80 and over: Mixed, applied, or exposed to Chlordane",NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,WRKPEST,WRKPEST_AGE80OVR_BENOMYL_OL,440,"Aged 80 and over: Mixed, applied, or exposed to Benomyl",NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,WRKPEST,WRKPEST_AGE80OVR_ATRAZINE_OL,439,"Aged 80 and over: Mixed, applied, or exposed to Atrazine or Cyanazine",NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,WRKPEST,WRKPEST_AGE80OVR_ALDRIN_OL,438,"Aged 80 and over: Mixed, applied, or exposed to Aldrin",NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,WRKPEST,WRKPEST_AGE80OVR_ALACHLOR_OL,437,"Aged 80 and over: Mixed, applied, or exposed to Alachlor or Acetochlor",NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,WRKPEST,WRKPEST_AGE80OVR_24D_OL,436,"Aged 80 and over: Mixed, applied, or exposed to 2,4-D",NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,WRKPEST,WRKPEST_AGE80OVR_UNSUREEXPOS_OL,434,"Aged 80 and over: Unsure of type of pesticide you mixed, applied, or got exposed to in some other way at work during these years",NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,WRKPEST,WRKPEST_AGE80OVR_FUMIGANTEXPOS_OL,433,"Aged 80 and over: Mix, apply, or get exposed to fumigants in some other way at work during these years",NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,WRKPEST,WRKPEST_AGE80OVR_INSCTCDEXPOS_OL,432,"Aged 80 and over: Mix, apply, or get exposed to insecticide in some other way at work during these years",NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,WRKPEST,WRKPEST_AGE80OVR_FUNGICDEXPOS_OL,431,"Aged 80 and over: Mix, apply, or get exposed to fungicide in some other way at work during these years",NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,WRKPEST,WRKPEST_AGE80OVR_GREENHSEWRK_OL,423,Aged 80 and over: Worked in Nursery / Greenhouse,NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,WRKPEST,WRKPEST_AGE80OVR_PESTCTRLWRK_OL,424,Aged 80 and over: Worked in Pest Contro,NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,WRKPEST,WRKPEST_AGE80OVR_BLDGMAINTWRK_OL,425,Aged 80 and over: Worked in Building maintenance / janitorial,NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,WRKPEST,WRKPEST_AGE80OVR_OTHRWRK_OL,426,Aged 80 and over: Worked in other,NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,WRKPEST,WRKPEST_AGE80OVR_UNSURE_OL,427,Aged 80 and over: Unsure of industry,NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,WRKPEST,WRKPEST_AGE80OVR_NOANSWRK_OL,428,Aged 80 and over: Prefer not to answer type of work,NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,WRKPEST,WRKPEST_AGE80OVR_TOTLYR_OL,429,"Aged 80 and over: Total years did you have jobs where you mixed, applied or were exposed in some other way to pesticides",NUMBER,3,0,FALSE,FALSE,13:47.0
+v0.9.0,WRKPEST,WRKPEST_AGE80OVR_HERBICDEXPOS_OL,430,"Aged 80 and over: Mix, apply, or get exposed to herbicide in some other way at work during these years",NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,WRKPEST,WRKPEST_AGE80OVR_FORESTRYWRK_OL,421,Aged 80 and over: Worked in Forestry,NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,WRKPEST,WRKPEST_AGE80OVR_LANDSCAPEWRK_OL,422,Aged 80 and over: Worked in Landscaping / Gardening / Groundskeeping,NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,WRKPEST,WRKPEST_AGE80OVR_FARMRANCHWRK_OL,420,Aged 80 and over: Worked in Farming or Ranching,NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,WRKPEST,WRKPEST_AGE7579_SKIN_OL,418,Aged 75-79: Did you ever get concentrated pesticide on your skin?,NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,WRKPEST,WRKPEST_AGE7579_PESTCDCONCEN_WASH_OL,419,"Aged 75-79: When you got concentraed pesticide on your skin, did you usually stop what you were doing and wash it off?",NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,WRKPEST,WRKPEST_AGE7579_PPE_OL,417,"Aged 75-79: When mixing or applying pesticides at work, did you wear some type of protective equitment more than half the time such as gloves, mask/respirator, goggles?",NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,WRKPEST,WRKPEST_AGE7579_NOANS_OL,416,"Aged 75-79: Prefer not to answer mixed, applied, or exposed to",NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,WRKPEST,WRKPEST_AGE7579_PEST_UNSURE_OL,415,Aged 75-79: Unsure of pesticide,NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,WRKPEST,WRKPEST_AGE7579_OTHER_OL,414,"Aged 75-79: Mixed, applied, or exposed to Other",NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,WRKPEST,WRKPEST_AGE7579_TRIFLURALIN_OL,412,"Aged 75-79: Mixed, applied, or exposed to Trifluralin",NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,WRKPEST,WRKPEST_AGE7579_ZIRAM_OL,413,"Aged 75-79: Mixed, applied, or exposed to Ziram or Zineb",NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,WRKPEST,WRKPEST_AGE7579_PARATHION_OL,406,"Aged 75-79: Mixed, applied, or exposed to Parathion or parathion methyl",NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,WRKPEST,WRKPEST_AGE7579_PARAQUAT_OL,407,"Aged 75-79: Mixed, applied, or exposed to Paraquat",NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,WRKPEST,WRKPEST_AGE7579_PHORATE_OL,408,"Aged 75-79: Mixed, applied, or exposed to Phorate (Thimate)",NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,WRKPEST,WRKPEST_AGE7579_PERMETHRIN_OL,409,"Aged 75-79: Mixed, applied, or exposed to Permethrin or similar pyrethroids (cypermethrin, deltamethrin)",NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,WRKPEST,WRKPEST_AGE7579_ROTENONE_OL,410,"Aged 75-79: Mixed, applied, or exposed to Rotenone",NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,WRKPEST,WRKPEST_AGE7579_TERBUFOS_OL,411,"Aged 75-79: Mixed, applied, or exposed to Terbufos ",NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,WRKPEST,WRKPEST_AGE7579_MANEB_OL,404,"Aged 75-79: Mixed, applied, or exposed to Maneb or Mancozeb",NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,WRKPEST,WRKPEST_AGE7579_FIPRONIL_OL,398,"Aged 75-79: Mixed, applied, or exposed to Fipronil",NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,WRKPEST,WRKPEST_AGE7579_GLYPHOSATE_OL,399,"Aged 75-79: Mixed, applied, or exposed to Glyphosate",NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,WRKPEST,WRKPEST_AGE7579_HEPTACHLOR_OL,400,"Aged 75-79: Mixed, applied, or exposed to Heptachlor",NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,WRKPEST,WRKPEST_AGE7579_HCB_OL,401,"Aged 75-79: Mixed, applied, or exposed to Hexachlorobenzene",NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,WRKPEST,WRKPEST_AGE7579_LINDANE_OL,402,"Aged 75-79: Mixed, applied, or exposed to Lindane (hexachlorohexane)",NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,WRKPEST,WRKPEST_AGE7579_MALATHION_OL,403,"Aged 75-79: Mixed, applied, or exposed to Malathion",NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,WRKPEST,WRKPEST_AGE7579_METOLACHLOR_OL,405,"Aged 75-79: Mixed, applied, or exposed to Metolachlor",NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,WRKPEST,WRKPEST_AGE7579_DIQUAT_OL,397,"Aged 75-79: Mixed, applied, or exposed to Diquat",NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,WRKPEST,WRKPEST_AGE7579_DDT_OL,395,"Aged 75-79: Mixed, applied, or exposed to DDT",NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,WRKPEST,WRKPEST_AGE7579_DIELDRIN_OL,396,"Aged 75-79: Mixed, applied, or exposed to Dieldrin",NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,WRKPEST,WRKPEST_AGE7579_COPPER_OL,393,"Aged 75-79: Mixed, applied, or exposed to copper compounds",NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,WRKPEST,WRKPEST_AGE7579_CYHALOTHRIN_OL,394,"Aged 75-79: Mixed, applied, or exposed to Cyhalothrin",NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,WRKPEST,WRKPEST_AGE7579_CHLORPHYRIFOS_OL,392,"Aged 75-79: Mixed, applied, or exposed to chlorphyrifos",NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,WRKPEST,WRKPEST_AGE7579_ATRAZINE_OL,388,"Aged 75-79: Mixed, applied, or exposed to Atrazine or Cyanazine",NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,WRKPEST,WRKPEST_AGE7579_BENOMYL_OL,389,"Aged 75-79: Mixed, applied, or exposed to Benomyl",NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,WRKPEST,WRKPEST_AGE7579_CHLORDANE_OL,390,"Aged 75-79: Mixed, applied, or exposed to Chlordane",NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,WRKPEST,WRKPEST_AGE7579_CHLOROTHALONIL_OL,391,"Aged 75-79: Mixed, applied, or exposed to Chlorothalonil",NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,WRKPEST,WRKPEST_AGE7579_ALDRIN_OL,387,"Aged 75-79: Mixed, applied, or exposed to Aldrin",NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,WRKPEST,WRKPEST_AGE7579_INSCTCDEXPOS_OL,381,"Aged 75-79: Mix, apply, or get exposed to insecticide in some other way at work during these years",NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,WRKPEST,WRKPEST_AGE7579_FUMIGANTEXPOS_OL,382,"Aged 75-79: Mix, apply, or get exposed to fumigants in some other way at work during these years",NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,WRKPEST,WRKPEST_AGE7579_BLDGMAINTWRK_OL,374,Aged 75-79: Worked in Building maintenance / janitorial,NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,WRKPEST,WRKPEST_AGE7579_OTHRWRK_OL,375,Aged 75-79: Worked in other,NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,WRKPEST,WRKPEST_AGE7579_UNSURE_OL,376,Aged 75-79: Unsure of industry,NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,WRKPEST,WRKPEST_AGE7579_NOANSWRK_OL,377,Aged 75-79: Prefer not to answer type of work,NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,WRKPEST,WRKPEST_AGE7579_TOTLYR_OL,378,"Aged 75-79: Total years did you have jobs where you mixed, applied or were exposed in some other way to pesticides",NUMBER,3,0,FALSE,FALSE,13:47.0
+v0.9.0,WRKPEST,WRKPEST_AGE7579_HERBICDEXPOS_OL,379,"Aged 75-79: Mix, apply, or get exposed to herbicide in some other way at work during these years",NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,WRKPEST,WRKPEST_AGE7579_FUNGICDEXPOS_OL,380,"Aged 75-79: Mix, apply, or get exposed to fungicide in some other way at work during these years",NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,WRKPEST,WRKPEST_AGE7579_ALACHLOR_OL,386,"Aged 75-79: Mixed, applied, or exposed to Alachlor or Acetochlor",NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,WRKPEST,WRKPEST_AGE7579_24D_OL,385,"Aged 75-79: Mixed, applied, or exposed to 2,4-D",NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,WRKPEST,WRKPEST_AGE7579_UNSUREEXPOS_OL,383,"Aged 75-79: Unsure of type of pesticide you mixed, applied, or got exposed to in some other way at work during these years",NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,WRKPEST,WRKPEST_AGE7579_LANDSCAPEWRK_OL,371,Aged 75-79: Worked in Landscaping / Gardening / Groundskeeping,NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,WRKPEST,WRKPEST_AGE7579_GREENHSEWRK_OL,372,Aged 75-79: Worked in Nursery / Greenhouse,NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,WRKPEST,WRKPEST_AGE7579_PESTCTRLWRK_OL,373,Aged 75-79: Worked in Pest Contro,NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,WRKPEST,WRKPEST_AGE7579_FORESTRYWRK_OL,370,Aged 75-79: Worked in Forestry,NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,WRKPEST,WRKPEST_AGE7579_FARMRANCHWRK_OL,369,Aged 75-79: Worked in Farming or Ranching,NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,WRKPEST,WRKPEST_AGE7074_PESTCDCONCEN_WASH_OL,368,"Aged 70-74: When you got concentraed pesticide on your skin, did you usually stop what you were doing and wash it off?",NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,WRKPEST,WRKPEST_AGE7074_TRIFLURALIN_OL,361,"Aged 70-74: Mixed, applied, or exposed to Trifluralin",NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,WRKPEST,WRKPEST_AGE7074_ZIRAM_OL,362,"Aged 70-74: Mixed, applied, or exposed to Ziram or Zineb",NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,WRKPEST,WRKPEST_AGE7074_OTHER_OL,363,"Aged 70-74: Mixed, applied, or exposed to Other",NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,WRKPEST,WRKPEST_AGE7074_PEST_UNSURE_OL,364,Aged 70-74: Unsure of pesticide,NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,WRKPEST,WRKPEST_AGE7074_NOANS_OL,365,"Aged 70-74: Prefer not to answer mixed, applied, or exposed to",NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,WRKPEST,WRKPEST_AGE7074_PPE_OL,366,"Aged 70-74: When mixing or applying pesticides at work, did you wear some type of protective equitment more than half the time such as gloves, mask/respirator, goggles?",NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,WRKPEST,WRKPEST_AGE7074_SKIN_OL,367,Aged 70-74: Did you ever get concentrated pesticide on your skin?,NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,WRKPEST,WRKPEST_AGE7074_TERBUFOS_OL,360,"Aged 70-74: Mixed, applied, or exposed to Terbufos ",NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,WRKPEST,WRKPEST_AGE7074_ROTENONE_OL,359,"Aged 70-74: Mixed, applied, or exposed to Rotenone",NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,WRKPEST,WRKPEST_AGE7074_PHORATE_OL,357,"Aged 70-74: Mixed, applied, or exposed to Phorate (Thimate)",NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,WRKPEST,WRKPEST_AGE7074_PERMETHRIN_OL,358,"Aged 70-74: Mixed, applied, or exposed to Permethrin or similar pyrethroids (cypermethrin, deltamethrin)",NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,WRKPEST,WRKPEST_AGE7074_MANEB_OL,353,"Aged 70-74: Mixed, applied, or exposed to Maneb or Mancozeb",NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,WRKPEST,WRKPEST_AGE7074_PARAQUAT_OL,356,"Aged 70-74: Mixed, applied, or exposed to Paraquat",NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,WRKPEST,WRKPEST_AGE7074_PARATHION_OL,355,"Aged 70-74: Mixed, applied, or exposed to Parathion or parathion methyl",NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,WRKPEST,WRKPEST_AGE7074_METOLACHLOR_OL,354,"Aged 70-74: Mixed, applied, or exposed to Metolachlor",NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,WRKPEST,WRKPEST_AGE7074_GLYPHOSATE_OL,348,"Aged 70-74: Mixed, applied, or exposed to Glyphosate",NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,WRKPEST,WRKPEST_AGE7074_HEPTACHLOR_OL,349,"Aged 70-74: Mixed, applied, or exposed to Heptachlor",NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,WRKPEST,WRKPEST_AGE7074_HCB_OL,350,"Aged 70-74: Mixed, applied, or exposed to Hexachlorobenzene",NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,WRKPEST,WRKPEST_AGE7074_LINDANE_OL,351,"Aged 70-74: Mixed, applied, or exposed to Lindane (hexachlorohexane)",NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,WRKPEST,WRKPEST_AGE7074_MALATHION_OL,352,"Aged 70-74: Mixed, applied, or exposed to Malathion",NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,WRKPEST,WRKPEST_AGE7074_FIPRONIL_OL,347,"Aged 70-74: Mixed, applied, or exposed to Fipronil",NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,WRKPEST,WRKPEST_AGE7074_DIELDRIN_OL,345,"Aged 70-74: Mixed, applied, or exposed to Dieldrin",NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,WRKPEST,WRKPEST_AGE7074_DIQUAT_OL,346,"Aged 70-74: Mixed, applied, or exposed to Diquat",NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,WRKPEST,WRKPEST_AGE7074_DDT_OL,344,"Aged 70-74: Mixed, applied, or exposed to DDT",NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,WRKPEST,WRKPEST_AGE7074_COPPER_OL,342,"Aged 70-74: Mixed, applied, or exposed to copper compounds",NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,WRKPEST,WRKPEST_AGE7074_CYHALOTHRIN_OL,343,"Aged 70-74: Mixed, applied, or exposed to Cyhalothrin",NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,WRKPEST,WRKPEST_AGE7074_CHLORPHYRIFOS_OL,341,"Aged 70-74: Mixed, applied, or exposed to chlorphyrifos",NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,WRKPEST,WRKPEST_AGE7074_ATRAZINE_OL,337,"Aged 70-74: Mixed, applied, or exposed to Atrazine or Cyanazine",NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,WRKPEST,WRKPEST_AGE7074_CHLOROTHALONIL_OL,340,"Aged 70-74: Mixed, applied, or exposed to Chlorothalonil",NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,WRKPEST,WRKPEST_AGE7074_CHLORDANE_OL,339,"Aged 70-74: Mixed, applied, or exposed to Chlordane",NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,WRKPEST,WRKPEST_AGE7074_BENOMYL_OL,338,"Aged 70-74: Mixed, applied, or exposed to Benomyl",NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,WRKPEST,WRKPEST_AGE7074_ALDRIN_OL,336,"Aged 70-74: Mixed, applied, or exposed to Aldrin",NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,WRKPEST,WRKPEST_AGE7074_ALACHLOR_OL,335,"Aged 70-74: Mixed, applied, or exposed to Alachlor or Acetochlor",NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,WRKPEST,WRKPEST_AGE7074_UNSUREEXPOS_OL,332,"Aged 70-74: Unsure of type of pesticide you mixed, applied, or got exposed to in some other way at work during these years",NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,WRKPEST,WRKPEST_AGE7074_24D_OL,334,"Aged 70-74: Mixed, applied, or exposed to 2,4-D",NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,WRKPEST,WRKPEST_AGE7074_FUMIGANTEXPOS_OL,331,"Aged 70-74: Mix, apply, or get exposed to fumigants in some other way at work during these years",NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,WRKPEST,WRKPEST_AGE7074_INSCTCDEXPOS_OL,330,"Aged 70-74: Mix, apply, or get exposed to insecticide in some other way at work during these years",NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,WRKPEST,WRKPEST_AGE7074_HERBICDEXPOS_OL,328,"Aged 70-74: Mix, apply, or get exposed to herbicide in some other way at work during these years",NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,WRKPEST,WRKPEST_AGE7074_FUNGICDEXPOS_OL,329,"Aged 70-74: Mix, apply, or get exposed to fungicide in some other way at work during these years",NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,WRKPEST,WRKPEST_AGE7074_TOTLYR_OL,327,"Aged 70-74: Total years did you have jobs where you mixed, applied or were exposed in some other way to pesticides",NUMBER,3,0,FALSE,FALSE,13:47.0
+v0.9.0,WRKPEST,WRKPEST_AGE7074_BLDGMAINTWRK_OL,323,Aged 70-74: Worked in Building maintenance / janitorial,NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,WRKPEST,WRKPEST_AGE7074_OTHRWRK_OL,324,Aged 70-74: Worked in other,NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,WRKPEST,WRKPEST_AGE7074_UNSURE_OL,325,Aged 70-74: Unsure of industry,NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,WRKPEST,WRKPEST_AGE7074_NOANSWRK_OL,326,Aged 70-74: Prefer not to answer type of work,NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,WRKPEST,WRKPEST_AGE7074_LANDSCAPEWRK_OL,320,Aged 70-74: Worked in Landscaping / Gardening / Groundskeeping,NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,WRKPEST,WRKPEST_AGE7074_GREENHSEWRK_OL,321,Aged 70-74: Worked in Nursery / Greenhouse,NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,WRKPEST,WRKPEST_AGE7074_PESTCTRLWRK_OL,322,Aged 70-74: Worked in Pest Contro,NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,WRKPEST,WRKPEST_AGE6569_TRIFLURALIN_OL,310,"Aged 65-69: Mixed, applied, or exposed to Trifluralin",NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,WRKPEST,WRKPEST_AGE6569_ZIRAM_OL,311,"Aged 65-69: Mixed, applied, or exposed to Ziram or Zineb",NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,WRKPEST,WRKPEST_AGE6569_OTHER_OL,312,"Aged 65-69: Mixed, applied, or exposed to Other",NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,WRKPEST,WRKPEST_AGE6569_PEST_UNSURE_OL,313,Aged 65-69: Unsure of pesticide,NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,WRKPEST,WRKPEST_AGE6569_NOANS_OL,314,"Aged 65-69: Prefer not to answer mixed, applied, or exposed to",NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,WRKPEST,WRKPEST_AGE6569_PPE_OL,315,"Aged 65-69: When mixing or applying pesticides at work, did you wear some type of protective equitment more than half the time such as gloves, mask/respirator, goggles?",NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,WRKPEST,WRKPEST_AGE7074_FORESTRYWRK_OL,319,Aged 70-74: Worked in Forestry,NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,WRKPEST,WRKPEST_AGE7074_FARMRANCHWRK_OL,318,Aged 70-74: Worked in Farming or Ranching,NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,WRKPEST,WRKPEST_AGE6569_SKIN_OL,316,Aged 65-69: Did you ever get concentrated pesticide on your skin?,NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,WRKPEST,WRKPEST_AGE6569_PESTCDCONCEN_WASH_OL,317,"Aged 65-69: When you got concentraed pesticide on your skin, did you usually stop what you were doing and wash it off?",NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,WRKPEST,WRKPEST_AGE6569_ROTENONE_OL,308,"Aged 65-69: Mixed, applied, or exposed to Rotenone",NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,WRKPEST,WRKPEST_AGE6569_TERBUFOS_OL,309,"Aged 65-69: Mixed, applied, or exposed to Terbufos ",NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,WRKPEST,WRKPEST_AGE6569_PERMETHRIN_OL,307,"Aged 65-69: Mixed, applied, or exposed to Permethrin or similar pyrethroids (cypermethrin, deltamethrin)",NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,WRKPEST,WRKPEST_AGE6569_PARAQUAT_OL,305,"Aged 65-69: Mixed, applied, or exposed to Paraquat",NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,WRKPEST,WRKPEST_AGE6569_PHORATE_OL,306,"Aged 65-69: Mixed, applied, or exposed to Phorate (Thimate)",NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,WRKPEST,WRKPEST_AGE6569_METOLACHLOR_OL,303,"Aged 65-69: Mixed, applied, or exposed to Metolachlor",NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,WRKPEST,WRKPEST_AGE6569_PARATHION_OL,304,"Aged 65-69: Mixed, applied, or exposed to Parathion or parathion methyl",NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,WRKPEST,WRKPEST_AGE6569_MANEB_OL,302,"Aged 65-69: Mixed, applied, or exposed to Maneb or Mancozeb",NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,WRKPEST,WRKPEST_AGE6569_MALATHION_OL,301,"Aged 65-69: Mixed, applied, or exposed to Malathion",NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,WRKPEST,WRKPEST_AGE6569_HCB_OL,299,"Aged 65-69: Mixed, applied, or exposed to Hexachlorobenzene",NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,WRKPEST,WRKPEST_AGE6569_LINDANE_OL,300,"Aged 65-69: Mixed, applied, or exposed to Lindane (hexachlorohexane)",NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,WRKPEST,WRKPEST_AGE6569_HEPTACHLOR_OL,298,"Aged 65-69: Mixed, applied, or exposed to Heptachlor",NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,WRKPEST,WRKPEST_AGE6569_ALDRIN_OL,285,"Aged 65-69: Mixed, applied, or exposed to Aldrin",NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,WRKPEST,WRKPEST_AGE6569_ATRAZINE_OL,286,"Aged 65-69: Mixed, applied, or exposed to Atrazine or Cyanazine",NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,WRKPEST,WRKPEST_AGE6569_BENOMYL_OL,287,"Aged 65-69: Mixed, applied, or exposed to Benomyl",NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,WRKPEST,WRKPEST_AGE6569_CHLORDANE_OL,288,"Aged 65-69: Mixed, applied, or exposed to Chlordane",NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,WRKPEST,WRKPEST_AGE6569_CHLOROTHALONIL_OL,289,"Aged 65-69: Mixed, applied, or exposed to Chlorothalonil",NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,WRKPEST,WRKPEST_AGE6569_CHLORPHYRIFOS_OL,290,"Aged 65-69: Mixed, applied, or exposed to chlorphyrifos",NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,WRKPEST,WRKPEST_AGE6569_COPPER_OL,291,"Aged 65-69: Mixed, applied, or exposed to copper compounds",NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,WRKPEST,WRKPEST_AGE6569_CYHALOTHRIN_OL,292,"Aged 65-69: Mixed, applied, or exposed to Cyhalothrin",NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,WRKPEST,WRKPEST_AGE6569_DDT_OL,293,"Aged 65-69: Mixed, applied, or exposed to DDT",NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,WRKPEST,WRKPEST_AGE6569_DIELDRIN_OL,294,"Aged 65-69: Mixed, applied, or exposed to Dieldrin",NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,WRKPEST,WRKPEST_AGE6569_DIQUAT_OL,295,"Aged 65-69: Mixed, applied, or exposed to Diquat",NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,WRKPEST,WRKPEST_AGE6569_FIPRONIL_OL,296,"Aged 65-69: Mixed, applied, or exposed to Fipronil",NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,WRKPEST,WRKPEST_AGE6569_GLYPHOSATE_OL,297,"Aged 65-69: Mixed, applied, or exposed to Glyphosate",NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,WRKPEST,WRKPEST_AGE6569_24D_OL,283,"Aged 65-69: Mixed, applied, or exposed to 2,4-D",NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,WRKPEST,WRKPEST_AGE6569_ALACHLOR_OL,284,"Aged 65-69: Mixed, applied, or exposed to Alachlor or Acetochlor",NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,WRKPEST,WRKPEST_AGE6569_TOTLYR_OL,276,"Aged 65-69: Total years did you have jobs where you mixed, applied or were exposed in some other way to pesticides",NUMBER,3,0,FALSE,FALSE,13:47.0
+v0.9.0,WRKPEST,WRKPEST_AGE6569_HERBICDEXPOS_OL,277,"Aged 65-69: Mix, apply, or get exposed to herbicide in some other way at work during these years",NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,WRKPEST,WRKPEST_AGE6569_UNSUREEXPOS_OL,281,"Aged 65-69: Unsure of type of pesticide you mixed, applied, or got exposed to in some other way at work during these years",NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,WRKPEST,WRKPEST_AGE6569_FUMIGANTEXPOS_OL,280,"Aged 65-69: Mix, apply, or get exposed to fumigants in some other way at work during these years",NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,WRKPEST,WRKPEST_AGE6569_INSCTCDEXPOS_OL,279,"Aged 65-69: Mix, apply, or get exposed to insecticide in some other way at work during these years",NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,WRKPEST,WRKPEST_AGE6569_FUNGICDEXPOS_OL,278,"Aged 65-69: Mix, apply, or get exposed to fungicide in some other way at work during these years",NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,WRKPEST,WRKPEST_AGE6569_NOANSWRK_OL,275,Aged 65-69: Prefer not to answer type of work,NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,WRKPEST,WRKPEST_AGE6569_OTHRWRK_OL,273,Aged 65-69: Worked in other,NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,WRKPEST,WRKPEST_AGE6569_UNSURE_OL,274,Aged 65-69: Unsure of industry,NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,WRKPEST,WRKPEST_AGE6569_GREENHSEWRK_OL,270,Aged 65-69: Worked in Nursery / Greenhouse,NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,WRKPEST,WRKPEST_AGE6569_PESTCTRLWRK_OL,271,Aged 65-69: Worked in Pest Contro,NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,WRKPEST,WRKPEST_AGE6569_BLDGMAINTWRK_OL,272,Aged 65-69: Worked in Building maintenance / janitorial,NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,WRKPEST,WRKPEST_AGE6569_LANDSCAPEWRK_OL,269,Aged 65-69: Worked in Landscaping / Gardening / Groundskeeping,NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,WRKPEST,WRKPEST_AGE6569_FARMRANCHWRK_OL,267,Aged 65-69: Worked in Farming or Ranching,NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,WRKPEST,WRKPEST_AGE6064_TERBUFOS_OL,258,"Aged 60-64: Mixed, applied, or exposed to Terbufos ",NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,WRKPEST,WRKPEST_AGE6064_TRIFLURALIN_OL,259,"Aged 60-64: Mixed, applied, or exposed to Trifluralin",NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,WRKPEST,WRKPEST_AGE6064_ZIRAM_OL,260,"Aged 60-64: Mixed, applied, or exposed to Ziram or Zineb",NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,WRKPEST,WRKPEST_AGE6064_OTHER_OL,261,"Aged 60-64: Mixed, applied, or exposed to Other",NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,WRKPEST,WRKPEST_AGE6064_PEST_UNSURE_OL,262,Aged 60-64: Unsure of pesticide,NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,WRKPEST,WRKPEST_AGE6064_NOANS_OL,263,"Aged 60-64: Prefer not to answer mixed, applied, or exposed to",NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,WRKPEST,WRKPEST_AGE6064_PPE_OL,264,"Aged 60-64: When mixing or applying pesticides at work, did you wear some type of protective equitment more than half the time such as gloves, mask/respirator, goggles?",NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,WRKPEST,WRKPEST_AGE6064_SKIN_OL,265,Aged 60-64: Did you ever get concentrated pesticide on your skin?,NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,WRKPEST,WRKPEST_AGE6064_PESTCDCONCEN_WASH_OL,266,"Aged 60-64: When you got concentraed pesticide on your skin, did you usually stop what you were doing and wash it off?",NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,WRKPEST,WRKPEST_AGE6569_FORESTRYWRK_OL,268,Aged 65-69: Worked in Forestry,NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,WRKPEST,WRKPEST_AGE6064_METOLACHLOR_OL,252,"Aged 60-64: Mixed, applied, or exposed to Metolachlor",NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,WRKPEST,WRKPEST_AGE6064_PARATHION_OL,253,"Aged 60-64: Mixed, applied, or exposed to Parathion or parathion methyl",NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,WRKPEST,WRKPEST_AGE6064_PARAQUAT_OL,254,"Aged 60-64: Mixed, applied, or exposed to Paraquat",NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,WRKPEST,WRKPEST_AGE6064_PHORATE_OL,255,"Aged 60-64: Mixed, applied, or exposed to Phorate (Thimate)",NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,WRKPEST,WRKPEST_AGE6064_PERMETHRIN_OL,256,"Aged 60-64: Mixed, applied, or exposed to Permethrin or similar pyrethroids (cypermethrin, deltamethrin)",NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,WRKPEST,WRKPEST_AGE6064_ROTENONE_OL,257,"Aged 60-64: Mixed, applied, or exposed to Rotenone",NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,WRKPEST,WRKPEST_AGE6064_MANEB_OL,251,"Aged 60-64: Mixed, applied, or exposed to Maneb or Mancozeb",NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,WRKPEST,WRKPEST_AGE6064_MALATHION_OL,250,"Aged 60-64: Mixed, applied, or exposed to Malathion",NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,WRKPEST,WRKPEST_AGE6064_LINDANE_OL,249,"Aged 60-64: Mixed, applied, or exposed to Lindane (hexachlorohexane)",NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,WRKPEST,WRKPEST_AGE6064_HCB_OL,248,"Aged 60-64: Mixed, applied, or exposed to Hexachlorobenzene",NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,WRKPEST,WRKPEST_AGE6064_HEPTACHLOR_OL,247,"Aged 60-64: Mixed, applied, or exposed to Heptachlor",NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,WRKPEST,WRKPEST_AGE6064_GLYPHOSATE_OL,246,"Aged 60-64: Mixed, applied, or exposed to Glyphosate",NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,WRKPEST,WRKPEST_AGE6064_FIPRONIL_OL,245,"Aged 60-64: Mixed, applied, or exposed to Fipronil",NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,WRKPEST,WRKPEST_AGE6064_DIQUAT_OL,244,"Aged 60-64: Mixed, applied, or exposed to Diquat",NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,WRKPEST,WRKPEST_AGE6064_DDT_OL,242,"Aged 60-64: Mixed, applied, or exposed to DDT",NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,WRKPEST,WRKPEST_AGE6064_DIELDRIN_OL,243,"Aged 60-64: Mixed, applied, or exposed to Dieldrin",NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,WRKPEST,WRKPEST_AGE6064_ALDRIN_OL,234,"Aged 60-64: Mixed, applied, or exposed to Aldrin",NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,WRKPEST,WRKPEST_AGE6064_ATRAZINE_OL,235,"Aged 60-64: Mixed, applied, or exposed to Atrazine or Cyanazine",NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,WRKPEST,WRKPEST_AGE6064_BENOMYL_OL,236,"Aged 60-64: Mixed, applied, or exposed to Benomyl",NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,WRKPEST,WRKPEST_AGE6064_CHLORDANE_OL,237,"Aged 60-64: Mixed, applied, or exposed to Chlordane",NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,WRKPEST,WRKPEST_AGE6064_CHLOROTHALONIL_OL,238,"Aged 60-64: Mixed, applied, or exposed to Chlorothalonil",NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,WRKPEST,WRKPEST_AGE6064_CHLORPHYRIFOS_OL,239,"Aged 60-64: Mixed, applied, or exposed to chlorphyrifos",NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,WRKPEST,WRKPEST_AGE6064_COPPER_OL,240,"Aged 60-64: Mixed, applied, or exposed to copper compounds",NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,WRKPEST,WRKPEST_AGE6064_CYHALOTHRIN_OL,241,"Aged 60-64: Mixed, applied, or exposed to Cyhalothrin",NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,WRKPEST,WRKPEST_AGE6064_ALACHLOR_OL,233,"Aged 60-64: Mixed, applied, or exposed to Alachlor or Acetochlor",NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,WRKPEST,WRKPEST_AGE6064_UNSUREEXPOS_OL,230,"Aged 60-64: Unsure of type of pesticide you mixed, applied, or got exposed to in some other way at work during these years",NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,WRKPEST,WRKPEST_AGE6064_24D_OL,232,"Aged 60-64: Mixed, applied, or exposed to 2,4-D",NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,WRKPEST,WRKPEST_AGE6064_HERBICDEXPOS_OL,226,"Aged 60-64: Mix, apply, or get exposed to herbicide in some other way at work during these years",NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,WRKPEST,WRKPEST_AGE6064_FUNGICDEXPOS_OL,227,"Aged 60-64: Mix, apply, or get exposed to fungicide in some other way at work during these years",NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,WRKPEST,WRKPEST_AGE6064_INSCTCDEXPOS_OL,228,"Aged 60-64: Mix, apply, or get exposed to insecticide in some other way at work during these years",NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,WRKPEST,WRKPEST_AGE6064_FUMIGANTEXPOS_OL,229,"Aged 60-64: Mix, apply, or get exposed to fumigants in some other way at work during these years",NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,WRKPEST,WRKPEST_AGE6064_NOANSWRK_OL,224,Aged 60-64: Prefer not to answer type of work,NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,WRKPEST,WRKPEST_AGE6064_TOTLYR_OL,225,"Aged 60-64: Total years did you have jobs where you mixed, applied or were exposed in some other way to pesticides",NUMBER,3,0,FALSE,FALSE,13:47.0
+v0.9.0,WRKPEST,WRKPEST_AGE6064_UNSURE_OL,223,Aged 60-64: Unsure of industry,NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,WRKPEST,WRKPEST_AGE6064_PESTCTRLWRK_OL,220,Aged 60-64: Worked in Pest Contro,NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,WRKPEST,WRKPEST_AGE6064_OTHRWRK_OL,222,Aged 60-64: Worked in other,NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,WRKPEST,WRKPEST_AGE6064_BLDGMAINTWRK_OL,221,Aged 60-64: Worked in Building maintenance / janitorial,NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,WRKPEST,WRKPEST_AGE6064_GREENHSEWRK_OL,219,Aged 60-64: Worked in Nursery / Greenhouse,NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,WRKPEST,WRKPEST_AGE6064_FORESTRYWRK_OL,217,Aged 60-64: Worked in Forestry,NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,WRKPEST,WRKPEST_AGE6064_LANDSCAPEWRK_OL,218,Aged 60-64: Worked in Landscaping / Gardening / Groundskeeping,NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,WRKPEST,WRKPEST_AGE5059_PESTCDCONCEN_WASH_OL,215,"Aged 50-59: When you got concentraed pesticide on your skin, did you usually stop what you were doing and wash it off?",NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,WRKPEST,WRKPEST_AGE6064_FARMRANCHWRK_OL,216,Aged 60-64: Worked in Farming or Ranching,NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,WRKPEST,WRKPEST_AGE5059_PPE_OL,213,"Aged 50-59: When mixing or applying pesticides at work, did you wear some type of protective equitment more than half the time such as gloves, mask/respirator, goggles?",NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,WRKPEST,WRKPEST_AGE5059_SKIN_OL,214,Aged 50-59: Did you ever get concentrated pesticide on your skin?,NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,WRKPEST,WRKPEST_AGE5059_NOANS_OL,212,"Aged 50-59: Prefer not to answer mixed, applied, or exposed to",NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,WRKPEST,WRKPEST_AGE5059_OTHER_OL,210,"Aged 50-59: Mixed, applied, or exposed to Other",NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,WRKPEST,WRKPEST_AGE5059_PEST_UNSURE_OL,211,Aged 50-59: Unsure of pesticide,NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,WRKPEST,WRKPEST_AGE5059_ZIRAM_OL,209,"Aged 50-59: Mixed, applied, or exposed to Ziram or Zineb",NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,WRKPEST,WRKPEST_AGE5059_TERBUFOS_OL,207,"Aged 50-59: Mixed, applied, or exposed to Terbufos ",NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,WRKPEST,WRKPEST_AGE5059_TRIFLURALIN_OL,208,"Aged 50-59: Mixed, applied, or exposed to Trifluralin",NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,WRKPEST,WRKPEST_AGE5059_PERMETHRIN_OL,205,"Aged 50-59: Mixed, applied, or exposed to Permethrin or similar pyrethroids (cypermethrin, deltamethrin)",NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,WRKPEST,WRKPEST_AGE5059_ROTENONE_OL,206,"Aged 50-59: Mixed, applied, or exposed to Rotenone",NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,WRKPEST,WRKPEST_AGE5059_METOLACHLOR_OL,201,"Aged 50-59: Mixed, applied, or exposed to Metolachlor",NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,WRKPEST,WRKPEST_AGE5059_PARATHION_OL,202,"Aged 50-59: Mixed, applied, or exposed to Parathion or parathion methyl",NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,WRKPEST,WRKPEST_AGE5059_PARAQUAT_OL,203,"Aged 50-59: Mixed, applied, or exposed to Paraquat",NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,WRKPEST,WRKPEST_AGE5059_PHORATE_OL,204,"Aged 50-59: Mixed, applied, or exposed to Phorate (Thimate)",NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,WRKPEST,WRKPEST_AGE5059_LINDANE_OL,198,"Aged 50-59: Mixed, applied, or exposed to Lindane (hexachlorohexane)",NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,WRKPEST,WRKPEST_AGE5059_MALATHION_OL,199,"Aged 50-59: Mixed, applied, or exposed to Malathion",NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,WRKPEST,WRKPEST_AGE5059_MANEB_OL,200,"Aged 50-59: Mixed, applied, or exposed to Maneb or Mancozeb",NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,WRKPEST,WRKPEST_AGE5059_HCB_OL,197,"Aged 50-59: Mixed, applied, or exposed to Hexachlorobenzene",NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,WRKPEST,WRKPEST_AGE5059_GLYPHOSATE_OL,195,"Aged 50-59: Mixed, applied, or exposed to Glyphosate",NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,WRKPEST,WRKPEST_AGE5059_HEPTACHLOR_OL,196,"Aged 50-59: Mixed, applied, or exposed to Heptachlor",NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,WRKPEST,WRKPEST_AGE5059_DIELDRIN_OL,192,"Aged 50-59: Mixed, applied, or exposed to Dieldrin",NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,WRKPEST,WRKPEST_AGE5059_DIQUAT_OL,193,"Aged 50-59: Mixed, applied, or exposed to Diquat",NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,WRKPEST,WRKPEST_AGE5059_FIPRONIL_OL,194,"Aged 50-59: Mixed, applied, or exposed to Fipronil",NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,WRKPEST,WRKPEST_AGE5059_CYHALOTHRIN_OL,190,"Aged 50-59: Mixed, applied, or exposed to Cyhalothrin",NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,WRKPEST,WRKPEST_AGE5059_DDT_OL,191,"Aged 50-59: Mixed, applied, or exposed to DDT",NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,WRKPEST,WRKPEST_AGE5059_ALDRIN_OL,183,"Aged 50-59: Mixed, applied, or exposed to Aldrin",NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,WRKPEST,WRKPEST_AGE5059_ATRAZINE_OL,184,"Aged 50-59: Mixed, applied, or exposed to Atrazine or Cyanazine",NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,WRKPEST,WRKPEST_AGE5059_BENOMYL_OL,185,"Aged 50-59: Mixed, applied, or exposed to Benomyl",NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,WRKPEST,WRKPEST_AGE5059_CHLORDANE_OL,186,"Aged 50-59: Mixed, applied, or exposed to Chlordane",NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,WRKPEST,WRKPEST_AGE5059_CHLOROTHALONIL_OL,187,"Aged 50-59: Mixed, applied, or exposed to Chlorothalonil",NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,WRKPEST,WRKPEST_AGE5059_CHLORPHYRIFOS_OL,188,"Aged 50-59: Mixed, applied, or exposed to chlorphyrifos",NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,WRKPEST,WRKPEST_AGE5059_COPPER_OL,189,"Aged 50-59: Mixed, applied, or exposed to copper compounds",NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,WRKPEST,WRKPEST_AGE5059_24D_OL,181,"Aged 50-59: Mixed, applied, or exposed to 2,4-D",NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,WRKPEST,WRKPEST_AGE5059_ALACHLOR_OL,182,"Aged 50-59: Mixed, applied, or exposed to Alachlor or Acetochlor",NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,WRKPEST,WRKPEST_AGE5059_UNSUREEXPOS_OL,179,"Aged 50-59: Unsure of type of pesticide you mixed, applied, or got exposed to in some other way at work during these years",NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,WRKPEST,WRKPEST_AGE5059_FUMIGANTEXPOS_OL,178,"Aged 50-59: Mix, apply, or get exposed to fumigants in some other way at work during these years",NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,WRKPEST,WRKPEST_AGE5059_INSCTCDEXPOS_OL,177,"Aged 50-59: Mix, apply, or get exposed to insecticide in some other way at work during these years",NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,WRKPEST,WRKPEST_AGE5059_HERBICDEXPOS_OL,175,"Aged 50-59: Mix, apply, or get exposed to herbicide in some other way at work during these years",NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,WRKPEST,WRKPEST_AGE5059_FUNGICDEXPOS_OL,176,"Aged 50-59: Mix, apply, or get exposed to fungicide in some other way at work during these years",NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,WRKPEST,WRKPEST_AGE5059_OTHRWRK_OL,171,Aged 50-59: Worked in other,NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,WRKPEST,WRKPEST_AGE5059_UNSURE_OL,172,Aged 50-59: Unsure of industry,NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,WRKPEST,WRKPEST_AGE5059_NOANSWRK_OL,173,Aged 50-59: Prefer not to answer type of work,NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,WRKPEST,WRKPEST_AGE5059_TOTLYR_OL,174,"Aged 50-59: Total years did you have jobs where you mixed, applied or were exposed in some other way to pesticides",NUMBER,3,0,FALSE,FALSE,13:47.0
+v0.9.0,WRKPEST,WRKPEST_AGE5059_FORESTRYWRK_OL,166,Aged 50-59: Worked in Forestry,NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,WRKPEST,WRKPEST_AGE5059_LANDSCAPEWRK_OL,167,Aged 50-59: Worked in Landscaping / Gardening / Groundskeeping,NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,WRKPEST,WRKPEST_AGE5059_GREENHSEWRK_OL,168,Aged 50-59: Worked in Nursery / Greenhouse,NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,WRKPEST,WRKPEST_AGE5059_PESTCTRLWRK_OL,169,Aged 50-59: Worked in Pest Contro,NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,WRKPEST,WRKPEST_AGE4049_NOANS_OL,161,"Aged 40-49: Prefer not to answer mixed, applied, or exposed to",NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,WRKPEST,WRKPEST_AGE5059_BLDGMAINTWRK_OL,170,Aged 50-59: Worked in Building maintenance / janitorial,NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,WRKPEST,WRKPEST_AGE5059_FARMRANCHWRK_OL,165,Aged 50-59: Worked in Farming or Ranching,NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,WRKPEST,WRKPEST_AGE4049_PESTCDCONCEN_WASH_OL,164,"Aged 40-49: When you got concentraed pesticide on your skin, did you usually stop what you were doing and wash it off?",NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,WRKPEST,WRKPEST_AGE4049_PPE_OL,162,"Aged 40-49: When mixing or applying pesticides at work, did you wear some type of protective equitment more than half the time such as gloves, mask/respirator, goggles?",NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,WRKPEST,WRKPEST_AGE4049_SKIN_OL,163,Aged 40-49: Did you ever get concentrated pesticide on your skin?,NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,WRKPEST,WRKPEST_AGE4049_LINDANE_OL,147,"Aged 40-49: Mixed, applied, or exposed to Lindane (hexachlorohexane)",NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,WRKPEST,WRKPEST_AGE4049_MALATHION_OL,148,"Aged 40-49: Mixed, applied, or exposed to Malathion",NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,WRKPEST,WRKPEST_AGE4049_MANEB_OL,149,"Aged 40-49: Mixed, applied, or exposed to Maneb or Mancozeb",NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,WRKPEST,WRKPEST_AGE4049_METOLACHLOR_OL,150,"Aged 40-49: Mixed, applied, or exposed to Metolachlor",NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,WRKPEST,WRKPEST_AGE4049_PARATHION_OL,151,"Aged 40-49: Mixed, applied, or exposed to Parathion or parathion methyl",NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,WRKPEST,WRKPEST_AGE4049_PARAQUAT_OL,152,"Aged 40-49: Mixed, applied, or exposed to Paraquat",NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,WRKPEST,WRKPEST_AGE4049_PHORATE_OL,153,"Aged 40-49: Mixed, applied, or exposed to Phorate (Thimate)",NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,WRKPEST,WRKPEST_AGE4049_PERMETHRIN_OL,154,"Aged 40-49: Mixed, applied, or exposed to Permethrin or similar pyrethroids (cypermethrin, deltamethrin)",NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,WRKPEST,WRKPEST_AGE4049_ROTENONE_OL,155,"Aged 40-49: Mixed, applied, or exposed to Rotenone",NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,WRKPEST,WRKPEST_AGE4049_TERBUFOS_OL,156,"Aged 40-49: Mixed, applied, or exposed to Terbufos ",NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,WRKPEST,WRKPEST_AGE4049_TRIFLURALIN_OL,157,"Aged 40-49: Mixed, applied, or exposed to Trifluralin",NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,WRKPEST,WRKPEST_AGE4049_ZIRAM_OL,158,"Aged 40-49: Mixed, applied, or exposed to Ziram or Zineb",NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,WRKPEST,WRKPEST_AGE4049_OTHER_OL,159,"Aged 40-49: Mixed, applied, or exposed to Other",NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,WRKPEST,WRKPEST_AGE4049_PEST_UNSURE_OL,160,Aged 40-49: Unsure of pesticide,NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,WRKPEST,WRKPEST_AGE4049_HCB_OL,146,"Aged 40-49: Mixed, applied, or exposed to Hexachlorobenzene",NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,WRKPEST,WRKPEST_AGE4049_HEPTACHLOR_OL,145,"Aged 40-49: Mixed, applied, or exposed to Heptachlor",NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,WRKPEST,WRKPEST_AGE4049_GLYPHOSATE_OL,144,"Aged 40-49: Mixed, applied, or exposed to Glyphosate",NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,WRKPEST,WRKPEST_AGE4049_FIPRONIL_OL,143,"Aged 40-49: Mixed, applied, or exposed to Fipronil",NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,WRKPEST,WRKPEST_AGE4049_DIQUAT_OL,142,"Aged 40-49: Mixed, applied, or exposed to Diquat",NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,WRKPEST,WRKPEST_AGE4049_DDT_OL,140,"Aged 40-49: Mixed, applied, or exposed to DDT",NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,WRKPEST,WRKPEST_AGE4049_DIELDRIN_OL,141,"Aged 40-49: Mixed, applied, or exposed to Dieldrin",NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,WRKPEST,WRKPEST_AGE4049_COPPER_OL,138,"Aged 40-49: Mixed, applied, or exposed to copper compounds",NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,WRKPEST,WRKPEST_AGE4049_CYHALOTHRIN_OL,139,"Aged 40-49: Mixed, applied, or exposed to Cyhalothrin",NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,WRKPEST,WRKPEST_AGE4049_UNSUREEXPOS_OL,128,"Aged 40-49: Unsure of type of pesticide you mixed, applied, or got exposed to in some other way at work during these years",NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,WRKPEST,WRKPEST_AGE4049_24D_OL,130,"Aged 40-49: Mixed, applied, or exposed to 2,4-D",NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,WRKPEST,WRKPEST_AGE4049_ALACHLOR_OL,131,"Aged 40-49: Mixed, applied, or exposed to Alachlor or Acetochlor",NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,WRKPEST,WRKPEST_AGE4049_ALDRIN_OL,132,"Aged 40-49: Mixed, applied, or exposed to Aldrin",NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,WRKPEST,WRKPEST_AGE4049_ATRAZINE_OL,133,"Aged 40-49: Mixed, applied, or exposed to Atrazine or Cyanazine",NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,WRKPEST,WRKPEST_AGE4049_BENOMYL_OL,134,"Aged 40-49: Mixed, applied, or exposed to Benomyl",NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,WRKPEST,WRKPEST_AGE4049_CHLORDANE_OL,135,"Aged 40-49: Mixed, applied, or exposed to Chlordane",NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,WRKPEST,WRKPEST_AGE4049_CHLOROTHALONIL_OL,136,"Aged 40-49: Mixed, applied, or exposed to Chlorothalonil",NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,WRKPEST,WRKPEST_AGE4049_CHLORPHYRIFOS_OL,137,"Aged 40-49: Mixed, applied, or exposed to chlorphyrifos",NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,WRKPEST,WRKPEST_AGE4049_FUMIGANTEXPOS_OL,127,"Aged 40-49: Mix, apply, or get exposed to fumigants in some other way at work during these years",NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,WRKPEST,WRKPEST_AGE4049_INSCTCDEXPOS_OL,126,"Aged 40-49: Mix, apply, or get exposed to insecticide in some other way at work during these years",NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,WRKPEST,WRKPEST_AGE4049_FUNGICDEXPOS_OL,125,"Aged 40-49: Mix, apply, or get exposed to fungicide in some other way at work during these years",NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,WRKPEST,WRKPEST_AGE4049_HERBICDEXPOS_OL,124,"Aged 40-49: Mix, apply, or get exposed to herbicide in some other way at work during these years",NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,WRKPEST,WRKPEST_AGE4049_TOTLYR_OL,123,"Aged 40-49: Total years did you have jobs where you mixed, applied or were exposed in some other way to pesticides",NUMBER,3,0,FALSE,FALSE,13:47.0
+v0.9.0,WRKPEST,WRKPEST_AGE4049_NOANSWRK_OL,122,Aged 40-49: Prefer not to answer type of work,NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,WRKPEST,WRKPEST_AGE4049_UNSURE_OL,121,Aged 40-49: Unsure of industry,NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,WRKPEST,WRKPEST_AGE4049_FARMRANCHWRK_OL,114,Aged 40-49: Worked in Farming or Ranching,NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,WRKPEST,WRKPEST_AGE4049_FORESTRYWRK_OL,115,Aged 40-49: Worked in Forestry,NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,WRKPEST,WRKPEST_AGE4049_LANDSCAPEWRK_OL,116,Aged 40-49: Worked in Landscaping / Gardening / Groundskeeping,NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,WRKPEST,WRKPEST_AGE4049_GREENHSEWRK_OL,117,Aged 40-49: Worked in Nursery / Greenhouse,NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,WRKPEST,WRKPEST_AGE4049_PESTCTRLWRK_OL,118,Aged 40-49: Worked in Pest Contro,NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,WRKPEST,WRKPEST_AGE4049_BLDGMAINTWRK_OL,119,Aged 40-49: Worked in Building maintenance / janitorial,NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,WRKPEST,WRKPEST_AGE4049_OTHRWRK_OL,120,Aged 40-49: Worked in other,NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,WRKPEST,WRKPEST_AGE3039_NOANS_OL,110,"Aged 30-39: Prefer not to answer mixed, applied, or exposed to",NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,WRKPEST,WRKPEST_AGE3039_PPE_OL,111,"Aged 30-39: When mixing or applying pesticides at work, did you wear some type of protective equitment more than half the time such as gloves, mask/respirator, goggles?",NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,WRKPEST,WRKPEST_AGE3039_SKIN_OL,112,Aged 30-39: Did you ever get concentrated pesticide on your skin?,NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,WRKPEST,WRKPEST_AGE3039_PESTCDCONCEN_WASH_OL,113,"Aged 30-39: When you got concentraed pesticide on your skin, did you usually stop what you were doing and wash it off?",NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,WRKPEST,WRKPEST_AGE3039_PARAQUAT_OL,101,"Aged 30-39: Mixed, applied, or exposed to Paraquat",NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,WRKPEST,WRKPEST_AGE3039_PHORATE_OL,102,"Aged 30-39: Mixed, applied, or exposed to Phorate (Thimate)",NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,WRKPEST,WRKPEST_AGE3039_PERMETHRIN_OL,103,"Aged 30-39: Mixed, applied, or exposed to Permethrin or similar pyrethroids (cypermethrin, deltamethrin)",NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,WRKPEST,WRKPEST_AGE3039_ROTENONE_OL,104,"Aged 30-39: Mixed, applied, or exposed to Rotenone",NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,WRKPEST,WRKPEST_AGE3039_TERBUFOS_OL,105,"Aged 30-39: Mixed, applied, or exposed to Terbufos ",NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,WRKPEST,WRKPEST_AGE3039_TRIFLURALIN_OL,106,"Aged 30-39: Mixed, applied, or exposed to Trifluralin",NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,WRKPEST,WRKPEST_AGE3039_ZIRAM_OL,107,"Aged 30-39: Mixed, applied, or exposed to Ziram or Zineb",NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,WRKPEST,WRKPEST_AGE3039_OTHER_OL,108,"Aged 30-39: Mixed, applied, or exposed to Other",NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,WRKPEST,WRKPEST_AGE3039_PEST_UNSURE_OL,109,Aged 30-39: Unsure of pesticide,NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,WRKPEST,WRKPEST_AGE3039_HEPTACHLOR_OL,94,"Aged 30-39: Mixed, applied, or exposed to Heptachlor",NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,WRKPEST,WRKPEST_AGE3039_HCB_OL,95,"Aged 30-39: Mixed, applied, or exposed to Hexachlorobenzene",NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,WRKPEST,WRKPEST_AGE3039_LINDANE_OL,96,"Aged 30-39: Mixed, applied, or exposed to Lindane (hexachlorohexane)",NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,WRKPEST,WRKPEST_AGE3039_MALATHION_OL,97,"Aged 30-39: Mixed, applied, or exposed to Malathion",NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,WRKPEST,WRKPEST_AGE3039_MANEB_OL,98,"Aged 30-39: Mixed, applied, or exposed to Maneb or Mancozeb",NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,WRKPEST,WRKPEST_AGE3039_METOLACHLOR_OL,99,"Aged 30-39: Mixed, applied, or exposed to Metolachlor",NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,WRKPEST,WRKPEST_AGE3039_PARATHION_OL,100,"Aged 30-39: Mixed, applied, or exposed to Parathion or parathion methyl",NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,WRKPEST,WRKPEST_AGE3039_GLYPHOSATE_OL,93,"Aged 30-39: Mixed, applied, or exposed to Glyphosate",NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,WRKPEST,WRKPEST_AGE3039_ALDRIN_OL,81,"Aged 30-39: Mixed, applied, or exposed to Aldrin",NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,WRKPEST,WRKPEST_AGE3039_ATRAZINE_OL,82,"Aged 30-39: Mixed, applied, or exposed to Atrazine or Cyanazine",NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,WRKPEST,WRKPEST_AGE3039_BENOMYL_OL,83,"Aged 30-39: Mixed, applied, or exposed to Benomyl",NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,WRKPEST,WRKPEST_AGE3039_CHLORDANE_OL,84,"Aged 30-39: Mixed, applied, or exposed to Chlordane",NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,WRKPEST,WRKPEST_AGE3039_CHLOROTHALONIL_OL,85,"Aged 30-39: Mixed, applied, or exposed to Chlorothalonil",NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,WRKPEST,WRKPEST_AGE3039_CHLORPHYRIFOS_OL,86,"Aged 30-39: Mixed, applied, or exposed to chlorphyrifos",NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,WRKPEST,WRKPEST_AGE3039_COPPER_OL,87,"Aged 30-39: Mixed, applied, or exposed to copper compounds",NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,WRKPEST,WRKPEST_AGE3039_CYHALOTHRIN_OL,88,"Aged 30-39: Mixed, applied, or exposed to Cyhalothrin",NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,WRKPEST,WRKPEST_AGE3039_DDT_OL,89,"Aged 30-39: Mixed, applied, or exposed to DDT",NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,WRKPEST,WRKPEST_AGE3039_DIELDRIN_OL,90,"Aged 30-39: Mixed, applied, or exposed to Dieldrin",NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,WRKPEST,WRKPEST_AGE3039_DIQUAT_OL,91,"Aged 30-39: Mixed, applied, or exposed to Diquat",NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,WRKPEST,WRKPEST_AGE3039_FIPRONIL_OL,92,"Aged 30-39: Mixed, applied, or exposed to Fipronil",NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,WRKPEST,WRKPEST_AGE3039_24D_OL,79,"Aged 30-39: Mixed, applied, or exposed to 2,4-D",NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,WRKPEST,WRKPEST_AGE3039_ALACHLOR_OL,80,"Aged 30-39: Mixed, applied, or exposed to Alachlor or Acetochlor",NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,WRKPEST,WRKPEST_AGE3039_INSCTCDEXPOS_OL,75,"Aged 30-39: Mix, apply, or get exposed to insecticide in some other way at work during these years",NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,WRKPEST,WRKPEST_AGE3039_FUMIGANTEXPOS_OL,76,"Aged 30-39: Mix, apply, or get exposed to fumigants in some other way at work during these years",NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,WRKPEST,WRKPEST_AGE3039_UNSUREEXPOS_OL,77,"Aged 30-39: Unsure of type of pesticide you mixed, applied, or got exposed to in some other way at work during these years",NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,WRKPEST,WRKPEST_AGE3039_GREENHSEWRK_OL,66,Aged 30-39: Worked in Nursery / Greenhouse,NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,WRKPEST,WRKPEST_AGE3039_PESTCTRLWRK_OL,67,Aged 30-39: Worked in Pest Contro,NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,WRKPEST,WRKPEST_AGE3039_BLDGMAINTWRK_OL,68,Aged 30-39: Worked in Building maintenance / janitorial,NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,WRKPEST,WRKPEST_AGE3039_OTHRWRK_OL,69,Aged 30-39: Worked in other,NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,WRKPEST,WRKPEST_AGE3039_UNSURE_OL,70,Aged 30-39: Unsure of industry,NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,WRKPEST,WRKPEST_AGE3039_NOANSWRK_OL,71,Aged 30-39: Prefer not to answer type of work,NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,WRKPEST,WRKPEST_AGE3039_TOTLYR_OL,72,"Aged 30-39: Total years did you have jobs where you mixed, applied or were exposed in some other way to pesticides",NUMBER,3,0,FALSE,FALSE,13:47.0
+v0.9.0,WRKPEST,WRKPEST_AGE3039_HERBICDEXPOS_OL,73,"Aged 30-39: Mix, apply, or get exposed to herbicide in some other way at work during these years",NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,WRKPEST,WRKPEST_AGE3039_FUNGICDEXPOS_OL,74,"Aged 30-39: Mix, apply, or get exposed to fungicide in some other way at work during these years",NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,WRKPEST,WRKPEST_AGE3039_FARMRANCHWRK_OL,63,Aged 30-39: Worked in Farming or Ranching,NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,WRKPEST,WRKPEST_AGE3039_FORESTRYWRK_OL,64,Aged 30-39: Worked in Forestry,NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,WRKPEST,WRKPEST_AGE3039_LANDSCAPEWRK_OL,65,Aged 30-39: Worked in Landscaping / Gardening / Groundskeeping,NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,WRKPEST,WRKPEST_AGE1829_SKIN_OL,61,Aged 18-29: Did you ever get concentrated pesticide on your skin?,NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,WRKPEST,WRKPEST_AGE1829_PESTCDCONCEN_WASH_OL,62,"Aged 18-29: When you got concentraed pesticide on your skin, did you usually stop what you were doing and wash it off?",NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,WRKPEST,WRKPEST_AGE1829_PEST_UNSURE_OL,58,Aged 18-29: Unsure of pesticide,NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,WRKPEST,WRKPEST_AGE1829_NOANS_OL,59,"Aged 18-29: Prefer not to answer mixed, applied, or exposed to",NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,WRKPEST,WRKPEST_AGE1829_PPE_OL,60,"Aged 18-29: When mixing or applying pesticides at work, did you wear some type of protective equitment more than half the time such as gloves, mask/respirator, goggles?",NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,WRKPEST,WRKPEST_AGE1829_TRIFLURALIN_OL,55,"Aged 18-29: Mixed, applied, or exposed to Trifluralin",NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,WRKPEST,WRKPEST_AGE1829_ZIRAM_OL,56,"Aged 18-29: Mixed, applied, or exposed to Ziram or Zineb",NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,WRKPEST,WRKPEST_AGE1829_OTHER_OL,57,"Aged 18-29: Mixed, applied, or exposed to Other",NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,WRKPEST,WRKPEST_AGE1829_TERBUFOS_OL,54,"Aged 18-29: Mixed, applied, or exposed to Terbufos ",NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,WRKPEST,WRKPEST_AGE1829_PHORATE_OL,51,"Aged 18-29: Mixed, applied, or exposed to Phorate (Thimate)",NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,WRKPEST,WRKPEST_AGE1829_PERMETHRIN_OL,52,"Aged 18-29: Mixed, applied, or exposed to Permethrin or similar pyrethroids (cypermethrin, deltamethrin)",NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,WRKPEST,WRKPEST_AGE1829_ROTENONE_OL,53,"Aged 18-29: Mixed, applied, or exposed to Rotenone",NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,WRKPEST,WRKPEST_AGE1829_PARATHION_OL,49,"Aged 18-29: Mixed, applied, or exposed to Parathion or parathion methyl",NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,WRKPEST,WRKPEST_AGE1829_PARAQUAT_OL,50,"Aged 18-29: Mixed, applied, or exposed to Paraquat",NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,WRKPEST,WRKPEST_AGE1829_METOLACHLOR_OL,48,"Aged 18-29: Mixed, applied, or exposed to Metolachlor",NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,WRKPEST,WRKPEST_AGE1829_MANEB_OL,47,"Aged 18-29: Mixed, applied, or exposed to Maneb or Mancozeb",NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,WRKPEST,WRKPEST_AGE1829_MALATHION_OL,46,"Aged 18-29: Mixed, applied, or exposed to Malathion",NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,WRKPEST,WRKPEST_AGE1829_DDT_OL,38,"Aged 18-29: Mixed, applied, or exposed to DDT",NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,WRKPEST,WRKPEST_AGE1829_DIELDRIN_OL,39,"Aged 18-29: Mixed, applied, or exposed to Dieldrin",NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,WRKPEST,WRKPEST_AGE1829_DIQUAT_OL,40,"Aged 18-29: Mixed, applied, or exposed to Diquat",NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,WRKPEST,WRKPEST_AGE1829_FIPRONIL_OL,41,"Aged 18-29: Mixed, applied, or exposed to Fipronil",NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,WRKPEST,WRKPEST_AGE1829_GLYPHOSATE_OL,42,"Aged 18-29: Mixed, applied, or exposed to Glyphosate",NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,WRKPEST,WRKPEST_AGE1829_HEPTACHLOR_OL,43,"Aged 18-29: Mixed, applied, or exposed to Heptachlor",NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,WRKPEST,WRKPEST_AGE1829_HCB_OL,44,"Aged 18-29: Mixed, applied, or exposed to Hexachlorobenzene",NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,WRKPEST,WRKPEST_AGE1829_LINDANE_OL,45,"Aged 18-29: Mixed, applied, or exposed to Lindane (hexachlorohexane)",NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,WRKPEST,WRKPEST_AGE1829_CYHALOTHRIN_OL,37,"Aged 18-29: Mixed, applied, or exposed to Cyhalothrin",NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,WRKPEST,WRKPEST_AGE1829_CHLORPHYRIFOS_OL,35,"Aged 18-29: Mixed, applied, or exposed to chlorphyrifos",NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,WRKPEST,WRKPEST_AGE1829_COPPER_OL,36,"Aged 18-29: Mixed, applied, or exposed to copper compounds",NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,WRKPEST,WRKPEST_AGE1829_CHLOROTHALONIL_OL,34,"Aged 18-29: Mixed, applied, or exposed to Chlorothalonil",NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,WRKPEST,WRKPEST_AGE1829_ALDRIN_OL,30,"Aged 18-29: Mixed, applied, or exposed to Aldrin",NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,WRKPEST,WRKPEST_AGE1829_ATRAZINE_OL,31,"Aged 18-29: Mixed, applied, or exposed to Atrazine or Cyanazine",NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,WRKPEST,WRKPEST_AGE1829_BENOMYL_OL,32,"Aged 18-29: Mixed, applied, or exposed to Benomyl",NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,WRKPEST,WRKPEST_AGE1829_CHLORDANE_OL,33,"Aged 18-29: Mixed, applied, or exposed to Chlordane",NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,WRKPEST,WRKPEST_AGE1829_ALACHLOR_OL,29,"Aged 18-29: Mixed, applied, or exposed to Alachlor or Acetochlor",NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,WRKPEST,WRKPEST_AGE1829_24D_OL,28,"Aged 18-29: Mixed, applied, or exposed to 2,4-D",NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,WRKPEST,WRKPEST_AGE1829_UNSUREEXPOS_OL,26,"Aged 18-29: Unsure of type of pesticide you mixed, applied, or got exposed to in some other way at work during these years",NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,WRKPEST,WRKPEST_AGE1829_FUMIGANTEXPOS_OL,25,"Aged 18-29: Mix, apply, or get exposed to fumigants in some other way at work during these years",NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,WRKPEST,WRKPEST_AGE1829_HERBICDEXPOS_OL,22,"Aged 18-29: Mix, apply, or get exposed to herbicide in some other way at work during these years",NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,WRKPEST,WRKPEST_AGE1829_INSCTCDEXPOS_OL,24,"Aged 18-29: Mix, apply, or get exposed to insecticide in some other way at work during these years",NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,WRKPEST,WRKPEST_AGE1829_FUNGICDEXPOS_OL,23,"Aged 18-29: Mix, apply, or get exposed to fungicide in some other way at work during these years",NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,WRKPEST,WRKPEST_AGE1829_TOTLYR_OL,21,"Aged 18-29: Total years did you have jobs where you mixed, applied or were exposed in some other way to pesticides",NUMBER,3,0,FALSE,FALSE,13:47.0
+v0.9.0,WRKPEST,WRKPEST_AGE1829_NOANSWRK_OL,20,Aged 18-29: Prefer not to answer type of work,NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,WRKPEST,WRKPEST_AGE1829_PESTCTRLWRK_OL,16,Aged 18-29: Worked in Pest Contro,NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,WRKPEST,WRKPEST_AGE1829_UNSURE_OL,19,Aged 18-29: Unsure of industry,NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,WRKPEST,WRKPEST_AGE1829_OTHRWRK_OL,18,Aged 18-29: Worked in other,NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,WRKPEST,WRKPEST_AGE1829_BLDGMAINTWRK_OL,17,Aged 18-29: Worked in Building maintenance / janitorial,NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,WRKPEST,WRKPEST_AGE1829_GREENHSEWRK_OL,15,Aged 18-29: Worked in Nursery / Greenhouse,NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,WRKPEST,WRKPEST_AGE1829_LANDSCAPEWRK_OL,14,Aged 18-29: Worked in Landscaping / Gardening / Groundskeeping,NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,WRKPEST,WRKPEST_AGE1829_FORESTRYWRK_OL,13,Aged 18-29: Worked in Forestry,NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,WRKPEST,WRKPEST_AGE6064_OL,7,Aged 60-64 when you had a JOB in which you used pesticides?,NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,WRKPEST,WRKPEST_AGE6569_OL,8,Aged 65-69 when you had a JOB in which you used pesticides?,NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,WRKPEST,WRKPEST_AGE7074_OL,9,Aged 70-74 when you had a JOB in which you used pesticides?,NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,WRKPEST,WRKPEST_AGE7579_OL,10,Aged 75-79 when you had a JOB in which you used pesticides?,NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,WRKPEST,WRKPEST_AGE80OVR_OL,11,Aged 80 and over when you had a JOB in which you used pesticides?,NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,WRKPEST,WRKPEST_AGE1829_FARMRANCHWRK_OL,12,Aged 18-29: Worked in Farming or Ranching,NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,WRKPEST,WRKPEST_AGE5059_OL,6,Aged 50-59 when you had a JOB in which you used pesticides?,NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,WRKPEST,WRKPEST_AGE1829_OL,3,Aged 18-29 when you had a JOB in which you used pesticides?,NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,WRKPEST,WRKPEST_AGE3039_OL,4,Aged 30-39 when you had a JOB in which you used pesticides?,NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,WRKPEST,WRKPEST_AGE4049_OL,5,Aged 40-49 when you had a JOB in which you used pesticides?,NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,WRKPEST,WRKPEST_EXPOSLIFETM_OL,2,"""Over your lifetime, have you ever had a JOB in which you mixed, applied, or were exposed in some other way to any type of pesticide, including herbicides (kill weeds), fungicides (kill fungus/mold), insecticides (kill insects), or fumigants (gas used to kill fungus/mold or insects)?""",NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,WRKPEST,EVENT_ID,,Visit ID,CHAR,4,,TRUE,FALSE,13:47.0
+v0.9.0,WRKPEST,WRKPEST_SOURCE_OL,1,Who is completing this questionnaire?,NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,WRKPEST,RESPONSE_STATUS,,Completeness of the survey response (complete or partial),NUMBER,1,0,TRUE,FALSE,13:47.0
+v0.9.0,WRKPEST,CREATED_AT,,Time the response was created,TIMESTAMP,,,TRUE,FALSE,13:47.0
+v0.9.0,WRKPEST,MODIFIED_AT,,Time the response was modified,TIMESTAMP,,,TRUE,FALSE,13:47.0
+v0.9.0,WRKPEST,RESPONDENT_ID,,SurveyMonkey unique response ID,NUMBER,18,0,TRUE,TRUE,13:47.0
+v0.9.0,WRKPEST,MOD_INSTANCE_ID,,Instrument instance ID,NUMBER,18,0,TRUE,FALSE,13:47.0
+v0.9.0,WRKPEST,PATNO,,Participant ID,NUMBER,18,0,TRUE,FALSE,13:47.0
+v0.9.0,WRKCHEMEXP,WRKCHEMEXP_WELD_AGE5059_OL,30,Aged 50-59 when you welded metal,NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,WRKCHEMEXP,WRKCHEMEXP_WELD_AGE6064_OL,31,Aged 60-64 when you welded metal,NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,WRKCHEMEXP,WRKCHEMEXP_WELD_AGE6569_OL,32,Aged 65-69 when you welded metal,NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,WRKCHEMEXP,WRKCHEMEXP_WELD_AGE7074_OL,33,Aged 70-74 when you welded metal,NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,WRKPEST, ,,Pesticides at Work,,,,,,13:47.0
+v0.9.0,WRKPEST,LOADED_AT,,Time the record was ingested/updated in the data warehouse,TIMESTAMP,,,TRUE,FALSE,13:47.0
+v0.9.0,WRKCHEMEXP,WRKCHEMEXP_WELD_AGE7579_OL,34,Aged 75-79 when you welded metal,NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,WRKCHEMEXP,WRKCHEMEXP_WELD_AGE80OVR_OL,35,Aged 80 and over when you welded metal,NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,WRKCHEMEXP,WRKCHEMEXP_WELD_AGE1829_OL,27,Aged 18-29 when you welded metal,NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,WRKCHEMEXP,WRKCHEMEXP_WELD_AGE3039_OL,28,Aged 30-39 when you welded metal,NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,WRKCHEMEXP,WRKCHEMEXP_WELD_AGE4049_OL,29,Aged 40-49 when you welded metal,NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,WRKCHEMEXP,WRKCHEMEXP_SOLVEXPO_AGE7074_OL,23,Aged 70-74 when using solvents or degresers,NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,WRKCHEMEXP,WRKCHEMEXP_SOLVEXPO_AGE7579_OL,24,Aged 75-79 when using solvents or degresers,NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,WRKCHEMEXP,WRKCHEMEXP_WELD_100DYORMORE_OL,26,"In your lifetime, have you welded metal 100 days or more at work?",NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,WRKCHEMEXP,WRKCHEMEXP_SOLVEXPO_AGE5059_OL,20,Aged 50-59 when using solvents or degresers,NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,WRKCHEMEXP,WRKCHEMEXP_SOLVEXPO_AGE80OVR_OL,25,Aged 80 and over when using solvents or degresers,NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,WRKCHEMEXP,WRKCHEMEXP_SOLVEXPO_AGE6064_OL,21,Aged 60-64 when using solvents or degresers,NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,WRKCHEMEXP,WRKCHEMEXP_SOLVEXPO_AGE6569_OL,22,Aged 65-69 when using solvents or degresers,NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,WRKCHEMEXP,WRKCHEMEXP_100DYSOLV_UNSURE_OL,15,"In lifetime, not sure if used solvents or degreasers 100 days or more at work",NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,WRKCHEMEXP,WRKCHEMEXP_100DYSOLV_NOANS_OL,16,Prefer not to answer,NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,WRKCHEMEXP,WRKCHEMEXP_SOLVEXPO_AGE1829_OL,17,Aged 18-29 when using solvents or degresers,NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,WRKCHEMEXP,WRKCHEMEXP_SOLVEXPO_AGE4049_OL,19,Aged 40-49 when using solvents or degresers,NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,WRKCHEMEXP,WRKCHEMEXP_SOLVEXPO_AGE3039_OL,18,Aged 30-39 when using solvents or degresers,NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,WRKCHEMEXP,WRKCHEMEXP_100DYSOLV_NHEXANE_OL,8,"In lifetime, used n-Hexane 100 days or more at work",NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,WRKCHEMEXP,WRKCHEMEXP_100DYSOLV_PERC_OL,9,"In lifetime, used PERC (perchloroethylene) 100 days or more at work",NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,WRKCHEMEXP,WRKCHEMEXP_100DYSOLV_STODDARDSOLVENT_OL,10,"In lifetime, used Stoddard solvent 100 days or more at work",NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,WRKCHEMEXP,WRKCHEMEXP_100DYSOLV_TOULENE_OL,11,"In lifetime, used toulene 100 days or more at work",NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,WRKCHEMEXP,WRKCHEMEXP_100DYSOLV_OTHER_OL,14,"In lifetime, used Other solvents or degresers not listed 100 days or more at work",NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,WRKCHEMEXP,WRKCHEMEXP_100DYSOLV_TRICHLOROETHYLENE_OL,12,"In lifetime, used trichloroethylene (TCE) 100 days or more at work",NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,WRKCHEMEXP,WRKCHEMEXP_100DYSOLV_XYLENE_OL,13,"In lifetime, used Xylene 100 days or more at work",NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,WRKCHEMEXP,CREATED_AT,,Time the response was created,TIMESTAMP,,,TRUE,FALSE,13:47.0
+v0.9.0,WRKCHEMEXP,MODIFIED_AT,,Time the response was modified,TIMESTAMP,,,TRUE,FALSE,13:47.0
+v0.9.0,WRKCHEMEXP,EVENT_ID,,Visit ID,CHAR,4,,TRUE,FALSE,13:47.0
+v0.9.0,WRKCHEMEXP,WRKCHEMEXP_100DYSOLV_NONE_OL,1,"In lifetime, did not use solvents or degresers 100 days or more at work",NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,WRKCHEMEXP,WRKCHEMEXP_100DYSOLV_MINERALSPIRITS_OL,7,"In lifetime, used mineral sprits, naptha, or paint thinner 100 days or more at work",NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,WRKCHEMEXP,WRKCHEMEXP_100DYSOLV_MEK_OL,6,"In lifetime, used methyl ethyl ketone 100 days or more at work",NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,WRKCHEMEXP,WRKCHEMEXP_100DYSOLV_METHYLENECHLORIDE_OL,5,"In lifetime, used methylene chloride 100 days or more at work",NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,WRKCHEMEXP,WRKCHEMEXP_100DYSOLV_KEROSENE_OL,4,"In lifetime, used kerosene 100 days or more at work",NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,WRKCHEMEXP,WRKCHEMEXP_100DYSOLV_CARBONTETRACHLORIDE_OL,3,"In lifetime, used carbon tetrachloride 100 days or more at work",NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,WRKCHEMEXP,WRKCHEMEXP_100DYSOLV_JETFUEL_OL,2,"In lifetime, used Avgas, jet fuel 100 days or more at work",NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,WRKCHEMEXP,RESPONSE_STATUS,,Completeness of the survey response (complete or partial),NUMBER,1,0,TRUE,FALSE,13:47.0
+v0.9.0,WRKCHEMEXP,RESPONDENT_ID,,SurveyMonkey unique response ID,NUMBER,18,0,TRUE,TRUE,13:47.0
+v0.9.0,WRKCHEMEXP,MOD_INSTANCE_ID,,Instrument instance ID,NUMBER,18,0,TRUE,FALSE,13:47.0
+v0.9.0,WRKCHEMEXP,PATNO,,Participant ID,NUMBER,18,0,TRUE,FALSE,13:47.0
+v0.9.0,REFER,REFER_CONNECT_UNSURE_OL,36,Not sure of connection,NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,WRKCHEMEXP, ,,Chemical Exposure,,,,,,13:47.0
+v0.9.0,WRKCHEMEXP,LOADED_AT,,Time the record was ingested/updated in the data warehouse,TIMESTAMP,,,TRUE,FALSE,13:47.0
+v0.9.0,REFER,REFER_CONNECT_NOANS_OL,37,Prefer not to answer,NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,REFER,REFER_CONNECT_OTHER_OL,35,Other connection,NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,REFER,REFER_CONNECT_NOCONNECT_OL,34,I have no other connection to Parkinson's disease,NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,REFER,REFER_CONNECT_WANT_OL,33,"I do not know anyone with Parkinson's disease, but I want to participate in research",NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,REFER,REFER_CONNECT_WORK_OL,32,My work relates to Parkinson's disease,NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,REFER,REFER_CONNECT_GENETIC_OL,31,I have a genetic mutation associated with PD but have not been diagnosed with PD,NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,REFER,REFER_CONNECT_PREVPD_OL,30,"I was previously diagnosed with Parkinson's disease, but this has been changed by a healthcare professional",NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,REFER,REFER_CONNECT_FRIEND_OL,28,I am friends with someone with Parkinson's disease,NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,REFER,REFER_CONNECT_CG_OL,29,I am a caregiver or care partner of someone with Parkinson's disease,NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,REFER,REFER_CONNECT_SPOUSE_OL,27,My spouse or partner has Parkinson's disease,NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,REFER,REFER_INPERSON_OL,24,Referred at in-person PD event,NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,REFER,REFER_CONNECT_REL1_OL,25,"I am a first degree relative of someone with Parkinson's disease (parent, sibling, or child)",NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,REFER,REFER_CONNECT_REL2_OL,26,"I am a second degree relative of someone with Parkinsons disease (grandparents, grandchildren, aunts, uncles, nephews, nieces, or half-siblings)",NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,REFER,REFER_SOCIAL_OL,23,Referred by social media,NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,REFER,REFER_ONLINE_OL,22,Referred by web-based search,NUMBER,2,0,FALSE,FALSE,13:47.0
+v0.9.0,REFER,REFER_PRINT_OL,21,"Referred by print materials, radio, or TV",NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,REFER,REFER_CLINTRI_OL,20,Referred by web-based clinical trials directory,NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,REFER,REFER_DOC_OL,18,Referred by doctor or medical professional,NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,REFER,REFER_ADVOC_OL,19,Referred by advocacy or PD organization,NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,REFER,REFER_PPMI_AD_OL,11,Referred by online ad,NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,REFER,REFER_PPMI_ARTICLE_OL,12,Referred by online article,NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,REFER,REFER_PPMI_SOCIAL_OL,13,Referred by social media,NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,REFER,REFER_PPMI_OTHER_OL,14,Referred - Other,NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,REFER,REFER_PPMI_UNSURE_OL,15,Not sure of referral source,NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,REFER,REFER_PPMI_NOANS_OL,16,Prefer not to answer,NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,REFER,REFER_MJFF_OL,17,Referred by Michael J. Fox Foundation platform,NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,REFER,REFER_PPMI_SUPP_OL,4,Referred by PD support group,NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,REFER,REFER_PPMI_FAMILY_OL,5,Referred by family member or friend,NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,REFER,REFER_PPMI_PARTICIPANT_OL,6,Referred by PPMI participant,NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,REFER,REFER_PPMI_CLINTRI_OL,7,Referred by web-based clinical trials directory,NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,REFER,REFER_PPMI_PRINT_OL,8,"Referred by print materials, radio, or TV",NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,REFER,REFER_PPMI_ONLINE_OL,9,Referred by web-based search,NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,REFER,REFER_PPMI_INPERSON_OL,10,Referred by in-person PD event,NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,REFER,REFER_PPMI_DOC_OL,2,Referred by doctor/medical professional,NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,REFER,REFER_PPMI_ADVOC_OL,3,Referred by advocacy or PD group,NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,REFER,REFER_PPMI_MJFF_OL,1,Referred by MJFF,NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,REFER,EVENT_ID,,Visit ID,CHAR,4,,TRUE,FALSE,13:47.0
+v0.9.0,REFER,CREATED_AT,,Time the response was created,TIMESTAMP,,,TRUE,FALSE,13:47.0
+v0.9.0,REFER,MODIFIED_AT,,Time the response was modified,TIMESTAMP,,,TRUE,FALSE,13:47.0
+v0.9.0,REFER,MOD_INSTANCE_ID,,Instrument instance ID,NUMBER,18,0,TRUE,FALSE,13:47.0
+v0.9.0,REFER,PATNO,,Participant ID,NUMBER,18,0,TRUE,FALSE,13:47.0
+v0.9.0,REFER,RESPONSE_STATUS,,Completeness of the survey response (complete or partial),NUMBER,1,0,TRUE,FALSE,13:47.0
+v0.9.0,REFER,RESPONDENT_ID,,SurveyMonkey unique response ID,NUMBER,18,0,TRUE,TRUE,13:47.0
+v0.9.0,PHYSACT,PHYSACT_AGE80OVR_VIGRS_PHYSACT_OL,27,"From age 80 and up, hours/week of vigorous physical activity",NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,PHYSACT,PHYSACT_AGE80OVR_MODRT_PHYSACT_OL,28,"From age 80 and up, hours/week of moderate physical activity",NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,REFER,LOADED_AT,,Time the record was ingested/updated in the data warehouse,TIMESTAMP,,,TRUE,FALSE,13:47.0
+v0.9.0,REFER, ,,How you heard about PPMI,,,,,,13:47.0
+v0.9.0,PHYSACT,PHYSACT_AGE80OVR_SLPDUR_OL,29,"From age 80 and up, hours/night of sleep",NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,PHYSACT,PHYSACT_AGE7579_MODRT_PHYSACT_OL,25,From ages 75-79. hours/week of moderate physical activity,NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,PHYSACT,PHYSACT_AGE7579_SLPDUR_OL,26,"From ages 75-79, hours/night of sleep",NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,PHYSACT,PHYSACT_AGE7579_VIGRS_PHYSACT_OL,24,From ages 75-79. hours/week of vigorous physical activity,NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,PHYSACT,PHYSACT_AGE7074_SLPDUR_OL,23,"From ages 70-74, hours/night of sleep",NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,PHYSACT,PHYSACT_AGE6064_SLPDUR_OL,17,"From ages 60-64, hours/night of sleep",NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,PHYSACT,PHYSACT_AGE6569_VIGRS_PHYSACT_OL,18,"From ages 65-69, hours/week of vigorous physical activity",NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,PHYSACT,PHYSACT_AGE6569_MODRT_PHYSACT_OL,19,"From ages 65-69, hours/week of moderate physical activity",NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,PHYSACT,PHYSACT_AGE6569_SLPDUR_OL,20,"From ages 65-69, hours/night of sleep",NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,PHYSACT,PHYSACT_AGE7074_VIGRS_PHYSACT_OL,21,"From ages 70-74, hours/week of vigorous physical activity",NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,PHYSACT,PHYSACT_AGE7074_MODRT_PHYSACT_OL,22,"From ages 70-74, hours/week of moderate physical activity",NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,PHYSACT,PHYSACT_AGE6064_MODRT_PHYSACT_OL,16,"From ages 60-64, hours/week of moderate physical activity",NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,PHYSACT,PHYSACT_AGE6064_VIGRS_PHYSACT_OL,15,"From ages 60-64, hours/week of vigorous physical activity",NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,PHYSACT,PHYSACT_AGE5059_SLPDUR_OL,14,"From ages 50-59, hours/night of sleep",NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,PHYSACT,PHYSACT_AGE5059_MODRT_PHYSACT_OL,13,"From ages 50-59, hours/week of moderate physical activity",NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,PHYSACT,PHYSACT_AGE4049_SLPDUR_OL,11,"From ages 40-49, hours/night of sleep",NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,PHYSACT,PHYSACT_AGE5059_VIGRS_PHYSACT_OL,12,"From ages 50-59, hours/week of vigorous physical activity",NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,PHYSACT,PHYSACT_AGE4049_MODRT_PHYSACT_OL,10,"From ages 40-49, hours/week of moderate physical activity",NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,PHYSACT,PHYSACT_AGE3039_SLPDUR_OL,8,"From ages 30-39, hours/night of sleep",NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,PHYSACT,PHYSACT_AGE4049_VIGRS_PHYSACT_OL,9,"From ages 40-49, hours/week of vigorous physical activity",NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,PHYSACT,PHYSACT_AGE1829_SLPDUR_OL,5,"From ages 18-29, hours/night of sleep",NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,PHYSACT,PHYSACT_AGE3039_VIGRS_PHYSACT_OL,6,"From ages 30-39, hours/week of vigorous physical activity",NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,PHYSACT,PHYSACT_AGE3039_MODRT_PHYSACT_OL,7,"From ages 30-39, hours/week of moderate physical activity",NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,PHYSACT,PHYSACT_AGE1829_MODRT_PHYSACT_OL,4,"From ages 18-29, hours/week of moderate physical activity",NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,PHYSACT,PHYSACT_AGE1829_VIGRS_PHYSACT_OL,3,"From ages 18-29, hours/week of vigorous physical activity",NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,PHYSACT,EVENT_ID,,Visit ID,CHAR,4,,TRUE,FALSE,13:47.0
+v0.9.0,PHYSACT,PHYSACT_PHYSACT_SOURCE_OL,1,Primary source of information,NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,PHYSACT,PHYSACT_PHYSACT_AGE_OL,2,Age group,NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,PHYSACT,PATNO,,Participant ID,NUMBER,18,0,TRUE,FALSE,13:47.0
+v0.9.0,PHYSACT,RESPONSE_STATUS,,Completeness of the survey response (complete or partial),NUMBER,1,0,TRUE,FALSE,13:47.0
+v0.9.0,PHYSACT,CREATED_AT,,Time the response was created,TIMESTAMP,,,TRUE,FALSE,13:47.0
+v0.9.0,PHYSACT,MODIFIED_AT,,Time the response was modified,TIMESTAMP,,,TRUE,FALSE,13:47.0
+v0.9.0,PHYSACT,MOD_INSTANCE_ID,,Instrument instance ID,NUMBER,18,0,TRUE,FALSE,13:47.0
+v0.9.0,PHYSACT,LOADED_AT,,Time the record was ingested/updated in the data warehouse,TIMESTAMP,,,TRUE,FALSE,13:47.0
+v0.9.0,PHYSACT,RESPONDENT_ID,,SurveyMonkey unique response ID,NUMBER,18,0,TRUE,TRUE,13:47.0
+v0.9.0,PHYSACT, ,,Physical Activity,,,,,,13:47.0
+v0.9.0,SMOKINGHX,SMOKINGHX_SMKLESS_LAST_AGE_OL,15,Age last used smokeless tobacco such as chewing tobacco or snuff regularly,NUMBER,3,0,FALSE,FALSE,13:47.0
+v0.9.0,SMOKINGHX,SMOKINGHX_SMKLESS_CURR_OL,14,Currently regularly using smokeless tobacco such as chewing tobacco or snuff,NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,SMOKINGHX,SMOKINGHX_ECIG_LAST_AGE_OL,19,Age last used electronic cigarettes or vaping devices regularly,NUMBER,3,0,FALSE,FALSE,13:47.0
+v0.9.0,SMOKINGHX,SMOKINGHX_ECIG_CURR_OL,18,Currently regularly using electronic cigarettes or vaping devices,NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,SMOKINGHX,SMOKINGHX_ECIG_START_AGE_OL,17,Age first started using electronic cigarettes or vaping devices regularly,NUMBER,3,0,FALSE,FALSE,13:47.0
+v0.9.0,SMOKINGHX,SMOKINGHX_ECIG_REG_IN_LIFE_OL,16,Used electronic cigarettes or vaping devices regularly (at least once per day for 6 months or longer) in lifetime,NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,SMOKINGHX,SMOKE_SMKLESS_START_AGE_OL,13,Age first started using smokeless tobacco such as chewing tobacco or snuff regularly,NUMBER,3,0,FALSE,FALSE,13:47.0
+v0.9.0,SMOKINGHX,SMOKE_PIPESCIGARS_LAST_AGE_OL,11,Age last smoked pipes or cigars regularly,NUMBER,3,0,FALSE,FALSE,13:47.0
+v0.9.0,SMOKINGHX,SMOKE_SMKLESS_REG_IN_LIFE_OL,12,Used smokeless tobacco such as chewing tobacco or snuff regularly (at least once per day for 6 months or longer) in lifetime,NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,SMOKINGHX,SMOKE_PIPESCIGARS_CURR_OL,10,Currently regularly smoking pipes or cigars,NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,SMOKINGHX,SMOKE_PIPESCIGARS_AGE_START_OL,9,Age first started smoking pipes or cigars regularly,NUMBER,3,0,FALSE,FALSE,13:47.0
+v0.9.0,SMOKINGHX,SMOKE_PIPESCIGARS_REG_IN_LIFE_OL,8,Smoked pipes or cigars regularly (at least once per day for 6 months or longer) in lifetime,NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,SMOKINGHX,SMOKE_CIG_LASTAGE_OL,6,Age last smoked cigarettes regularly,NUMBER,3,0,FALSE,FALSE,13:47.0
+v0.9.0,SMOKINGHX,SMOKE_PER_DAY_OL,7,Cigarettes per day when last smoked cigarettes regularly,NUMBER,3,0,FALSE,FALSE,13:47.0
+v0.9.0,HEALTHHXANNUAL,HBP_DIAGNOSED_OL,24,Hypertension or high blood pressure diagnosis,NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,HEALTHHXANNUAL,HBP_DIAGNOSED_AGE_OL,25,Age of hypertension or high blood pressure diagnosis,NUMBER,3,0,FALSE,FALSE,13:47.0
+v0.9.0,HEALTHHXANNUAL,HBP_TAKEN_MEDS_OL,26,Taken medication for hypertension or high blood pressure,NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,HEALTHHXANNUAL,HBP_CURR_OL,27,Hypertension or high blood pressure is currently a problem,NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,MEDICATIONHX,PD_RXS_PIRI_OL,25,"Currently taking Piribedil (Pronoran, Trivastal, Trivastan)",NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,MEDICATIONHX,PD_RXS_ATRE_OL,40,Currently taking AtreMorine,NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,SMOKINGHX,SMOKE_CIG_STARTAGE_OL,4,Age first started smoking cigarettes regularly,NUMBER,3,0,FALSE,FALSE,13:47.0
+v0.9.0,SMOKINGHX,SMOKE_CIG_CURR_OL,5,Currently regularly smoking cigarettes,NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,HEAD,HEAD_SEVERE_HOSPITAL_OL,12,Hospitalized from most severe head injury,NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,HEAD,HEAD_SEVERE_FRACTURE_OL,9,Skull fracture from most severe head injury,NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,HEAD,HEAD_SEVERE_SEIZURE_OL,10,Seizure from most severe head injury,NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,HEAD,HEAD_SEVERE_AMNESIA_OL,11,Memory loss or amnesia from most severe head injury,NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,HEAD,HEAD_SEVERE_AGE_OL,6,Age of most severe head injury,NUMBER,3,0,FALSE,FALSE,13:47.0
+v0.9.0,HEAD,HEAD_SEVERE_TIME_OL,8,Time spent unconscious due to most severe head injury,NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,HEAD,HEAD_SEVERE_UNCONSCIOUS_OL,7,Lost consciousness from most severe head injury,NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,HEAD,HEAD_IN_LIFE_OL,2,Had head injury during life,NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,HEAD,HEAD_TOTAL_OL,3,Total head injuries in life,NUMBER,3,0,FALSE,FALSE,13:47.0
+v0.9.0,HEAD,HEAD_FIRST_AGE_OL,4,Age of first head injury,NUMBER,3,0,FALSE,FALSE,13:47.0
+v0.9.0,HEAD,HEAD_RECENT_AGE_OL,5,Age of most recent head injury,NUMBER,3,0,FALSE,FALSE,13:47.0
+v0.9.0,HEAD,EVENT_ID,,Visit ID,CHAR,4,,TRUE,FALSE,13:47.0
+v0.9.0,HEAD,HEAD_SOURCE_OL,1,Primary Source of Information,NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,HEAD,MODIFIED_AT,,Time the response was modified,TIMESTAMP,,,TRUE,FALSE,13:47.0
+v0.9.0,HEAD,RESPONSE_STATUS,,Completeness of the survey response (complete or partial),NUMBER,1,0,TRUE,FALSE,13:47.0
+v0.9.0,HEAD,CREATED_AT,,Time the response was created,TIMESTAMP,,,TRUE,FALSE,13:47.0
+v0.9.0,HEAD,MOD_INSTANCE_ID,,Instrument instance ID,NUMBER,18,0,TRUE,FALSE,13:47.0
+v0.9.0,HEAD,PATNO,,Participant ID,NUMBER,18,0,TRUE,FALSE,13:47.0
+v0.9.0,HEAD,RESPONDENT_ID,,SurveyMonkey unique response ID,NUMBER,18,0,TRUE,TRUE,13:47.0
+v0.9.0,HEAD, ,,Head Injuries,,,,,,13:47.0
+v0.9.0,HEAD,LOADED_AT,,Time the record was ingested/updated in the data warehouse,TIMESTAMP,,,TRUE,FALSE,13:47.0
+v0.9.0,CAFFEINE,CAFFEINE_ENERGY_PER_WEEK_OL,31,Cups per week when drank caffeinated energy drinks or products regularly,NUMBER,3,0,FALSE,FALSE,13:47.0
+v0.9.0,CAFFEINE,CAFFEINE_ENERGY_LAST_AGE_OL,30,Age last regularly drank caffeinated energy drinks or products,NUMBER,3,0,FALSE,FALSE,13:47.0
+v0.9.0,CAFFEINE,CAFFEINE_ENERGY_CURR_OL,29,Currently regularly drink caffeinated energy drinks or products,NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,CAFFEINE,CAFFEINE_ENERGY_START_AGE_OL,28,Age first started regularly drinking caffeinated energy drinks or products,NUMBER,3,0,FALSE,FALSE,13:47.0
+v0.9.0,CAFFEINE,CAFFEINE_ENERGY_REG_IN_LIFE_OL,27,Ever regularly drank caffeinated energy drinks or products (at least once per week for 6 months or longer),NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,CAFFEINE,CAFFEINE_DIETSODA_PER_WEEK_OL,26,Cups per week when drank caffeinated diet soda regularly,NUMBER,3,0,FALSE,FALSE,13:47.0
+v0.9.0,CAFFEINE,CAFFEINE_DIETSODA_LAST_AGE_OL,25,Age last regularly drank caffeinated diet soda,NUMBER,3,0,FALSE,FALSE,13:47.0
+v0.9.0,CAFFEINE,CAFFEINE_DIETSODA_CURR_OL,24,Currently regularly drink caffeinated diet soda,NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,CAFFEINE,CAFFEINE_REGSODA_PER_WEEK_OL,21,Cups per week when drank caffeinated regular soda regularly,NUMBER,3,0,FALSE,FALSE,13:47.0
+v0.9.0,CAFFEINE,CAFFEINE_REGSODA_REG_IN_LIFE_OL,17,Ever regularly drank caffeinated regular soda (at least once per week for 6 months or longer),NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,CAFFEINE,CAFFEINE_REGSODA_START_AGE_OL,18,Age first started regularly drinking caffeinated regular soda,NUMBER,3,0,FALSE,FALSE,13:47.0
+v0.9.0,CAFFEINE,CAFFEINE_REGSODA_CURR_OL,19,Currently regularly drink caffeinated regular soda,NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,CAFFEINE,CAFFEINE_REGSODA_LAST_AGE_OL,20,Age last regularly drank caffeinated regular soda,NUMBER,3,0,FALSE,FALSE,13:47.0
+v0.9.0,CAFFEINE,CAFFEINE_DIETSODA_START_AGE_OL,23,Age first started regularly drinking caffeinated diet soda,NUMBER,3,0,FALSE,FALSE,13:47.0
+v0.9.0,CAFFEINE,CAFFEINE_DIETSODA_REG_IN_LIFE_OL,22,Ever regularly drank caffeinated diet soda (at least once per week for 6 months or longer),NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,CAFFEINE,CAFFEINE_GREEN_PER_WEEK_OL,16,Cups per week when drank caffeinated green tea regularly,NUMBER,3,0,FALSE,FALSE,13:47.0
+v0.9.0,CAFFEINE,CAFFEINE_GREEN_LAST_AGE_OL,15,Age last regularly drank caffeinated green tea,NUMBER,3,0,FALSE,FALSE,13:47.0
+v0.9.0,CAFFEINE,CAFFEINE_GREEN_START_AGE_OL,13,Age first started regularly drinking caffeinated green tea,NUMBER,3,0,FALSE,FALSE,13:47.0
+v0.9.0,CAFFEINE,CAFFEINE_GREEN_CURR_OL,14,Currently regularly drink caffeinated green tea,NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,CAFFEINE,CAFFEINE_BLACK_START_AGE_OL,8,Age first started regularly drinking caffeinated black tea,NUMBER,3,0,FALSE,FALSE,13:47.0
+v0.9.0,CAFFEINE,CAFFEINE_GREEN_REG_IN_LIFE_OL,12, Ever regularly drank caffeinated green tea (at least once per week for 6 months or longer),NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,CAFFEINE,CAFFEINE_BLACK_PER_WEEK_OL,11,Cups per week when drank caffeinated black tea regularly,NUMBER,3,0,FALSE,FALSE,13:47.0
+v0.9.0,CAFFEINE,CAFFEINE_BLACK_LAST_AGE_OL,10,Age last regularly drank caffeinated black tea,NUMBER,3,0,FALSE,FALSE,13:47.0
+v0.9.0,CAFFEINE,CAFFEINE_BLACK_CURR_OL,9,Currently regularly drink caffeinated black tea,NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,CAFFEINE,CAFFEINE_LAST_AGE_OL,5,Age last regularly drank caffeinated coffee,NUMBER,3,0,FALSE,FALSE,13:47.0
+v0.9.0,CAFFEINE,CAFFEINE_COFFEE_PER_WEEK_OL,6,Cups per week when drank caffeinated coffee regularly,NUMBER,3,0,FALSE,FALSE,13:47.0
+v0.9.0,CAFFEINE,CAFFEINE_BLACK_REG_IN_LIFE_OL,7, Ever regularly drank caffeinated black tea (at least once per week for 6 months or longer),NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,CAFFEINE,CAFFEINE_COFFEE_CURR_OL,4,Currently regularly drink caffeinated coffee,NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,CAFFEINE,CAFFEINE_COFFEE_START_AGE_OL,3,Age first started regularly drinking caffeinated coffee,NUMBER,3,0,FALSE,FALSE,13:47.0
+v0.9.0,CAFFEINE,CAFFEINE_COFFEE_REG_IN_LIFE_OL,2, Ever regularly drank caffeinated coffee (at least once per week for 6 months or longer),NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,CAFFEINE,RESPONDENT_ID,,SurveyMonkey unique response ID,NUMBER,18,0,TRUE,TRUE,13:47.0
+v0.9.0,CAFFEINE,MOD_INSTANCE_ID,,Instrument instance ID,NUMBER,18,0,TRUE,FALSE,13:47.0
+v0.9.0,CAFFEINE,PATNO,,Participant ID,NUMBER,18,0,TRUE,FALSE,13:47.0
+v0.9.0,CAFFEINE,RESPONSE_STATUS,,Completeness of the survey response (complete or partial),NUMBER,1,0,TRUE,FALSE,13:47.0
+v0.9.0,CAFFEINE,EVENT_ID,,Visit ID,CHAR,4,,TRUE,FALSE,13:47.0
+v0.9.0,CAFFEINE,CAFFEINE_SOURCE_OL,1,Primary source of information,NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,CAFFEINE,MODIFIED_AT,,Time the response was modified,TIMESTAMP,,,TRUE,FALSE,13:47.0
+v0.9.0,CAFFEINE,CREATED_AT,,Time the response was created,TIMESTAMP,,,TRUE,FALSE,13:47.0
+v0.9.0,CAFFEINE,LOADED_AT,,Time the record was ingested/updated in the data warehouse,TIMESTAMP,,,TRUE,FALSE,13:47.0
+v0.9.0,SMOKINGHX,LOADED_AT,,Time the record was ingested/updated in the data warehouse,TIMESTAMP,,,TRUE,FALSE,13:47.0
+v0.9.0,VISITS,LOADED_AT,,Time the record was ingested/updated in the data warehouse,TIMESTAMP,,,TRUE,FALSE,13:47.0
+v0.9.0,CAFFEINE, ,,Caffeine Consumption,,,,,,13:47.0
+v0.9.0,SES,LOADED_AT,,Time the record was ingested/updated in the data warehouse,TIMESTAMP,,,TRUE,FALSE,13:47.0
+v0.9.0,PDSS,LOADED_AT,,Time the record was ingested/updated in the data warehouse,TIMESTAMP,,,TRUE,FALSE,13:47.0
+v0.9.0,PQUEST,LOADED_AT,,Time the record was ingested/updated in the data warehouse,TIMESTAMP,,,TRUE,FALSE,13:47.0
+v0.9.0,SCREENER,LOADED_AT,,Time the record was ingested/updated in the data warehouse,TIMESTAMP,,,TRUE,FALSE,13:47.0
+v0.9.0,RETURNPD,LOADED_AT,,Time the record was ingested/updated in the data warehouse,TIMESTAMP,,,TRUE,FALSE,13:47.0
+v0.9.0,RETURNNONPD,LOADED_AT,,Time the record was ingested/updated in the data warehouse,TIMESTAMP,,,TRUE,FALSE,13:47.0
+v0.9.0,RBD2,LOADED_AT,,Time the record was ingested/updated in the data warehouse,TIMESTAMP,,,TRUE,FALSE,13:47.0
+v0.9.0,RBD1Q,LOADED_AT,,Time the record was ingested/updated in the data warehouse,TIMESTAMP,,,TRUE,FALSE,13:47.0
+v0.9.0,PDAGE,LOADED_AT,,Time the record was ingested/updated in the data warehouse,TIMESTAMP,,,TRUE,FALSE,13:47.0
+v0.9.0,PDAQ15,LOADED_AT,,Time the record was ingested/updated in the data warehouse,TIMESTAMP,,,TRUE,FALSE,13:47.0
+v0.9.0,PARTICIPANTS,LOADED_AT,,Time the record was ingested/updated in the data warehouse,TIMESTAMP,,,TRUE,FALSE,13:47.0
+v0.9.0,PAS,LOADED_AT,,Time the record was ingested/updated in the data warehouse,TIMESTAMP,,,TRUE,FALSE,13:47.0
+v0.9.0,NUPDRS2P,LOADED_AT,,Time the record was ingested/updated in the data warehouse,TIMESTAMP,,,TRUE,FALSE,13:47.0
+v0.9.0,NUPDRS1P,LOADED_AT,,Time the record was ingested/updated in the data warehouse,TIMESTAMP,,,TRUE,FALSE,13:47.0
+v0.9.0,MEDICATIONHX,LOADED_AT,,Time the record was ingested/updated in the data warehouse,TIMESTAMP,,,TRUE,FALSE,13:47.0
+v0.9.0,HYPOSMIA1Q,LOADED_AT,,Time the record was ingested/updated in the data warehouse,TIMESTAMP,,,TRUE,FALSE,13:47.0
+v0.9.0,HIGHINTQXPD,LOADED_AT,,Time the record was ingested/updated in the data warehouse,TIMESTAMP,,,TRUE,FALSE,13:47.0
+v0.9.0,HIGHINTQXNONPD,LOADED_AT,,Time the record was ingested/updated in the data warehouse,TIMESTAMP,,,TRUE,FALSE,13:47.0
+v0.9.0,HEALTHHXQUART,LOADED_AT,,Time the record was ingested/updated in the data warehouse,TIMESTAMP,,,TRUE,FALSE,13:47.0
+v0.9.0,FALLSSV,LOADED_AT,,Time the record was ingested/updated in the data warehouse,TIMESTAMP,,,TRUE,FALSE,13:47.0
+v0.9.0,HEALTHHXANNUAL,LOADED_AT,,Time the record was ingested/updated in the data warehouse,TIMESTAMP,,,TRUE,FALSE,13:47.0
+v0.9.0,GDSSHORT,LOADED_AT,,Time the record was ingested/updated in the data warehouse,TIMESTAMP,,,TRUE,FALSE,13:47.0
+v0.9.0,FAMILYHXPD,LOADED_AT,,Time the record was ingested/updated in the data warehouse,TIMESTAMP,,,TRUE,FALSE,13:47.0
+v0.9.0,FALLSBL,LOADED_AT,,Time the record was ingested/updated in the data warehouse,TIMESTAMP,,,TRUE,FALSE,13:47.0
+v0.9.0,ETHNICITY,LOADED_AT,,Time the record was ingested/updated in the data warehouse,TIMESTAMP,,,TRUE,FALSE,13:47.0
+v0.9.0,SMOKINGHX, ,,Smoking history,,,,,,13:47.0
+v0.9.0,VISITS, ,,Participant-visit information,,,,,,13:47.0
+v0.9.0,VISITS,NUM_STARTED_OL,,"The count of instruments started, but not completed",NUMBER,2,0,TRUE,FALSE,13:47.0
+v0.9.0,COGCHNG,LOADED_AT,,Time the record was ingested/updated in the data warehouse,TIMESTAMP,,,TRUE,FALSE,13:47.0
+v0.9.0,CONSTIPATION,LOADED_AT,,Time the record was ingested/updated in the data warehouse,TIMESTAMP,,,TRUE,FALSE,13:47.0
+v0.9.0,COVIDHX,LOADED_AT,,Time the record was ingested/updated in the data warehouse,TIMESTAMP,,,TRUE,FALSE,13:47.0
+v0.9.0,EPWORTH,LOADED_AT,,Time the record was ingested/updated in the data warehouse,TIMESTAMP,,,TRUE,FALSE,13:47.0
+v0.9.0,SCREENER, ,,Registration information,,,,,,13:47.0
+v0.9.0,SES, ,,Socioeconomic status,,,,,,13:47.0
+v0.9.0,RETURNPD, ,,Parkinson's disease history (return study visit for PD cohort),,,,,,13:47.0
+v0.9.0,RBD2, ,,PPMI RBD Sleep Questionnaire,,,,,,13:47.0
+v0.9.0,RETURNNONPD, ,,Parkinson's disease history (return study visit for non-PD cohort),,,,,,13:47.0
+v0.9.0,PQUEST, ,,Participant Motor Function Questionnaire,,,,,,13:47.0
+v0.9.0,RBD1Q, ,,RBD1Q: Postuma (Acting out dreams),,,,,,13:47.0
+v0.9.0,PDAQ15, ,,Penn Parkinson's Daily Activities Questionnaire-15,,,,,,13:47.0
+v0.9.0,PDSS, ,,Parkinson's Disease Sleep Scale (PDSS-2),,,,,,13:47.0
+v0.9.0,PAS, ,,Parkinson Anxiety Scale (PAS),,,,,,13:47.0
+v0.9.0,PDAGE, ,,Age of Parkinson's disease diagnosis,,,,,,13:47.0
+v0.9.0,PARTICIPANTS, ,,Participant enrollement status,,,,,,13:47.0
+v0.9.0,HIGHINTQXPD, ,,High interest questions for PD cohort,,,,,,13:47.0
+v0.9.0,HYPOSMIA1Q, ,,Hyposmia 1Qx from Remote,,,,,,13:47.0
+v0.9.0,MEDICATIONHX, ,,Medication history,,,,,,13:47.0
+v0.9.0,NUPDRS1P, ,,MDS-UPDRS Part I Patient Questionnaire: Non-Motor Aspects of Experiences of Daily Living (nM-EDL),,,,,,13:47.0
+v0.9.0,NUPDRS2P, ,,MDS-UPDRS Part II Patient Questionnaire: Motor Aspects of Experiences of Daily Living (M-EDL),,,,,,13:47.0
+v0.9.0,HIGHINTQXNONPD, ,,High interest questions for non-PD cohort,,,,,,13:47.0
+v0.9.0,HEALTHHXANNUAL, ,,Health History (Annually),,,,,,13:47.0
+v0.9.0,HEALTHHXQUART, ,,Health History (Quarterly),,,,,,13:47.0
+v0.9.0,GDSSHORT, ,,Geriatric Depression Scale (Short Version),,,,,,13:47.0
+v0.9.0,CONSTIPATION, ,,Assessment of constipation,,,,,,13:47.0
+v0.9.0,COVIDHX, ,,COVID-19 history,,,,,,13:47.0
+v0.9.0,EPWORTH, ,,Epworth Sleepiness Scale,,,,,,13:47.0
+v0.9.0,ETHNICITY, ,,Race and ethnicity,,,,,,13:47.0
+v0.9.0,FALLSBL, ,,History of falls (baseline),,,,,,13:47.0
+v0.9.0,FALLSSV, ,,History of falls (surveillance),,,,,,13:47.0
+v0.9.0,FAMILYHXPD, ,,Family History of Parkinson's disease (1st degree relatives),,,,,,13:47.0
+v0.9.0,VISITS,EVENT_END_OL,,Last time participant is allowed to engage,TIMESTAMP,,,TRUE,FALSE,13:47.0
+v0.9.0,COGCHNG, ,,Cognitive Change,,,,,,13:47.0
+v0.9.0,VISITS,EVENT_START_OL,,First time participant is allowed to engage,TIMESTAMP,,,TRUE,FALSE,13:47.0
+v0.9.0,RETURNPD,MODIFIED_AT,,Time the response was modified,TIMESTAMP,,,TRUE,FALSE,13:47.0
+v0.9.0,SCREENER,CREATED_AT,,Time the response was created,TIMESTAMP,,,TRUE,FALSE,13:47.0
+v0.9.0,SCREENER,MODIFIED_AT,,Time the response was modified,TIMESTAMP,,,TRUE,FALSE,13:47.0
+v0.9.0,SES,CREATED_AT,,Time the response was created,TIMESTAMP,,,TRUE,FALSE,13:47.0
+v0.9.0,SES,MODIFIED_AT,,Time the response was modified,TIMESTAMP,,,TRUE,FALSE,13:47.0
+v0.9.0,SMOKINGHX,CREATED_AT,,Time the response was created,TIMESTAMP,,,TRUE,FALSE,13:47.0
+v0.9.0,SMOKINGHX,MODIFIED_AT,,Time the response was modified,TIMESTAMP,,,TRUE,FALSE,13:47.0
+v0.9.0,RETURNPD,CREATED_AT,,Time the response was created,TIMESTAMP,,,TRUE,FALSE,13:47.0
+v0.9.0,RETURNNONPD,MODIFIED_AT,,Time the response was modified,TIMESTAMP,,,TRUE,FALSE,13:47.0
+v0.9.0,RETURNNONPD,CREATED_AT,,Time the response was created,TIMESTAMP,,,TRUE,FALSE,13:47.0
+v0.9.0,RBD2,MODIFIED_AT,,Time the response was modified,TIMESTAMP,,,TRUE,FALSE,13:47.0
+v0.9.0,RBD1Q,MODIFIED_AT,,Time the response was modified,TIMESTAMP,,,TRUE,FALSE,13:47.0
+v0.9.0,RBD2,CREATED_AT,,Time the response was created,TIMESTAMP,,,TRUE,FALSE,13:47.0
+v0.9.0,RBD1Q,CREATED_AT,,Time the response was created,TIMESTAMP,,,TRUE,FALSE,13:47.0
+v0.9.0,PQUEST,MODIFIED_AT,,Time the response was modified,TIMESTAMP,,,TRUE,FALSE,13:47.0
+v0.9.0,PQUEST,CREATED_AT,,Time the response was created,TIMESTAMP,,,TRUE,FALSE,13:47.0
+v0.9.0,PDSS,MODIFIED_AT,,Time the response was modified,TIMESTAMP,,,TRUE,FALSE,13:47.0
+v0.9.0,PDSS,CREATED_AT,,Time the response was created,TIMESTAMP,,,TRUE,FALSE,13:47.0
+v0.9.0,PDAQ15,MODIFIED_AT,,Time the response was modified,TIMESTAMP,,,TRUE,FALSE,13:47.0
+v0.9.0,PDAQ15,CREATED_AT,,Time the response was created,TIMESTAMP,,,TRUE,FALSE,13:47.0
+v0.9.0,MEDICATIONHX,MODIFIED_AT,,Time the response was modified,TIMESTAMP,,,TRUE,FALSE,13:47.0
+v0.9.0,NUPDRS1P,CREATED_AT,,Time the response was created,TIMESTAMP,,,TRUE,FALSE,13:47.0
+v0.9.0,NUPDRS1P,MODIFIED_AT,,Time the response was modified,TIMESTAMP,,,TRUE,FALSE,13:47.0
+v0.9.0,NUPDRS2P,CREATED_AT,,Time the response was created,TIMESTAMP,,,TRUE,FALSE,13:47.0
+v0.9.0,NUPDRS2P,MODIFIED_AT,,Time the response was modified,TIMESTAMP,,,TRUE,FALSE,13:47.0
+v0.9.0,PAS,CREATED_AT,,Time the response was created,TIMESTAMP,,,TRUE,FALSE,13:47.0
+v0.9.0,PAS,MODIFIED_AT,,Time the response was modified,TIMESTAMP,,,TRUE,FALSE,13:47.0
+v0.9.0,PDAGE,CREATED_AT,,Time the response was created,TIMESTAMP,,,TRUE,FALSE,13:47.0
+v0.9.0,PDAGE,MODIFIED_AT,,Time the response was modified,TIMESTAMP,,,TRUE,FALSE,13:47.0
+v0.9.0,MEDICATIONHX,CREATED_AT,,Time the response was created,TIMESTAMP,,,TRUE,FALSE,13:47.0
+v0.9.0,GDSSHORT,MODIFIED_AT,,Time the response was modified,TIMESTAMP,,,TRUE,FALSE,13:47.0
+v0.9.0,HYPOSMIA1Q,MODIFIED_AT,,Time the response was modified,TIMESTAMP,,,TRUE,FALSE,13:47.0
+v0.9.0,HYPOSMIA1Q,CREATED_AT,,Time the response was created,TIMESTAMP,,,TRUE,FALSE,13:47.0
+v0.9.0,HIGHINTQXPD,MODIFIED_AT,,Time the response was modified,TIMESTAMP,,,TRUE,FALSE,13:47.0
+v0.9.0,HIGHINTQXPD,CREATED_AT,,Time the response was created,TIMESTAMP,,,TRUE,FALSE,13:47.0
+v0.9.0,HIGHINTQXNONPD,MODIFIED_AT,,Time the response was modified,TIMESTAMP,,,TRUE,FALSE,13:47.0
+v0.9.0,HIGHINTQXNONPD,CREATED_AT,,Time the response was created,TIMESTAMP,,,TRUE,FALSE,13:47.0
+v0.9.0,HEALTHHXQUART,MODIFIED_AT,,Time the response was modified,TIMESTAMP,,,TRUE,FALSE,13:47.0
+v0.9.0,HEALTHHXQUART,CREATED_AT,,Time the response was created,TIMESTAMP,,,TRUE,FALSE,13:47.0
+v0.9.0,HEALTHHXANNUAL,MODIFIED_AT,,Time the response was modified,TIMESTAMP,,,TRUE,FALSE,13:47.0
+v0.9.0,HEALTHHXANNUAL,CREATED_AT,,Time the response was created,TIMESTAMP,,,TRUE,FALSE,13:47.0
+v0.9.0,GDSSHORT,CREATED_AT,,Time the response was created,TIMESTAMP,,,TRUE,FALSE,13:47.0
+v0.9.0,FALLSSV,MODIFIED_AT,,Time the response was modified,TIMESTAMP,,,TRUE,FALSE,13:47.0
+v0.9.0,FAMILYHXPD,CREATED_AT,,Time the response was created,TIMESTAMP,,,TRUE,FALSE,13:47.0
+v0.9.0,FAMILYHXPD,MODIFIED_AT,,Time the response was modified,TIMESTAMP,,,TRUE,FALSE,13:47.0
+v0.9.0,FALLSSV,CREATED_AT,,Time the response was created,TIMESTAMP,,,TRUE,FALSE,13:47.0
+v0.9.0,FALLSBL,MODIFIED_AT,,Time the response was modified,TIMESTAMP,,,TRUE,FALSE,13:47.0
+v0.9.0,FALLSBL,CREATED_AT,,Time the response was created,TIMESTAMP,,,TRUE,FALSE,13:47.0
+v0.9.0,ETHNICITY,MODIFIED_AT,,Time the response was modified,TIMESTAMP,,,TRUE,FALSE,13:47.0
+v0.9.0,ETHNICITY,CREATED_AT,,Time the response was created,TIMESTAMP,,,TRUE,FALSE,13:47.0
+v0.9.0,EPWORTH,CREATED_AT,,Time the response was created,TIMESTAMP,,,TRUE,FALSE,13:47.0
+v0.9.0,EPWORTH,MODIFIED_AT,,Time the response was modified,TIMESTAMP,,,TRUE,FALSE,13:47.0
+v0.9.0,SMOKINGHX,MOD_INSTANCE_ID,,Instrument instance ID,NUMBER,18,0,TRUE,FALSE,13:47.0
+v0.9.0,COVIDHX,MODIFIED_AT,,Time the response was modified,TIMESTAMP,,,TRUE,FALSE,13:47.0
+v0.9.0,COVIDHX,CREATED_AT,,Time the response was created,TIMESTAMP,,,TRUE,FALSE,13:47.0
+v0.9.0,CONSTIPATION,MODIFIED_AT,,Time the response was modified,TIMESTAMP,,,TRUE,FALSE,13:47.0
+v0.9.0,CONSTIPATION,CREATED_AT,,Time the response was created,TIMESTAMP,,,TRUE,FALSE,13:47.0
+v0.9.0,COGCHNG,MODIFIED_AT,,Time the response was modified,TIMESTAMP,,,TRUE,FALSE,13:47.0
+v0.9.0,COGCHNG,CREATED_AT,,Time the response was created,TIMESTAMP,,,TRUE,FALSE,13:47.0
+v0.9.0,VISITS,NUM_INSTRUMENTS_OL,,The number of instruments scheduled for the visit,NUMBER,2,0,TRUE,FALSE,13:47.0
+v0.9.0,VISITS,NUM_COMPLETED_OL,,The count of completed instruments,NUMBER,2,0,TRUE,FALSE,13:47.0
+v0.9.0,VISITS,ACTIVE_DIAGNOSIS_OL,,The most recent self-reported Parkinson's diagnosis at the time of the visit,NUMBER,1,0,TRUE,FALSE,13:47.0
+v0.9.0,VISITS,PATNO,,Participant ID,NUMBER,18,0,TRUE,FALSE,13:47.0
+v0.9.0,SMOKINGHX,PATNO,,Participant ID,NUMBER,18,0,TRUE,FALSE,13:47.0
+v0.9.0,SES,RESPONDENT_ID,,SurveyMonkey unique response ID,NUMBER,18,0,TRUE,TRUE,13:47.0
+v0.9.0,SES,MOD_INSTANCE_ID,,Instrument instance ID,NUMBER,18,0,TRUE,FALSE,13:47.0
+v0.9.0,SES,PATNO,,Participant ID,NUMBER,18,0,TRUE,FALSE,13:47.0
+v0.9.0,SMOKINGHX,RESPONDENT_ID,,SurveyMonkey unique response ID,NUMBER,18,0,TRUE,TRUE,13:47.0
+v0.9.0,SCREENER,PATNO,,Participant ID,NUMBER,18,0,TRUE,TRUE,13:47.0
+v0.9.0,RETURNPD,MOD_INSTANCE_ID,,Instrument instance ID,NUMBER,18,0,TRUE,FALSE,13:47.0
+v0.9.0,RETURNPD,PATNO,,Participant ID,NUMBER,18,0,TRUE,FALSE,13:47.0
+v0.9.0,RETURNPD,RESPONDENT_ID,,SurveyMonkey unique response ID,NUMBER,18,0,TRUE,TRUE,13:47.0
+v0.9.0,RBD1Q,MOD_INSTANCE_ID,,Instrument instance ID,NUMBER,18,0,TRUE,FALSE,13:47.0
+v0.9.0,RBD1Q,PATNO,,Participant ID,NUMBER,18,0,TRUE,FALSE,13:47.0
+v0.9.0,RBD2,RESPONDENT_ID,,SurveyMonkey unique response ID,NUMBER,18,0,TRUE,TRUE,13:47.0
+v0.9.0,RBD2,MOD_INSTANCE_ID,,Instrument instance ID,NUMBER,18,0,TRUE,FALSE,13:47.0
+v0.9.0,RBD2,PATNO,,Participant ID,NUMBER,18,0,TRUE,FALSE,13:47.0
+v0.9.0,RETURNNONPD,RESPONDENT_ID,,SurveyMonkey unique response ID,NUMBER,18,0,TRUE,TRUE,13:47.0
+v0.9.0,RETURNNONPD,MOD_INSTANCE_ID,,Instrument instance ID,NUMBER,18,0,TRUE,FALSE,13:47.0
+v0.9.0,RETURNNONPD,PATNO,,Participant ID,NUMBER,18,0,TRUE,FALSE,13:47.0
+v0.9.0,PDAGE,MOD_INSTANCE_ID,,Instrument instance ID,NUMBER,18,0,TRUE,FALSE,13:47.0
+v0.9.0,PDAGE,PATNO,,Participant ID,NUMBER,18,0,TRUE,FALSE,13:47.0
+v0.9.0,PDAQ15,RESPONDENT_ID,,SurveyMonkey unique response ID,NUMBER,18,0,TRUE,TRUE,13:47.0
+v0.9.0,PDAQ15,MOD_INSTANCE_ID,,Instrument instance ID,NUMBER,18,0,TRUE,FALSE,13:47.0
+v0.9.0,PDAQ15,PATNO,,Participant ID,NUMBER,18,0,TRUE,FALSE,13:47.0
+v0.9.0,PDSS,RESPONDENT_ID,,SurveyMonkey unique response ID,NUMBER,18,0,TRUE,TRUE,13:47.0
+v0.9.0,PDSS,MOD_INSTANCE_ID,,Instrument instance ID,NUMBER,18,0,TRUE,FALSE,13:47.0
+v0.9.0,PDSS,PATNO,,Participant ID,NUMBER,18,0,TRUE,FALSE,13:47.0
+v0.9.0,PQUEST,RESPONDENT_ID,,SurveyMonkey unique response ID,NUMBER,18,0,TRUE,TRUE,13:47.0
+v0.9.0,PQUEST,MOD_INSTANCE_ID,,Instrument instance ID,NUMBER,18,0,TRUE,FALSE,13:47.0
+v0.9.0,PQUEST,PATNO,,Participant ID,NUMBER,18,0,TRUE,FALSE,13:47.0
+v0.9.0,RBD1Q,RESPONDENT_ID,,SurveyMonkey unique response ID,NUMBER,18,0,TRUE,TRUE,13:47.0
+v0.9.0,NUPDRS1P,MOD_INSTANCE_ID,,Instrument instance ID,NUMBER,18,0,TRUE,FALSE,13:47.0
+v0.9.0,NUPDRS1P,PATNO,,Participant ID,NUMBER,18,0,TRUE,FALSE,13:47.0
+v0.9.0,NUPDRS2P,RESPONDENT_ID,,SurveyMonkey unique response ID,NUMBER,18,0,TRUE,TRUE,13:47.0
+v0.9.0,NUPDRS2P,MOD_INSTANCE_ID,,Instrument instance ID,NUMBER,18,0,TRUE,FALSE,13:47.0
+v0.9.0,NUPDRS2P,PATNO,,Participant ID,NUMBER,18,0,TRUE,FALSE,13:47.0
+v0.9.0,PARTICIPANTS,PATNO,,Participant ID,NUMBER,18,0,TRUE,TRUE,13:47.0
+v0.9.0,PAS,RESPONDENT_ID,,SurveyMonkey unique response ID,NUMBER,18,0,TRUE,TRUE,13:47.0
+v0.9.0,PAS,MOD_INSTANCE_ID,,Instrument instance ID,NUMBER,18,0,TRUE,FALSE,13:47.0
+v0.9.0,PAS,PATNO,,Participant ID,NUMBER,18,0,TRUE,FALSE,13:47.0
+v0.9.0,PDAGE,RESPONDENT_ID,,SurveyMonkey unique response ID,NUMBER,18,0,TRUE,TRUE,13:47.0
+v0.9.0,MEDICATIONHX,PATNO,,Participant ID,NUMBER,18,0,TRUE,FALSE,13:47.0
+v0.9.0,NUPDRS1P,RESPONDENT_ID,,SurveyMonkey unique response ID,NUMBER,18,0,TRUE,TRUE,13:47.0
+v0.9.0,MEDICATIONHX,MOD_INSTANCE_ID,,Instrument instance ID,NUMBER,18,0,TRUE,FALSE,13:47.0
+v0.9.0,HYPOSMIA1Q,RESPONDENT_ID,,SurveyMonkey unique response ID,NUMBER,18,0,TRUE,TRUE,13:47.0
+v0.9.0,HYPOSMIA1Q,MOD_INSTANCE_ID,,Instrument instance ID,NUMBER,18,0,TRUE,FALSE,13:47.0
+v0.9.0,HYPOSMIA1Q,PATNO,,Participant ID,NUMBER,18,0,TRUE,FALSE,13:47.0
+v0.9.0,MEDICATIONHX,RESPONDENT_ID,,SurveyMonkey unique response ID,NUMBER,18,0,TRUE,TRUE,13:47.0
+v0.9.0,HIGHINTQXPD,MOD_INSTANCE_ID,,Instrument instance ID,NUMBER,18,0,TRUE,FALSE,13:47.0
+v0.9.0,HIGHINTQXPD,PATNO,,Participant ID,NUMBER,18,0,TRUE,FALSE,13:47.0
+v0.9.0,HEALTHHXQUART,MOD_INSTANCE_ID,,Instrument instance ID,NUMBER,18,0,TRUE,FALSE,13:47.0
+v0.9.0,HEALTHHXQUART,PATNO,,Participant ID,NUMBER,18,0,TRUE,FALSE,13:47.0
+v0.9.0,HIGHINTQXNONPD,RESPONDENT_ID,,SurveyMonkey unique response ID,NUMBER,18,0,TRUE,TRUE,13:47.0
+v0.9.0,HIGHINTQXNONPD,MOD_INSTANCE_ID,,Instrument instance ID,NUMBER,18,0,TRUE,FALSE,13:47.0
+v0.9.0,HIGHINTQXNONPD,PATNO,,Participant ID,NUMBER,18,0,TRUE,FALSE,13:47.0
+v0.9.0,HIGHINTQXPD,RESPONDENT_ID,,SurveyMonkey unique response ID,NUMBER,18,0,TRUE,TRUE,13:47.0
+v0.9.0,HEALTHHXANNUAL,MOD_INSTANCE_ID,,Instrument instance ID,NUMBER,18,0,TRUE,FALSE,13:47.0
+v0.9.0,HEALTHHXANNUAL,PATNO,,Participant ID,NUMBER,18,0,TRUE,FALSE,13:47.0
+v0.9.0,HEALTHHXQUART,RESPONDENT_ID,,SurveyMonkey unique response ID,NUMBER,18,0,TRUE,TRUE,13:47.0
+v0.9.0,GDSSHORT,PATNO,,Participant ID,NUMBER,18,0,TRUE,FALSE,13:47.0
+v0.9.0,HEALTHHXANNUAL,RESPONDENT_ID,,SurveyMonkey unique response ID,NUMBER,18,0,TRUE,TRUE,13:47.0
+v0.9.0,GDSSHORT,MOD_INSTANCE_ID,,Instrument instance ID,NUMBER,18,0,TRUE,FALSE,13:47.0
+v0.9.0,FAMILYHXPD,MOD_INSTANCE_ID,,Instrument instance ID,NUMBER,18,0,TRUE,FALSE,13:47.0
+v0.9.0,FAMILYHXPD,PATNO,,Participant ID,NUMBER,18,0,TRUE,FALSE,13:47.0
+v0.9.0,GDSSHORT,RESPONDENT_ID,,SurveyMonkey unique response ID,NUMBER,18,0,TRUE,TRUE,13:47.0
+v0.9.0,FAMILYHXPD,RESPONDENT_ID,,SurveyMonkey unique response ID,NUMBER,18,0,TRUE,TRUE,13:47.0
+v0.9.0,FALLSSV,MOD_INSTANCE_ID,,Instrument instance ID,NUMBER,18,0,TRUE,FALSE,13:47.0
+v0.9.0,FALLSSV,PATNO,,Participant ID,NUMBER,18,0,TRUE,FALSE,13:47.0
+v0.9.0,FALLSBL,PATNO,,Participant ID,NUMBER,18,0,TRUE,FALSE,13:47.0
+v0.9.0,FALLSSV,RESPONDENT_ID,,SurveyMonkey unique response ID,NUMBER,18,0,TRUE,TRUE,13:47.0
+v0.9.0,FALLSBL,MOD_INSTANCE_ID,,Instrument instance ID,NUMBER,18,0,TRUE,FALSE,13:47.0
+v0.9.0,FALLSBL,RESPONDENT_ID,,SurveyMonkey unique response ID,NUMBER,18,0,TRUE,TRUE,13:47.0
+v0.9.0,ETHNICITY,MOD_INSTANCE_ID,,Instrument instance ID,NUMBER,18,0,TRUE,FALSE,13:47.0
+v0.9.0,ETHNICITY,PATNO,,Participant ID,NUMBER,18,0,TRUE,FALSE,13:47.0
+v0.9.0,COVIDHX,MOD_INSTANCE_ID,,Instrument instance ID,NUMBER,18,0,TRUE,FALSE,13:47.0
+v0.9.0,COVIDHX,PATNO,,Participant ID,NUMBER,18,0,TRUE,FALSE,13:47.0
+v0.9.0,EPWORTH,RESPONDENT_ID,,SurveyMonkey unique response ID,NUMBER,18,0,TRUE,TRUE,13:47.0
+v0.9.0,EPWORTH,MOD_INSTANCE_ID,,Instrument instance ID,NUMBER,18,0,TRUE,FALSE,13:47.0
+v0.9.0,EPWORTH,PATNO,,Participant ID,NUMBER,18,0,TRUE,FALSE,13:47.0
+v0.9.0,ETHNICITY,RESPONDENT_ID,,SurveyMonkey unique response ID,NUMBER,18,0,TRUE,TRUE,13:47.0
+v0.9.0,SES,RESPONSE_STATUS,,Completeness of the survey response (complete or partial),NUMBER,1,0,TRUE,FALSE,13:47.0
+v0.9.0,SMOKINGHX,RESPONSE_STATUS,,Completeness of the survey response (complete or partial),NUMBER,1,0,TRUE,FALSE,13:47.0
+v0.9.0,PARTICIPANTS,ENROLL_DATE_OL,,Enrollment Date,DATE,,,TRUE,FALSE,13:47.0
+v0.9.0,VISITS,ENGAGE_START_OL,,The first time any collected visit instrument data was submitted,TIMESTAMP,,,FALSE,FALSE,13:47.0
+v0.9.0,VISITS,ENGAGE_END_OL,,The final time any collected visit instrument data was submitted,TIMESTAMP,,,FALSE,FALSE,13:47.0
+v0.9.0,GENTEST,GENTEST_PREV_OL,1,"Have you previously undergone genetic testing for mutations or variants related to Parkinson's disease? Examples include testing in the LRRK2, GBA (also associated with Gaucher disease), Parkin, Pink1, and/or alpha-synuclein (SNCA) genes.",NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,COGCHNG,RESPONDENT_ID,,SurveyMonkey unique response ID,NUMBER,18,0,TRUE,TRUE,13:47.0
+v0.9.0,COGCHNG,MOD_INSTANCE_ID,,Instrument instance ID,NUMBER,18,0,TRUE,FALSE,13:47.0
+v0.9.0,COGCHNG,PATNO,,Participant ID,NUMBER,18,0,TRUE,FALSE,13:47.0
+v0.9.0,CONSTIPATION,RESPONDENT_ID,,SurveyMonkey unique response ID,NUMBER,18,0,TRUE,TRUE,13:47.0
+v0.9.0,CONSTIPATION,MOD_INSTANCE_ID,,Instrument instance ID,NUMBER,18,0,TRUE,FALSE,13:47.0
+v0.9.0,CONSTIPATION,PATNO,,Participant ID,NUMBER,18,0,TRUE,FALSE,13:47.0
+v0.9.0,COVIDHX,RESPONDENT_ID,,SurveyMonkey unique response ID,NUMBER,18,0,TRUE,TRUE,13:47.0
+v0.9.0,RETURNPD,RESPONSE_STATUS,,Completeness of the survey response (complete or partial),NUMBER,1,0,TRUE,FALSE,13:47.0
+v0.9.0,RETURNNONPD,RESPONSE_STATUS,,Completeness of the survey response (complete or partial),NUMBER,1,0,TRUE,FALSE,13:47.0
+v0.9.0,RBD2,RESPONSE_STATUS,,Completeness of the survey response (complete or partial),NUMBER,1,0,TRUE,FALSE,13:47.0
+v0.9.0,RBD1Q,RESPONSE_STATUS,,Completeness of the survey response (complete or partial),NUMBER,1,0,TRUE,FALSE,13:47.0
+v0.9.0,PQUEST,RESPONSE_STATUS,,Completeness of the survey response (complete or partial),NUMBER,1,0,TRUE,FALSE,13:47.0
+v0.9.0,PDSS,RESPONSE_STATUS,,Completeness of the survey response (complete or partial),NUMBER,1,0,TRUE,FALSE,13:47.0
+v0.9.0,PDAGE,RESPONSE_STATUS,,Completeness of the survey response (complete or partial),NUMBER,1,0,TRUE,FALSE,13:47.0
+v0.9.0,PDAQ15,RESPONSE_STATUS,,Completeness of the survey response (complete or partial),NUMBER,1,0,TRUE,FALSE,13:47.0
+v0.9.0,PAS,RESPONSE_STATUS,,Completeness of the survey response (complete or partial),NUMBER,1,0,TRUE,FALSE,13:47.0
+v0.9.0,NUPDRS2P,RESPONSE_STATUS,,Completeness of the survey response (complete or partial),NUMBER,1,0,TRUE,FALSE,13:47.0
+v0.9.0,HIGHINTQXNONPD,RESPONSE_STATUS,,Completeness of the survey response (complete or partial),NUMBER,1,0,TRUE,FALSE,13:47.0
+v0.9.0,NUPDRS1P,RESPONSE_STATUS,,Completeness of the survey response (complete or partial),NUMBER,1,0,TRUE,FALSE,13:47.0
+v0.9.0,MEDICATIONHX,RESPONSE_STATUS,,Completeness of the survey response (complete or partial),NUMBER,1,0,TRUE,FALSE,13:47.0
+v0.9.0,HYPOSMIA1Q,RESPONSE_STATUS,,Completeness of the survey response (complete or partial),NUMBER,1,0,TRUE,FALSE,13:47.0
+v0.9.0,HIGHINTQXPD,RESPONSE_STATUS,,Completeness of the survey response (complete or partial),NUMBER,1,0,TRUE,FALSE,13:47.0
+v0.9.0,HEALTHHXQUART,RESPONSE_STATUS,,Completeness of the survey response (complete or partial),NUMBER,1,0,TRUE,FALSE,13:47.0
+v0.9.0,HEALTHHXANNUAL,RESPONSE_STATUS,,Completeness of the survey response (complete or partial),NUMBER,1,0,TRUE,FALSE,13:47.0
+v0.9.0,GDSSHORT,RESPONSE_STATUS,,Completeness of the survey response (complete or partial),NUMBER,1,0,TRUE,FALSE,13:47.0
+v0.9.0,FAMILYHXPD,RESPONSE_STATUS,,Completeness of the survey response (complete or partial),NUMBER,1,0,TRUE,FALSE,13:47.0
+v0.9.0,FALLSSV,RESPONSE_STATUS,,Completeness of the survey response (complete or partial),NUMBER,1,0,TRUE,FALSE,13:47.0
+v0.9.0,FALLSBL,RESPONSE_STATUS,,Completeness of the survey response (complete or partial),NUMBER,1,0,TRUE,FALSE,13:47.0
+v0.9.0,ETHNICITY,RESPONSE_STATUS,,Completeness of the survey response (complete or partial),NUMBER,1,0,TRUE,FALSE,13:47.0
+v0.9.0,EPWORTH,RESPONSE_STATUS,,Completeness of the survey response (complete or partial),NUMBER,1,0,TRUE,FALSE,13:47.0
+v0.9.0,COVIDHX,RESPONSE_STATUS,,Completeness of the survey response (complete or partial),NUMBER,1,0,TRUE,FALSE,13:47.0
+v0.9.0,CONSTIPATION,RESPONSE_STATUS,,Completeness of the survey response (complete or partial),NUMBER,1,0,TRUE,FALSE,13:47.0
+v0.9.0,COGCHNG,RESPONSE_STATUS,,Completeness of the survey response (complete or partial),NUMBER,1,0,TRUE,FALSE,13:47.0
+v0.9.0,SMOKINGHX,EVENT_ID,,Visit ID,CHAR,4,,TRUE,FALSE,13:47.0
+v0.9.0,VISITS,EVENT_ID,,Visit ID,CHAR,4,,TRUE,FALSE,13:47.0
+v0.9.0,PQUEST,EVENT_ID,,Visit ID,CHAR,4,,TRUE,FALSE,13:47.0
+v0.9.0,RBD1Q,EVENT_ID,,Visit ID,CHAR,4,,TRUE,FALSE,13:47.0
+v0.9.0,RBD2,EVENT_ID,,Visit ID,CHAR,4,,TRUE,FALSE,13:47.0
+v0.9.0,RETURNNONPD,EVENT_ID,,Visit ID,CHAR,4,,TRUE,FALSE,13:47.0
+v0.9.0,RETURNPD,EVENT_ID,,Visit ID,CHAR,4,,TRUE,FALSE,13:47.0
+v0.9.0,SCREENER,EVENT_ID,,Visit ID,CHAR,4,,TRUE,FALSE,13:47.0
+v0.9.0,SES,EVENT_ID,,Visit ID,CHAR,4,,TRUE,FALSE,13:47.0
+v0.9.0,HYPOSMIA1Q,EVENT_ID,,Visit ID,CHAR,4,,TRUE,FALSE,13:47.0
+v0.9.0,MEDICATIONHX,EVENT_ID,,Visit ID,CHAR,4,,TRUE,FALSE,13:47.0
+v0.9.0,NUPDRS1P,EVENT_ID,,Visit ID,CHAR,4,,TRUE,FALSE,13:47.0
+v0.9.0,NUPDRS2P,EVENT_ID,,Visit ID,CHAR,4,,TRUE,FALSE,13:47.0
+v0.9.0,PAS,EVENT_ID,,Visit ID,CHAR,4,,TRUE,FALSE,13:47.0
+v0.9.0,PDAGE,EVENT_ID,,Visit ID,CHAR,4,,TRUE,FALSE,13:47.0
+v0.9.0,PDAQ15,EVENT_ID,,Visit ID,CHAR,4,,TRUE,FALSE,13:47.0
+v0.9.0,PDSS,EVENT_ID,,Visit ID,CHAR,4,,TRUE,FALSE,13:47.0
+v0.9.0,ETHNICITY,EVENT_ID,,Visit ID,CHAR,4,,TRUE,FALSE,13:47.0
+v0.9.0,FALLSBL,EVENT_ID,,Visit ID,CHAR,4,,TRUE,FALSE,13:47.0
+v0.9.0,FALLSSV,EVENT_ID,,Visit ID,CHAR,4,,TRUE,FALSE,13:47.0
+v0.9.0,FAMILYHXPD,EVENT_ID,,Visit ID,CHAR,4,,TRUE,FALSE,13:47.0
+v0.9.0,GDSSHORT,EVENT_ID,,Visit ID,CHAR,4,,TRUE,FALSE,13:47.0
+v0.9.0,HEALTHHXANNUAL,EVENT_ID,,Visit ID,CHAR,4,,TRUE,FALSE,13:47.0
+v0.9.0,HEALTHHXQUART,EVENT_ID,,Visit ID,CHAR,4,,TRUE,FALSE,13:47.0
+v0.9.0,HIGHINTQXNONPD,EVENT_ID,,Visit ID,CHAR,4,,TRUE,FALSE,13:47.0
+v0.9.0,HIGHINTQXPD,EVENT_ID,,Visit ID,CHAR,4,,TRUE,FALSE,13:47.0
+v0.9.0,EPWORTH,EVENT_ID,,Visit ID,CHAR,4,,TRUE,FALSE,13:47.0
+v0.9.0,COGCHNG,EVENT_ID,,Visit ID,CHAR,4,,TRUE,FALSE,13:47.0
+v0.9.0,CONSTIPATION,EVENT_ID,,Visit ID,CHAR,4,,TRUE,FALSE,13:47.0
+v0.9.0,COVIDHX,EVENT_ID,,Visit ID,CHAR,4,,TRUE,FALSE,13:47.0
+v0.9.0,HEALTHHXANNUAL,OVARIES_REMOVED_OL,49,Has had ovaries removed,NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,HEALTHHXANNUAL,VAGOTOMY_PROC_OL,47,Has had a vagotomy procedure,NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,HEALTHHXANNUAL,APPENDIX_REMOVED_OL,45,Has had appendix removed,NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,HEALTHHXANNUAL,MELANOMA_DIAGNOSED_OL,28,Melanoma diagnosis,NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,HEALTHHXANNUAL,GOUT_DIAGNOSED_OL,32,Gout diagnosis,NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,HEALTHHXANNUAL,FS_DIAGNOSED_OL,37,Frozen shoulder diagnosis,NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,HEALTHHXANNUAL,HEP_DIAGNOSED_OL,41,Hepatitis diagnosis,NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,NUPDRS2P,NP2TURN_OL,17,TURNING IN BED,NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,NUPDRS2P,NP2TRMR_OL,18,TREMOR,NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,NUPDRS2P,NP2RISE_OL,19,"GETTING OUT OF BED, CAR, OR DEEP CHAIR",NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,HEALTHHXANNUAL,BP_DIAGNOSED_OL,20,Bipolar disorder diagnosis,NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,NUPDRS2P,NP2WALK_OL,20,WALKING AND BALANCE,NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,NUPDRS2P,NP2FREZ_OL,21,FREEZING,NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,NUPDRS2P,NP2HOBB_OL,16,DOING HOBBIES AND OTHER ACTIVITIES,NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,PDAQ15,PDAQ_DFCLTY_REMDATE_OL,16,Difficulty remembering what day and month it is,NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,PDSS,PDSS_SNORING_WOKE_OL,15,Did you wake up at night due to snoring or difficulties with breathing?,NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,HEALTHHXANNUAL,ANXIETY_DIAGNOSED_OL,16,Anxiety diagnosis,NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,PDAQ15,PDAQ_DFCLTY_DISCUSS_OL,15,"Difficulty discussing a TV show, book, movie,or current events",NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,NUPDRS2P,NP2HWRT_OL,15,HANDWRITING,NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,GDSSHORT,GDSBETER_OL,15,Most people are better off than you are?,NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,PDSS,PDSS_TIRED_ON_WAKE_OL,14,Did you feel tired and sleepy after waking in the morning?,NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,PDAQ15,PDAQ_DFCLTY_TRNTHGHT_OL,14,Difficulty maintaining or completing a train of thought,NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,NUPDRS2P,NP2HYGN_OL,14,HYGIENE,NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,HEALTHHXQUART,ED_TAKEN_MEDS_OL,14,Taken medication for ED,NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,GDSSHORT,GDSHOPLS_OL,14,Feel that your situation is hopeless?,NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,PDSS,PDSS_TREMOR_ON_WAKE_OL,13,"On waking, did you experience tremor?",NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,NUPDRS2P,NP2DRES_OL,13,DRESSING,NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,PDAQ15,PDAQ_DFCLTY_UNDFNCL_OL,13,Difficulty understanding your personal financial affairs,NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,GDSSHORT,GDSENRGY_OL,13,Feel full of energy?,NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,HEALTHHXQUART,ED_DIAGNOSED_AGE_OL,13,Age of ED diagnosis,NUMBER,3,0,FALSE,FALSE,13:47.0
+v0.9.0,PQUEST,MVSLOW_OL,12,Move more slowly than others your age,NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,PDSS,PDSS_PAIN_POST_OF_LIMBS_OL,12,Did you wake early in the morning with painful posturing of arms and legs?,NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,GDSSHORT,GDSWRTLS_OL,12,Feel pretty worthless the way you are?,NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,HEALTHHXQUART,ED_DIAGNOSIS_OL,12,Erectile dysfunction (ED) diagnosis,NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,NUPDRS2P,NP2EAT_OL,12,EATING TASKS,NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,PAS,PAS_FEAR_SPECIFIC_OL,12,Fear or avoid specific objects or situations,NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,PDAQ15,PDAQ_DFCLTY_NWGADG_OL,12,Difficulty learning to use new gadgets or machines around the house,NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,PQUEST,SHUFFLE_OL,11,Do you shuffle your feet/take tiny steps,NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,PDSS,PDSS_CRAMPS_IN_LIMBS_OL,11,Did you have muscle cramps in your arms or legs which woke you up whilst sleeping at night?,NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,PDAQ15,PDAQ_DFCLTY_MLTTASK_OL,11,Difficulty doing more than one thing at a time,NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,NUPDRS2P,NP2SWAL_OL,11,CHEWING AND SWALLOWING,NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,PAS,PAS_FEAR_PUBLIC_OL,11,Fear or avoid public settings,NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,HEALTHHXQUART,DEPRESSION_CURR_PROB_OL,11,Depression is currently a problem,NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,GDSSHORT,GDSALIVE_OL,11,Wonderful to be alive now?,NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,PQUEST,TRBBUTTN_OL,10,Do you have trouble buttoning buttons,NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,HEALTHHXQUART,DEPRESSION_TAKEN_MEDS_OL,10,Taken medication for depression,NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,NUPDRS2P,NP2SALV_OL,10,SALIVA + DROOLING,NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,PAS,PAS_FEAR_SOCIAL_OL,10,Fear or avoid social situations,NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,PDAQ15,PDAQ_DFCLTY_REMNEW_OL,10,Difficulty remembering new information like phone numbers or simple instructions,NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,PDSS,PDSS_PAIN_IN_LIMBS_OL,10,Did you feel pain in your arms or legs which woke you up whilst sleeping at night?,NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,GDSSHORT,GDSMEMRY_OL,10,More problems with memory than most?,NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,PQUEST,ARMLGSHK_OL,9,Do your arms or legs shake,NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,NUPDRS2P,NP2SPCH_OL,9,SPEECH,NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,PAS,PAS_FEAR_LOSE_CTRL_OL,9,Fear of losing control,NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,PDAQ15,PDAQ_DFCLTY_USEMAP_OL,9,Difficulty using a map to tell where to go,NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,PDSS,PDSS_IMMOBILE_OL,9,Did you feel uncomfortable at night because you were unable to turn around in bed or move due to immobility?,NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,HEALTHHXQUART,DEPRESSION_DIAGNOSED_AGE_OL,9,Age of depression diagnosis,NUMBER,3,0,FALSE,FALSE,13:47.0
+v0.9.0,NUPDRS1P,NP1FATG_OL,8,FATIGUE,NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,PAS,PAS_HEART_PALP_OL,8,Heart palpitations or heart beating fast,NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,PDAQ15,PDAQ_DFCLTY_REMLIST_OL,8,Difficulty remembering a list of 4 or 5 errands without writing it down,NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,PDSS,PDSS_PASS_URINE_OL,8,Did you get up at night to pass urine?,NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,PQUEST,LSSXPRSS_OL,8,Face seems less expressive,NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,EPWORTH,ESS8_OL,9,"In a car, while stopped in traffic",NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,ETHNICITY,RAWHITE_OL,9,Identify self as White,NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,GDSSHORT,GDSHOME_OL,9,Prefer to stay at home?,NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,HEALTHHXANNUAL,DIAG_PNA_OL,9,Prefer not to answer diagnosis,NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,HEALTHHXQUART,DEPRESSION_DIAGNOSED_OL,8,Depression diagnosis,NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,HEALTHHXANNUAL,DIAG_NONE_OL,8,Not diagnosed with any of the above conditions,NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,GDSSHORT,GDSHLPLS_OL,8,Often feel helpless?,NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,ETHNICITY,RAHAWOPI_OL,8,Identify self as Hawaiian/Other Pacific Islander,NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,EPWORTH,ESS7_OL,8,Sitting quietly after lunch,NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,PQUEST,FTSTUCK_OL,7,Feet ever seem to get stuck to the floor,NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,PDSS,PDSS_DSTRSSING_HALLUC_OL,7,Did you suffer from distressing hallucinations at night?,NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,PAS,PAS_SHORT_BREATH_OL,7,Shortness of breath,NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,PDAQ15,PDAQ_DFCLTY_EXPLSTEPS_OL,7,Difficulty explaining how to do something involving several steps to another person,NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,NUPDRS1P,NP1LTHD_OL,7,LIGHTHEADEDNESS ON STANDING,NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,HEALTHHXQUART,RBD_CURRENTLY_HAS_OL,7,Currently has RBD,NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,HEALTHHXANNUAL,DIAG_AD_OL,7,Diagnosed with Alzheimer's disease,NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,ETHNICITY,RABLACK_OL,7,Identify self as Black/African American,NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,GDSSHORT,GDSHAPPY_OL,7,Feel happy most of the time,NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,EPWORTH,ESS6_OL,7,Sitting and talking to someone,NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,GDSSHORT,GDSAFRAD_OL,6,Afraid something bad will happen to you?,NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,HEALTHHXANNUAL,DIAG_CBS_CBD_OL,6,Diagnosed with corticobasal syndrome or degeneration,NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,HEALTHHXQUART,RBD_DIAGNOSED_AGE_OL,6,Age of RBD diagnosis,NUMBER,3,0,FALSE,FALSE,13:47.0
+v0.9.0,NUPDRS1P,NP1CNST_OL,6,CONSTIPATION PROBLEMS,NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,PAS,PAS_PANIC_OL,6,Panic or intense fear,NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,PDAQ15,PDAQ_DFCLTY_UNFPRBLM_OL,6,Difficulty handling an unfamiliar problem,NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,PDSS,PDSS_DSTRSSING_DREAMS_OL,6,Did you suffer from distressing dreams at night?,NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,PQUEST,POORBAL_OL,6,Is your balance poor,NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,COVIDHX,COVID_VACCINE_OL,7,Has received COVID-19 vaccination,NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,HIGHINTQXNONPD,HINTNONPD_ASHKJEW_OL,5,Identify self as being of Ashkenazi Jewish descent,NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,NUPDRS1P,NP1URIN_OL,5,URINARY PROBLEMS,NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,PAS,PAS_FEAR_BAD_OL,5,"Fear of something bad, or even the worst, happening",NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,PDAQ15,PDAQ_DFCLTY_RDINSTRXN_OL,5,Difficulty reading complex instructions,NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,PDSS,PDSS_URGE_MOVE_LIMBS_OL,5,Was your sleep disturbed due to an urge to move your legs or arms?,NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,PQUEST,VOICSFTR_OL,5,Voice softer than it once was,NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,COVIDHX,COVID_DIAG_TEST_RESULT_OL,6,Result of test for COVID-19 at time of diagnosis,NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,EPWORTH,ESS5_OL,6,Lying down to rest in the afternoon,NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,ETHNICITY,RAASIAN_OL,6,Identify self as Asian,NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,FALLSBL,FEARFALL_P12MO_OL,6,Rate fear of falling in past 12 months,NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,FALLSSV,FEARFALL_P3MO_OL,6,Rate fear of falling in past 3 months,NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,HEALTHHXANNUAL,DIAG_MSA_OL,5,Diagnosed with multiple system atrophy,NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,HEALTHHXQUART,RBD_PSG_CONF_OL,5,Sleep laboratory (PSG) confirmation of RBD,NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,FALLSBL,NEARFALLS_NUM_P12MO_OL,5,Number of near falls in past 12 months,NUMBER,4,0,FALSE,FALSE,13:47.0
+v0.9.0,FALLSSV,NEARFALLS_NUM_P3MO_OL,5,Number of near falls in past 3 months,NUMBER,3,0,FALSE,FALSE,13:47.0
+v0.9.0,GDSSHORT,GDSGSPIR_OL,5,In good spirits most of the time?,NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,PAS,PAS_EXCSSV_WORRY_OL,4,Excessive worrying about everyday matters,NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,PDAQ15,PDAQ_DFCLTY_CNTMONY_OL,4,Difficulty counting money,NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,PDSS,PDSS_RSTLSS_LEG_OL,4,Did you have restlessness of legs or arms at nights causing disruption of sleep?,NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,PQUEST,DFCLTYTYPE_OL,4,"More difficulty typing, using mouse, or touchscreen",NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,SCREENER,PD_DIAGNOSIS_OL,4,Clinical diagnosis of PD,NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,COVIDHX,COVID_DIAG_TEST_OL,5,Tested for COVID-19 at time of diagnosis,NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,EPWORTH,ESS4_OL,5,As a passenger in a car for an hour,NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,ETHNICITY,RAINDALS_OL,5,Identify self as Am Indian/Alaska Native,NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,NUPDRS1P,NP1PAIN_OL,4,PAIN AND OTHER SENSATIONS,NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,HEALTHHXANNUAL,DIAG_PSP_OL,4,Diagnosed with progressive supranuclear palsy,NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,EPWORTH,ESS3_OL,4,"Sitting, inactive in a public place",NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,ETHNICITY,AFICBERB_OL,4,Identify self as being of African Berber descent,NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,FALLSBL,NEARFALLS_P12MO_OL,4,Any near falls in past 12 months,NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,FALLSSV,NEARFALLS_P3MO_OL,4,Any near falls in past 3 months,NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,HIGHINTQXNONPD,HINTNONPD_HAS_PD_REL1D_OL,4,First degree relative diagnosed with PD,NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,HEALTHHXQUART,RBD_DIAGNOSED_OL,4,REM sleep behavior disorder (RBD) diagnosis,NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,GDSSHORT,GDSBORED_OL,4,Often get bored?,NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,PDSS,PDSS_DFCLTY_STAY_ASLEEP_OL,3,Did you have difficulty staying asleep?,NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,PQUEST,WRTSMLR_OL,3,Handwriting smaller than it once was,NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,SCREENER,SEX_OL,3,Sex of participant,NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,SMOKINGHX,SMOKE_REG_IN_LIFE_OL,3,Smoked regularly (at least 1 cigarette per day for 6 months or longer) in lifetime,NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,COVIDHX,COVID_DIAG_YEAR_OL,4,Year of COVID-19 diagnosis,NUMBER,4,0,FALSE,FALSE,13:47.0
+v0.9.0,PDAQ15,PDAQ_DFCLTY_TRKTIME_OL,3,Difficulty keeping track of the time,NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,PAS,PAS_UNABLE_RELAX_OL,3,Being unable to relax,NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,NUPDRS1P,NP1SLPD_OL,3,DAYTIME SLEEPINESS,NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,HIGHINTQXNONPD,HINTNONPD_HYPOSMIA_OL,3,Do you have any problems with your sense of smell?,NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,HEALTHHXQUART,DIABETES_DIAGNOSED_AGE_OL,3,Age of diabetes diagnosis,NUMBER,3,0,FALSE,FALSE,13:47.0
+v0.9.0,HEALTHHXANNUAL,DIAG_DLB_OL,3,Diagnosed with dementia or Lewy Bodies,NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,EPWORTH,ESS2_OL,3,Watching TV,NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,ETHNICITY,BASQUE_OL,3,Identify self as being of Basque descent,NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,FALLSBL,FALLS_NUM_P12MO_OL,3,Number of falls in past 12 months,NUMBER,4,0,FALSE,FALSE,13:47.0
+v0.9.0,FALLSSV,FALLS_NUM_P3MO_OL,3,Number of falls in past 3 months,NUMBER,3,0,FALSE,FALSE,13:47.0
+v0.9.0,GDSSHORT,GDSEMPTY_OL,3,Feel that your life is empty?,NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,COVIDHX,COVID_DIAG_MONTH_OL,3,Month of COVID-19 diagnosis,NUMBER,2,0,FALSE,FALSE,13:47.0
+v0.9.0,CONSTIPATION,FREQ_USE_LXTVS_OL,3,How often do you typically use laxatives to help you move your bowels?,NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,SMOKINGHX,FIVE_PACKS_IN_LIFE_OL,2,Smoked 100 or more cigarettes (5 packs) in lifetime,NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,SES,YRLYHHI_OL,2,Yearly household income,NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,RETURNPD,RETURNPD_DIAG_STATUS_OL,2,Do you still have a diagnosis of Parkinson's disease (since enrollment)?,NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,RETURNNONPD,RETURNNONPD_DIAG_STATUS_OL,2,Have you still not been diagnosed with Parkinson's disease (since enrollment)?,NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,RBD1Q,RBD1Q_ACT_DREAMS_OL,2,Been told or suspect you act out your dreams,NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,PDSS,PDSS_DFCLTY_FALL_ASLEEP_OL,2,Did you have difficulty falling asleep each night?,NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,PQUEST,TRBUPCHR_OL,2,Trouble rising from a chair,NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,PDAQ15,PDAQ_DFCLTY_READ_OL,2,Difficulty reading the newspaper or magazine,NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,NUPDRS1P,NP1SLPN_OL,2,SLEEP PROBLEMS (NIGHT),NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,PAS,PAS_TENSE_OL,2,Feeling tense or stressed,NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,PDAGE,PDAGE_DIAG_AGE_OL,2,Age first diagnosed with PD,NUMBER,3,0,FALSE,FALSE,13:47.0
+v0.9.0,HIGHINTQXPD,HINTPD_ASHKJEW_OL,2,Identify self as being of Ashkenazi Jewish descent,NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,MEDICATIONHX,TAKING_PD_RXS_OL,2,Currently taking any medications for PD or PD symptoms,NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,HYPOSMIA1Q,HYPOSMIA_OL,2,Do you have any problems with your sense of smell?,NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,HIGHINTQXNONPD,HINTNONPD_ACT_DREAMS_OL,2,Been told or suspect you act out your dreams,NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,HEALTHHXQUART,DIABETES_DIAGNOSED_OL,2,Diabetes diagnosis,NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,FALLSBL,FALLS_P12MO_OL,2,Any falls in past 12 months,NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,FALLSSV,FALLS_P3MO_OL,2,Any falls in past 3 months,NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,FAMILYHXPD,ANYFAMPD_OL,2,Do you have any family history of Parkinson's Disease or Parkinsonism?,NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,GDSSHORT,GDSDROPD_OL,2,Dropped many activities and interests?,NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,HEALTHHXANNUAL,DIAG_ESS_TREMOR_OL,2,Diagnosed with essential tremor,NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,COVIDHX,COVID_STATUS_OL,2,COVID-19 diagnosis status,NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,EPWORTH,ESS1_OL,2,Sitting and reading,NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,ETHNICITY,ASHKJEW_OL,2,Identify self as being of Ashkenazi Jewish descent,NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,COGCHNG,COGCHG_OL,2,Cognitive Change,NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,CONSTIPATION,NUM_BOWEL_MVMNTS_OL,2,What is your usual number of bowel movements per day?,NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,SCREENER,US_RESIDENT_OL,1,Participant lives in US,NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,SES,EDUCYRS_OL,1,Number of years of education,NUMBER,3,0,FALSE,FALSE,13:47.0
+v0.9.0,SMOKINGHX,SMOKINGHX_SOURCE_OL,1,Primary Source of Information,NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,RETURNPD,RETURNPD_SOURCE_OL,1,Primary Source of Information,NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,PDSS,PDSS_SLEPT_WELL_OL,1,"Overall, did you sleep well during the last week?",NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,PQUEST,PQUEST_SOURCE_OL,1,Primary Source of Information,NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,RBD1Q,RBD_SOURCE_OL,1,Primary Source of Information,NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,RBD2,RBD_SOURCE_OL,1,Primary Source of Information,NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,RETURNNONPD,RETURNNONPD_SOURCE_OL,1,Primary Source of Information,NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,PDAQ15,PDAQ_SOURCE_OL,1,Primary Source of Information,NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,PAS,PAS_ANXIOUS_OL,1,Feeling anxious or nervous,NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,PDAGE,PDAGE_SOURCE_OL,1,Primary Source of Information,NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,NUPDRS1P,NUPSOURC_OL,1,Primary Source of Information,NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,NUPDRS2P,NUPSOURC_OL,1,Primary Source of Information,NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,MEDICATIONHX,MEDICATIONHX_SOURCE_OL,1,Primary Source of Information,NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,HIGHINTQXNONPD,HINTNONPD_RBD_DIAGNOSED_OL,1,REM sleep behavior disorder (RBD) diagnosis,NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,HIGHINTQXPD,HINTPD_HAS_PD_REL1D_OL,1,First degree relative diagnosed with PD,NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,HYPOSMIA1Q,HYPOSMIA1Q_SOURCE_OL,1,Primary Source of Information,NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,HEALTHHXQUART,HHQUART_SOURCE_OL,1,Primary Source of Information,NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,FAMILYHXPD,FAMILYHXPD_SOURCE_OL,1,Primary Source of Information,NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,GDSSHORT,GDSSATIS_OL,1,Basically satisfied with your life?,NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,HEALTHHXANNUAL,HHANNUAL_SOURCE_OL,1,Primary Source of Information,NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,COVIDHX,COVIDHX_SOURCE_OL,1,Primary Source of Information,NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,EPWORTH,PTCGBOTH_OL,1,Source of Information,NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,ETHNICITY,HISPLAT_OL,1,Identify ethnicity as being Hispanic or Latino,NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,FALLSBL,FALLSBL_SOURCE_OL,1,Primary Source of Information,NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,FALLSSV,FALLSSV_SOURCE_OL,1,Primary Source of Information,NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,CONSTIPATION,CONSTIPATION_SOURCE_OL,1,Primary Source of Information,NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,SCREENER,BIRTHDT_OL,2,Date of Birth,DATE,,,FALSE,FALSE,13:47.0
+v0.9.0,COGCHNG,COGCHNG_SOURCE_OL,1,Primary source of information,NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,MEDICATIONHX,PD_RXS_PNA_OL,41,Prefer not to answer PD prescriptions,NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,HEALTHHXANNUAL,VAGOTOMY_PROC_AGE_OL,48,Age of vagotomy procedure,NUMBER,3,0,FALSE,FALSE,13:47.0
+v0.9.0,MEDICATIONHX,PD_RXS_ETHO_OL,38,"Currently taking Ethopropazine (Parsitan or Parsidan or Profenamine or Parsidol, or Parkin)",NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,MEDICATIONHX,PD_RXS_MUCUNA_OL,39,Currently taking Mucuna Pruriens,NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,MEDICATIONHX,PD_RXS_APOM_SL_OL,37,Currently taking Apomorphine sublingual film (Kynmobi),NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,MEDICATIONHX,PD_RXS_BENZ_OL,34,Currently taking Benztropine (Cogentin),NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,MEDICATIONHX,PD_RXS_BROM_OL,35,Currently taking Bromocriptine (Parlodel),NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,MEDICATIONHX,PD_RXS_APOM_OL,36,Currently taking Apomorphine (Apokyn),NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,MEDICATIONHX,PD_RXS_TRIHEX_OL,33,Currently taking Trihexyphenidyl (Artane or Apo-Trihex),NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,MEDICATIONHX,PD_RXS_ISTRA_OL,32,Currently taking Istradefylline (Nourianz or Nouriast),NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,MEDICATIONHX,PD_RXS_ROTIG_TP_OL,29,Currently taking Rotigotine Transdermal Patch (Neupro Patch),NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,MEDICATIONHX,PD_RXS_AMAN_OL,30,Currently taking Amantadine (Symmetrel),NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,MEDICATIONHX,PD_RXS_AMAN_XR_OL,31,Currently taking Amantadine Extended Release (Gocovri ER or Osmolex ER),NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,MEDICATIONHX,PD_RXS_ROPIN_OL,26,Currently taking Ropinirole (Requip or Adartel),NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,MEDICATIONHX,PD_RXS_ROPIN_XR_OL,27,Currently taking Ropinirole Extended Release (Requip XL),NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,MEDICATIONHX,PD_RXS_ROPIN_TP_OL,28,Currently taking Ropinirole Transdermal Patch (Haruropi Tape or HP-3000),NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,MEDICATIONHX,PD_RXS_PRAM_XR_OL,24,Currently taking Pramipexole Extended Release or modified release tablets (Mirapex ER or Sifrol ER or Pramipexole XR GP),NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,MEDICATIONHX,PD_RXS_PRAM_OL,23,Currently taking Pramipexole (Mirapex),NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,MEDICATIONHX,PD_RXS_SELEGILINE_OL,20,"Currently taking Selegiline (Deprenyl, Eldepryl, Zelapar",NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,MEDICATIONHX,PD_RXS_SELEGILINE_T_OL,21,Currently taking Selegiline Transdermal (Emasm),NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,MEDICATIONHX,PD_RXS_SAFINAMIDE_OL,22,Currently taking Safinamide (Xadago or Equfina),NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,MEDICATIONHX,PD_RXS_LDOPAB_D_OL,18,Currently taking Levodopa / Benserazide Dispersible (Madopar Rapid),NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,MEDICATIONHX,PD_RXS_RASAGILINE_OL,19,Currently taking Rasagiline (Azilect),NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,MEDICATIONHX,PD_RXS_TOLCAPONE_OL,15,Currently taking Tolcapone (Tasmar),NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,MEDICATIONHX,PD_RXS_LDOPAB_IR_OL,16,Currently taking Levodopa / Benserazide Immediate Release (Madopar or Prolopa),NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,MEDICATIONHX,PD_RXS_LDOPAB_CR_OL,17,"Currently taking Levodopa / Benserazide Controlled Release (Madopar CR, Madopar HBS, or Prolopa CR)",NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,MEDICATIONHX,PD_RXS_CLDOPA_ENT_IG_OL,12,Currently taking Carbidopa / Levodopa and Entacapone Intestinal Gel (Lecigon),NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,MEDICATIONHX,PD_RXS_ENTACAPONE_OL,13,Currently taking Entacapone (Comtan),NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,MEDICATIONHX,PD_RXS_OPICAPONE_OL,14,Currently taking Opicapone (Ongentys),NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,MEDICATIONHX,PD_RXS_CLDOPA_ENT_OL,11,Currently taking Carbidopa / Levodopa and Entacapone (Stalevo),NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,MEDICATIONHX,PD_RXS_CARBIDOPA_OL,10,Currently taking Carbidopa (Lodosyn),NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,MEDICATIONHX,PD_RXS_CLDOPA_XR_OL,6,Currently taking Carbidopa / Levodopa Extended Release Capsules (Rytary or Numient),NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,MEDICATIONHX,PD_RXS_CLDOPA_IG_OL,9,Currently taking Carbidopa / Levodopa Intestinal Gel (Duopa or Duodopa),NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,MEDICATIONHX,PD_RXS_CLDOPA_IP_OL,8,Currently taking Carbidopa / Levodopa Inhalation Powder (Inbrija),NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,MEDICATIONHX,PD_RXS_CLDOPA_ODT_OL,7,Currently taking Carbidopa / Levodopa Orally Disintegrating Tablets (Parcopa),NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,MEDICATIONHX,PD_RXS_CLDOPA_CR_OL,5,Currently taking Carbidopa / Levodopa Controlled Release (Sinemet CR),NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,MEDICATIONHX,PD_RXS_CLDOPA_IR_OL,4,Currently taking Carbidopa / Levodopa Immediate Release (Sinemet),NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,MEDICATIONHX,PD_RXS_NONE_OL,3,Not currently taking any of these medications,NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,RETURNPD,RETURNPD_DIAG_COND_OL,3,Has your Parkinson's diagnosis been changed to any of the following conditions?,NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,RETURNNONPD,RETURNNONPD_DIAG_AGE_OL,3,Age first diagnosed with PD,NUMBER,3,0,FALSE,FALSE,13:47.0
+v0.9.0,RBD2,RBD2_SLEEP_WALK_OL,9,Walk in your sleep,NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,RBD2,RBD2_ACT_DREAMS_PARTNER_OL,6,Partner has told you that you act out your dreams with very active movements or vocalizations,NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,RBD2,RBD2_NARCOLEPSY_OL,8,Been told you have narcolepsy,NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,RBD2,RBD2_INJ_PARTNER_OL,4,Injured yourself or your partner while sleeping,NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,RBD2,RBD2_SLEEP_PARTNER_OL,5,Generally sleep with a partner,NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,HEALTHHXANNUAL,OVARIES_REMOVED_AGE_OL,50,Age ovaries were removed,NUMBER,3,0,FALSE,FALSE,13:47.0
+v0.9.0,RBD2,RBD2_ACT_DREAMS_OL,3,Know or been told you act out your dreams with very active movements or vocalizations,NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,RBD2,RBD2_SLEEP_APNEA_OL,7,Been told you have sleep apnea,NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,HEALTHHXANNUAL,SD_DIAGNOSED_OL,30,Seborrheic dermatitis diagnosis,NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,HEALTHHXANNUAL,SD_DIAGNOSED_AGE_OL,31,Age of seborrheic dermatitis diagnosis,NUMBER,3,0,FALSE,FALSE,13:47.0
+v0.9.0,HEALTHHXANNUAL,MELANOMA_DIAGNOSED_AGE_OL,29,Age of melanoma diagnosis,NUMBER,3,0,FALSE,FALSE,13:47.0
+v0.9.0,HEALTHHXANNUAL,IBD_DIAGNOSED_TYPE_OL,36,Type of inflammatory bowel disease diagnosis,NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,HEALTHHXANNUAL,HEP_DIAGNOSED_AGE_OL,42,Age of hepatitis diagnosis,NUMBER,3,0,FALSE,FALSE,13:47.0
+v0.9.0,HEALTHHXANNUAL,CF_DIAGNOSED_OL,43,Chronic fatigue diagnosis,NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,HEALTHHXANNUAL,IBD_DIAGNOSED_OL,34,Inflammatory bowel disease diagnosis,NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,HEALTHHXANNUAL,IBD_DIAGNOSED_AGE_OL,35,Age of inflammatory bowel disease diagnosis,NUMBER,3,0,FALSE,FALSE,13:47.0
+v0.9.0,HEALTHHXANNUAL,CF_DIAGNOSED_AGE_OL,44,Age of chronic fatigue diagnosis,NUMBER,3,0,FALSE,FALSE,13:47.0
+v0.9.0,HEALTHHXANNUAL,DIAG_AGE_MSA_OL,13,Age diagnosed with multiple system atrophy,NUMBER,3,0,FALSE,FALSE,13:47.0
+v0.9.0,HEALTHHXANNUAL,DIAG_AGE_PSP_OL,12,Age diagnosed with progressive supranuclear palsy,NUMBER,3,0,FALSE,FALSE,13:47.0
+v0.9.0,HEALTHHXANNUAL,FS_DIAGNOSED_AGE_OL,38,Age of frozen shoulder diagnosis,NUMBER,3,0,FALSE,FALSE,13:47.0
+v0.9.0,HEALTHHXANNUAL,GOUT_DIAGNOSED_AGE_OL,33,Age of gout diagnosis,NUMBER,3,0,FALSE,FALSE,13:47.0
+v0.9.0,HEALTHHXANNUAL,PUD_DIAGNOSED_AGE_OL,40,Age of peptic ulcer disease diagnosis,NUMBER,3,0,FALSE,FALSE,13:47.0
+v0.9.0,HEALTHHXANNUAL,PUD_DIAGNOSED_OL,39,Peptic ulcer disease diagnosis,NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,HEALTHHXANNUAL,DIAG_AGE_AD_OL,15,Age diagnosed with Alzheimer's disease,NUMBER,3,0,FALSE,FALSE,13:47.0
+v0.9.0,HEALTHHXANNUAL,DIAG_AGE_CBS_CBD_OL,14,Age diagnosed with corticobasal syndrome or degeneration,NUMBER,3,0,FALSE,FALSE,13:47.0
+v0.9.0,HEALTHHXANNUAL,DIAG_AGE_DLB_OL,11,Age diagnosed with dementia or Lewy Bodies,NUMBER,3,0,FALSE,FALSE,13:47.0
+v0.9.0,HEALTHHXANNUAL,DIAG_AGE_ESS_TREMOR_OL,10,Age diagnosed with essential tremor,NUMBER,3,0,FALSE,FALSE,13:47.0
+v0.9.0,COVIDHX,SECOND_DOSE_BRAND_OL,13,Brand of second COVID-19 vaccine dose,NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,COVIDHX,SECOND_DOSE_YEAR_OL,12,Year of second COVID-19 vaccine dose,NUMBER,4,0,FALSE,FALSE,13:47.0
+v0.9.0,COVIDHX,FIRST_DOSE_BRAND_OL,10,Brand of first COVID-19 vaccine dose,NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,COVIDHX,SECOND_DOSE_MONTH_OL,11,Month of second COVID-19 vaccine dose,NUMBER,2,0,FALSE,FALSE,13:47.0
+v0.9.0,COVIDHX,FIRST_DOSE_YEAR_OL,9,Year of first COVID-19 vaccine dose,NUMBER,4,0,FALSE,FALSE,13:47.0
+v0.9.0,COVIDHX,FIRST_DOSE_MONTH_OL,8,Month of first COVID-19 vaccine dose,NUMBER,2,0,FALSE,FALSE,13:47.0
+v0.9.0,HEALTHHXANNUAL,BP_CURR_PROB_OL,23,Bipolar disorder is currently a problem,NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,HEALTHHXANNUAL,BP_TAKEN_MEDS_OL,22,Taken medication for Bipolar disorder,NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,HEALTHHXANNUAL,BP_DIAGNOSED_AGE_OL,21,Age of Bipolar disorder diagnosis,NUMBER,3,0,FALSE,FALSE,13:47.0
+v0.9.0,HEALTHHXANNUAL,APPENDIX_REMOVED_AGE_OL,46,Age appendix was removed,NUMBER,3,0,FALSE,FALSE,13:47.0
+v0.9.0,FAMILYHXPD,FAMILYHXPD_PNA_OL,19,Prefer not to answer which relatives have PD or Parkinsonism,NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,FAMILYHXPD,FAMILYHXPD_NONE_OL,18,None of the above have PD or Parkinsonism,NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,FAMILYHXPD,HAS_KIDSPD_OL,17,Has a Child with PD or Parkinsonism,NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,FAMILYHXPD,HAS_PATCOUSPD_OL,16,Has a Paternal Cousin with PD or Parkinsonism,NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,FAMILYHXPD,HAS_MATCOUSPD_OL,15,Has a Maternal Cousin with PD or Parkinsonism,NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,FAMILYHXPD,HAS_PATAUPD_OL,14,Has a Paternal Aunt or Uncle with PD or Parkinsonism,NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,FAMILYHXPD,HAS_MATAUPD_OL,13,Has a Maternal Aunt or Uncle with PD or Parkinsonism,NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,FAMILYHXPD,HAS_PAHAFSIBPD_OL,12,Has a Paternal Half Sibling with PD or Parkinsonism,NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,FAMILYHXPD,HAS_MAHAFSIBPD_OL,11,Has a Maternal Half Sibling with PD or Parkinsonism,NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,FAMILYHXPD,HAS_FULBROPD_OL,10,Has a Full Brother with PD or Parkinsonism,NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,FAMILYHXPD,HAS_FULSISPD_OL,9,Has a Full Sister with PD or Parkinsonism,NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,FAMILYHXPD,PAGFATHPD_OL,8,Has a Paternal Grandfather with PD or Parkinsonism,NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,FAMILYHXPD,MAGFATHPD_OL,6,Has a Maternal Grandfather with PD or Parkinsonism,NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,FAMILYHXPD,PAGMOTHPD_OL,7,Has a Paternal Grandmother with PD or Parkinsonism,NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,FAMILYHXPD,MAGMOTHPD_OL,5,Has a Maternal Grandmother with PD or Parkinsonism,NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,FAMILYHXPD,BIODADPD_OL,4,Has a Biological Father with PD or Parkinsonism,NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,FAMILYHXPD,BIOMOMPD_OL,3,Has a Biological Mother with PD or Parkinsonism,NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,HEALTHHXANNUAL,ANXIETY_CURR_PROB_OL,19,Anxiety is currently a problem,NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,HEALTHHXANNUAL,ANXIETY_TAKEN_MEDS_OL,18,Taken medication for anxiety,NUMBER,1,0,FALSE,FALSE,13:47.0
+v0.9.0,PARTICIPANTS,COHORT_OL,,Enrollment Cohort,NUMBER,1,0,TRUE,FALSE,13:47.0
+v0.9.0,HEALTHHXANNUAL,ANXIETY_DIAGNOSED_AGE_OL,17,Age of anxiety diagnosis,NUMBER,3,0,FALSE,FALSE,13:47.0
